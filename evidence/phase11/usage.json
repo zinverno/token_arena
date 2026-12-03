@@ -1,0 +1,83 @@
+{
+  "phase10_old_cap": 2048,
+  "phase10_solver_aggregate": {
+    "code": {
+      "posts": 4,
+      "sessions": 4,
+      "input": 3023,
+      "output": 8193,
+      "length": 4
+    },
+    "archive": {
+      "posts": 4,
+      "sessions": 4,
+      "input": 89395,
+      "output": 8192,
+      "length": 4
+    },
+    "language": {
+      "posts": 4,
+      "sessions": 4,
+      "input": 1378,
+      "output": 7267,
+      "length": 2
+    },
+    "control": {
+      "posts": 26,
+      "sessions": 4,
+      "input": 24549,
+      "output": 3861,
+      "length": 0
+    }
+  },
+  "phase10_3": [
+    {
+      "role": "author",
+      "model": "qwen/qwen3.8-max-0902",
+      "input_tokens": "1088",
+      "output_tokens": "1784",
+      "reasoning_tokens": "1024",
+      "cost_rub": "2.364960"
+    },
+    {
+      "role": "author",
+      "model": "z-ai/glm-5.3",
+      "input_tokens": "1080",
+      "output_tokens": "1728",
+      "reasoning_tokens": "898",
+      "cost_rub": "1.479600"
+    },
+    {
+      "role": "author",
+      "model": "moonshotai/kimi-k3",
+      "input_tokens": "1339",
+      "output_tokens": "1085",
+      "reasoning_tokens": "34",
+      "cost_rub": "4.734800"
+    },
+    {
+      "role": "solver",
+      "model": "qwen/qwen3.8-max-0902",
+      "input_tokens": "760",
+      "output_tokens": "1328",
+      "reasoning_tokens": "1024",
+      "cost_rub": "1.742000"
+    },
+    {
+      "role": "solver",
+      "model": "z-ai/glm-5.3",
+      "input_tokens": "743",
+      "output_tokens": "430",
+      "reasoning_tokens": "162",
+      "cost_rub": "0.467780"
+    },
+    {
+      "role": "solver",
+      "model": "moonshotai/kimi-k3",
+      "input_tokens": "938",
+      "output_tokens": "1243",
+      "reasoning_tokens": "893",
+      "cost_rub": "5.007100"
+    }
+  ]
+}

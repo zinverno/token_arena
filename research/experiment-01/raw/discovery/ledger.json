@@ -1,0 +1,205 @@
+[
+  {
+    "id": "D12-01/solo-1/solver/0",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "17.3222",
+    "actual": "9.092300"
+  },
+  {
+    "id": "D12-01/solo-2/solver/0",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "3.86221",
+    "actual": "2.364665"
+  },
+  {
+    "id": "D12-01/solo-3/solver/0",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "6.07652",
+    "actual": "1.874710"
+  },
+  {
+    "id": "D12-02/solo-1/solver/0",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "108.6456",
+    "actual": "31.439800"
+  },
+  {
+    "id": "D12-02/solo-2/solver/0",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "31.25923",
+    "actual": "8.494670"
+  },
+  {
+    "id": "D12-02/solo-3/solver/0",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "54.34746",
+    "actual": "14.706800"
+  },
+  {
+    "id": "D12-04/solo-1/solver/0",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "17.4769",
+    "actual": "1.155700"
+  },
+  {
+    "id": "D12-04/solo-1/solver/1",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "18.1111",
+    "actual": "1.105300"
+  },
+  {
+    "id": "D12-04/solo-1/solver/2",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "18.6326",
+    "actual": "0.596260"
+  },
+  {
+    "id": "D12-04/solo-1/solver/3",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "18.9959",
+    "actual": "0.940660"
+  },
+  {
+    "id": "D12-04/solo-1/solver/4",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "19.5104",
+    "actual": "0.883260"
+  },
+  {
+    "id": "D12-04/solo-1/solver/5",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "19.8282",
+    "actual": "1.277360"
+  },
+  {
+    "id": "D12-04/solo-1/solver/6",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "18.9812",
+    "actual": "1.767500"
+  },
+  {
+    "id": "D12-04/solo-2/solver/0",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "3.90862",
+    "actual": "0.185345"
+  },
+  {
+    "id": "D12-04/solo-2/solver/1",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "4.00018",
+    "actual": "0.083601"
+  },
+  {
+    "id": "D12-04/solo-2/solver/2",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "4.15915",
+    "actual": "0.112726"
+  },
+  {
+    "id": "D12-04/solo-2/solver/3",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "4.27024",
+    "actual": "0.111516"
+  },
+  {
+    "id": "D12-04/solo-2/solver/4",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "4.35382",
+    "actual": "0.089923"
+  },
+  {
+    "id": "D12-04/solo-2/solver/5",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "4.44307",
+    "actual": "0.183798"
+  },
+  {
+    "id": "D12-04/solo-3/solver/0",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "6.15829",
+    "actual": "0.529560"
+  },
+  {
+    "id": "D12-04/solo-3/solver/1",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "6.52866",
+    "actual": "0.528320"
+  },
+  {
+    "id": "D12-04/solo-3/solver/2",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "6.82392",
+    "actual": "0.236320"
+  },
+  {
+    "id": "D12-04/solo-3/solver/3",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "7.01447",
+    "actual": "0.605930"
+  },
+  {
+    "id": "D12-04/solo-3/solver/4",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "7.77815",
+    "actual": "0.609440"
+  },
+  {
+    "id": "D12-04/solo-3/solver/5",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "8.27876",
+    "actual": "0.550190"
+  },
+  {
+    "id": "D12-04/solo-3/solver/6",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "7.78148",
+    "actual": "0.669840"
+  },
+  {
+    "id": "D12-03/solo-1/solver/0",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "16.3912",
+    "actual": "2.086000"
+  },
+  {
+    "id": "D12-03/solo-2/solver/0",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "3.58291",
+    "actual": "0.134210"
+  },
+  {
+    "id": "D12-03/solo-3/solver/0",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "5.58442",
+    "actual": "1.083370"
+  }
+]

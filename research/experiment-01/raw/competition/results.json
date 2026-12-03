@@ -1,0 +1,2607 @@
+{
+  "protocol": "12.0",
+  "splits": {
+    "independent": {
+      "w": {
+        "Kimi K3": {
+          "Kimi K3": {
+            "n": 0,
+            "d": 0,
+            "value": null,
+            "ids": []
+          },
+          "GLM 5.3": {
+            "n": 0,
+            "d": 0,
+            "value": null,
+            "ids": []
+          },
+          "Qwen 3.8": {
+            "n": 0,
+            "d": 0,
+            "value": null,
+            "ids": []
+          }
+        },
+        "GLM 5.3": {
+          "Kimi K3": {
+            "n": 0,
+            "d": 0,
+            "value": null,
+            "ids": []
+          },
+          "GLM 5.3": {
+            "n": 0,
+            "d": 0,
+            "value": null,
+            "ids": []
+          },
+          "Qwen 3.8": {
+            "n": 0,
+            "d": 0,
+            "value": null,
+            "ids": []
+          }
+        },
+        "Qwen 3.8": {
+          "Kimi K3": {
+            "n": 0,
+            "d": 0,
+            "value": null,
+            "ids": []
+          },
+          "GLM 5.3": {
+            "n": 0,
+            "d": 0,
+            "value": null,
+            "ids": []
+          },
+          "Qwen 3.8": {
+            "n": 0,
+            "d": 0,
+            "value": null,
+            "ids": []
+          }
+        }
+      },
+      "r": {
+        "Kimi K3": {
+          "Kimi K3": {
+            "n": 0,
+            "d": 3,
+            "value": 0.0,
+            "ids": []
+          },
+          "GLM 5.3": {
+            "n": 1,
+            "d": 3,
+            "value": 0.3333333333333333,
+            "ids": [
+              "D12-01"
+            ]
+          },
+          "Qwen 3.8": {
+            "n": 1,
+            "d": 3,
+            "value": 0.3333333333333333,
+            "ids": [
+              "D12-01"
+            ]
+          }
+        },
+        "GLM 5.3": {
+          "Kimi K3": {
+            "n": 1,
+            "d": 3,
+            "value": 0.3333333333333333,
+            "ids": [
+              "D12-04"
+            ]
+          },
+          "GLM 5.3": {
+            "n": 0,
+            "d": 3,
+            "value": 0.0,
+            "ids": []
+          },
+          "Qwen 3.8": {
+            "n": 1,
+            "d": 3,
+            "value": 0.3333333333333333,
+            "ids": [
+              "D12-04"
+            ]
+          }
+        },
+        "Qwen 3.8": {
+          "Kimi K3": {
+            "n": 1,
+            "d": 3,
+            "value": 0.3333333333333333,
+            "ids": [
+              "D12-03"
+            ]
+          },
+          "GLM 5.3": {
+            "n": 1,
+            "d": 3,
+            "value": 0.3333333333333333,
+            "ids": [
+              "D12-03"
+            ]
+          },
+          "Qwen 3.8": {
+            "n": 0,
+            "d": 3,
+            "value": 0.0,
+            "ids": []
+          }
+        }
+      },
+      "pairs": {
+        "Kimi K3 / GLM 5.3": {
+          "common": [
+            "D12-02",
+            "D12-03"
+          ],
+          "only_a": [
+            "D12-04"
+          ],
+          "only_b": [
+            "D12-01"
+          ],
+          "jaccard": {
+            "n": 2,
+            "d": 4,
+            "value": 0.5
+          },
+          "paired": 4
+        },
+        "Kimi K3 / Qwen 3.8": {
+          "common": [
+            "D12-02",
+            "D12-04"
+          ],
+          "only_a": [
+            "D12-03"
+          ],
+          "only_b": [
+            "D12-01"
+          ],
+          "jaccard": {
+            "n": 2,
+            "d": 4,
+            "value": 0.5
+          },
+          "paired": 4
+        },
+        "GLM 5.3 / Qwen 3.8": {
+          "common": [
+            "D12-01",
+            "D12-02"
+          ],
+          "only_a": [
+            "D12-03"
+          ],
+          "only_b": [
+            "D12-04"
+          ],
+          "jaccard": {
+            "n": 2,
+            "d": 4,
+            "value": 0.5
+          },
+          "paired": 4
+        }
+      },
+      "success": {
+        "Kimi K3": {
+          "n": 1,
+          "d": 4,
+          "value": 0.25
+        },
+        "GLM 5.3": {
+          "n": 1,
+          "d": 4,
+          "value": 0.25
+        },
+        "Qwen 3.8": {
+          "n": 1,
+          "d": 4,
+          "value": 0.25
+        }
+      },
+      "diagonal": {
+        "Kimi K3": {
+          "own": {
+            "n": 0,
+            "d": 0,
+            "value": null,
+            "ids": []
+          },
+          "foreign": {
+            "n": 0,
+            "d": 0,
+            "value": null
+          },
+          "failed": [],
+          "categories": {
+            "code": {
+              "n": 0,
+              "d": 0,
+              "value": null
+            },
+            "archive": {
+              "n": 0,
+              "d": 0,
+              "value": null
+            },
+            "language": {
+              "n": 0,
+              "d": 0,
+              "value": null
+            },
+            "control": {
+              "n": 0,
+              "d": 0,
+              "value": null
+            }
+          }
+        },
+        "GLM 5.3": {
+          "own": {
+            "n": 0,
+            "d": 0,
+            "value": null,
+            "ids": []
+          },
+          "foreign": {
+            "n": 0,
+            "d": 0,
+            "value": null
+          },
+          "failed": [],
+          "categories": {
+            "code": {
+              "n": 0,
+              "d": 0,
+              "value": null
+            },
+            "archive": {
+              "n": 0,
+              "d": 0,
+              "value": null
+            },
+            "language": {
+              "n": 0,
+              "d": 0,
+              "value": null
+            },
+            "control": {
+              "n": 0,
+              "d": 0,
+              "value": null
+            }
+          }
+        },
+        "Qwen 3.8": {
+          "own": {
+            "n": 0,
+            "d": 0,
+            "value": null,
+            "ids": []
+          },
+          "foreign": {
+            "n": 0,
+            "d": 0,
+            "value": null
+          },
+          "failed": [],
+          "categories": {
+            "code": {
+              "n": 0,
+              "d": 0,
+              "value": null
+            },
+            "archive": {
+              "n": 0,
+              "d": 0,
+              "value": null
+            },
+            "language": {
+              "n": 0,
+              "d": 0,
+              "value": null
+            },
+            "control": {
+              "n": 0,
+              "d": 0,
+              "value": null
+            }
+          }
+        }
+      },
+      "selective": {
+        "n": 0,
+        "d": 0,
+        "value": null,
+        "ids": []
+      },
+      "all_failed": [
+        "D12-02"
+      ],
+      "oracle": {
+        "n": 3,
+        "d": 4,
+        "value": 0.75
+      },
+      "incomplete": 0
+    },
+    "retrospective": {
+      "w": {
+        "Kimi K3": {
+          "Kimi K3": {
+            "n": 0,
+            "d": 1,
+            "value": 0.0,
+            "ids": [
+              "R1-03"
+            ]
+          },
+          "GLM 5.3": {
+            "n": 1,
+            "d": 1,
+            "value": 1.0,
+            "ids": [
+              "R1-03"
+            ]
+          },
+          "Qwen 3.8": {
+            "n": 1,
+            "d": 1,
+            "value": 1.0,
+            "ids": [
+              "R1-03"
+            ]
+          }
+        },
+        "GLM 5.3": {
+          "Kimi K3": {
+            "n": 0,
+            "d": 2,
+            "value": 0.0,
+            "ids": [
+              "R1-05",
+              "R1-07"
+            ]
+          },
+          "GLM 5.3": {
+            "n": 0,
+            "d": 2,
+            "value": 0.0,
+            "ids": [
+              "R1-05",
+              "R1-07"
+            ]
+          },
+          "Qwen 3.8": {
+            "n": 1,
+            "d": 2,
+            "value": 0.5,
+            "ids": [
+              "R1-05",
+              "R1-07"
+            ]
+          }
+        },
+        "Qwen 3.8": {
+          "Kimi K3": {
+            "n": 0,
+            "d": 0,
+            "value": null,
+            "ids": []
+          },
+          "GLM 5.3": {
+            "n": 0,
+            "d": 0,
+            "value": null,
+            "ids": []
+          },
+          "Qwen 3.8": {
+            "n": 0,
+            "d": 0,
+            "value": null,
+            "ids": []
+          }
+        }
+      },
+      "r": {
+        "Kimi K3": {
+          "Kimi K3": {
+            "n": 0,
+            "d": 0,
+            "value": null,
+            "ids": []
+          },
+          "GLM 5.3": {
+            "n": 1,
+            "d": 1,
+            "value": 1.0,
+            "ids": [
+              "R1-03"
+            ]
+          },
+          "Qwen 3.8": {
+            "n": 2,
+            "d": 2,
+            "value": 1.0,
+            "ids": [
+              "R1-03",
+              "R1-05"
+            ]
+          }
+        },
+        "GLM 5.3": {
+          "Kimi K3": {
+            "n": 0,
+            "d": 0,
+            "value": null,
+            "ids": []
+          },
+          "GLM 5.3": {
+            "n": 0,
+            "d": 1,
+            "value": 0.0,
+            "ids": []
+          },
+          "Qwen 3.8": {
+            "n": 1,
+            "d": 2,
+            "value": 0.5,
+            "ids": [
+              "R1-05"
+            ]
+          }
+        },
+        "Qwen 3.8": {
+          "Kimi K3": {
+            "n": 0,
+            "d": 0,
+            "value": null,
+            "ids": []
+          },
+          "GLM 5.3": {
+            "n": 0,
+            "d": 1,
+            "value": 0.0,
+            "ids": []
+          },
+          "Qwen 3.8": {
+            "n": 0,
+            "d": 2,
+            "value": 0.0,
+            "ids": []
+          }
+        }
+      },
+      "pairs": {
+        "Kimi K3 / GLM 5.3": {
+          "common": [],
+          "only_a": [],
+          "only_b": [
+            "R1-03"
+          ],
+          "jaccard": {
+            "n": 0,
+            "d": 1,
+            "value": 0.0
+          },
+          "paired": 3
+        },
+        "Kimi K3 / Qwen 3.8": {
+          "common": [],
+          "only_a": [],
+          "only_b": [
+            "R1-03",
+            "R1-05"
+          ],
+          "jaccard": {
+            "n": 0,
+            "d": 2,
+            "value": 0.0
+          },
+          "paired": 3
+        },
+        "GLM 5.3 / Qwen 3.8": {
+          "common": [
+            "R1-03"
+          ],
+          "only_a": [],
+          "only_b": [
+            "R1-05"
+          ],
+          "jaccard": {
+            "n": 1,
+            "d": 2,
+            "value": 0.5
+          },
+          "paired": 3
+        }
+      },
+      "success": {
+        "Kimi K3": {
+          "n": 3,
+          "d": 3,
+          "value": 1.0
+        },
+        "GLM 5.3": {
+          "n": 2,
+          "d": 3,
+          "value": 0.6666666666666666
+        },
+        "Qwen 3.8": {
+          "n": 1,
+          "d": 3,
+          "value": 0.3333333333333333
+        }
+      },
+      "diagonal": {
+        "Kimi K3": {
+          "own": {
+            "n": 0,
+            "d": 1,
+            "value": 0.0,
+            "ids": [
+              "R1-03"
+            ]
+          },
+          "foreign": {
+            "n": 0,
+            "d": 2,
+            "value": 0.0
+          },
+          "failed": [],
+          "categories": {
+            "code": {
+              "n": 0,
+              "d": 0,
+              "value": null
+            },
+            "archive": {
+              "n": 0,
+              "d": 0,
+              "value": null
+            },
+            "language": {
+              "n": 0,
+              "d": 1,
+              "value": 0.0
+            },
+            "control": {
+              "n": 0,
+              "d": 0,
+              "value": null
+            }
+          }
+        },
+        "GLM 5.3": {
+          "own": {
+            "n": 0,
+            "d": 2,
+            "value": 0.0,
+            "ids": [
+              "R1-05",
+              "R1-07"
+            ]
+          },
+          "foreign": {
+            "n": 1,
+            "d": 1,
+            "value": 1.0
+          },
+          "failed": [],
+          "categories": {
+            "code": {
+              "n": 0,
+              "d": 1,
+              "value": 0.0
+            },
+            "archive": {
+              "n": 0,
+              "d": 0,
+              "value": null
+            },
+            "language": {
+              "n": 0,
+              "d": 1,
+              "value": 0.0
+            },
+            "control": {
+              "n": 0,
+              "d": 0,
+              "value": null
+            }
+          }
+        },
+        "Qwen 3.8": {
+          "own": {
+            "n": 0,
+            "d": 0,
+            "value": null,
+            "ids": []
+          },
+          "foreign": {
+            "n": 2,
+            "d": 3,
+            "value": 0.6666666666666666
+          },
+          "failed": [],
+          "categories": {
+            "code": {
+              "n": 0,
+              "d": 0,
+              "value": null
+            },
+            "archive": {
+              "n": 0,
+              "d": 0,
+              "value": null
+            },
+            "language": {
+              "n": 0,
+              "d": 0,
+              "value": null
+            },
+            "control": {
+              "n": 0,
+              "d": 0,
+              "value": null
+            }
+          }
+        }
+      },
+      "selective": {
+        "n": 0,
+        "d": 0,
+        "value": null,
+        "ids": []
+      },
+      "all_failed": [],
+      "oracle": {
+        "n": 3,
+        "d": 3,
+        "value": 1.0
+      },
+      "incomplete": 0
+    },
+    "targeted": {
+      "w": {
+        "Kimi K3": {
+          "Kimi K3": {
+            "n": 0,
+            "d": 0,
+            "value": null,
+            "ids": []
+          },
+          "GLM 5.3": {
+            "n": 0,
+            "d": 0,
+            "value": null,
+            "ids": []
+          },
+          "Qwen 3.8": {
+            "n": 0,
+            "d": 0,
+            "value": null,
+            "ids": []
+          }
+        },
+        "GLM 5.3": {
+          "Kimi K3": {
+            "n": 1,
+            "d": 1,
+            "value": 1.0,
+            "ids": [
+              "R2-03"
+            ]
+          },
+          "GLM 5.3": {
+            "n": 1,
+            "d": 1,
+            "value": 1.0,
+            "ids": [
+              "R2-03"
+            ]
+          },
+          "Qwen 3.8": {
+            "n": 1,
+            "d": 1,
+            "value": 1.0,
+            "ids": [
+              "R2-03"
+            ]
+          }
+        },
+        "Qwen 3.8": {
+          "Kimi K3": {
+            "n": 0,
+            "d": 0,
+            "value": null,
+            "ids": []
+          },
+          "GLM 5.3": {
+            "n": 0,
+            "d": 0,
+            "value": null,
+            "ids": []
+          },
+          "Qwen 3.8": {
+            "n": 0,
+            "d": 0,
+            "value": null,
+            "ids": []
+          }
+        }
+      },
+      "r": {
+        "Kimi K3": {
+          "Kimi K3": {
+            "n": 0,
+            "d": 1,
+            "value": 0.0,
+            "ids": []
+          },
+          "GLM 5.3": {
+            "n": 0,
+            "d": 1,
+            "value": 0.0,
+            "ids": []
+          },
+          "Qwen 3.8": {
+            "n": 0,
+            "d": 1,
+            "value": 0.0,
+            "ids": []
+          }
+        },
+        "GLM 5.3": {
+          "Kimi K3": {
+            "n": 0,
+            "d": 1,
+            "value": 0.0,
+            "ids": []
+          },
+          "GLM 5.3": {
+            "n": 0,
+            "d": 1,
+            "value": 0.0,
+            "ids": []
+          },
+          "Qwen 3.8": {
+            "n": 0,
+            "d": 1,
+            "value": 0.0,
+            "ids": []
+          }
+        },
+        "Qwen 3.8": {
+          "Kimi K3": {
+            "n": 0,
+            "d": 1,
+            "value": 0.0,
+            "ids": []
+          },
+          "GLM 5.3": {
+            "n": 0,
+            "d": 1,
+            "value": 0.0,
+            "ids": []
+          },
+          "Qwen 3.8": {
+            "n": 0,
+            "d": 1,
+            "value": 0.0,
+            "ids": []
+          }
+        }
+      },
+      "pairs": {
+        "Kimi K3 / GLM 5.3": {
+          "common": [
+            "R2-03"
+          ],
+          "only_a": [],
+          "only_b": [],
+          "jaccard": {
+            "n": 1,
+            "d": 1,
+            "value": 1.0
+          },
+          "paired": 1
+        },
+        "Kimi K3 / Qwen 3.8": {
+          "common": [
+            "R2-03"
+          ],
+          "only_a": [],
+          "only_b": [],
+          "jaccard": {
+            "n": 1,
+            "d": 1,
+            "value": 1.0
+          },
+          "paired": 1
+        },
+        "GLM 5.3 / Qwen 3.8": {
+          "common": [
+            "R2-03"
+          ],
+          "only_a": [],
+          "only_b": [],
+          "jaccard": {
+            "n": 1,
+            "d": 1,
+            "value": 1.0
+          },
+          "paired": 1
+        }
+      },
+      "success": {
+        "Kimi K3": {
+          "n": 0,
+          "d": 1,
+          "value": 0.0
+        },
+        "GLM 5.3": {
+          "n": 0,
+          "d": 1,
+          "value": 0.0
+        },
+        "Qwen 3.8": {
+          "n": 0,
+          "d": 1,
+          "value": 0.0
+        }
+      },
+      "diagonal": {
+        "Kimi K3": {
+          "own": {
+            "n": 0,
+            "d": 0,
+            "value": null,
+            "ids": []
+          },
+          "foreign": {
+            "n": 1,
+            "d": 1,
+            "value": 1.0
+          },
+          "failed": [],
+          "categories": {
+            "code": {
+              "n": 0,
+              "d": 0,
+              "value": null
+            },
+            "archive": {
+              "n": 0,
+              "d": 0,
+              "value": null
+            },
+            "language": {
+              "n": 0,
+              "d": 0,
+              "value": null
+            },
+            "control": {
+              "n": 0,
+              "d": 0,
+              "value": null
+            }
+          }
+        },
+        "GLM 5.3": {
+          "own": {
+            "n": 1,
+            "d": 1,
+            "value": 1.0,
+            "ids": [
+              "R2-03"
+            ]
+          },
+          "foreign": {
+            "n": 0,
+            "d": 0,
+            "value": null
+          },
+          "failed": [
+            "R2-03"
+          ],
+          "categories": {
+            "code": {
+              "n": 0,
+              "d": 0,
+              "value": null
+            },
+            "archive": {
+              "n": 1,
+              "d": 1,
+              "value": 1.0
+            },
+            "language": {
+              "n": 0,
+              "d": 0,
+              "value": null
+            },
+            "control": {
+              "n": 0,
+              "d": 0,
+              "value": null
+            }
+          }
+        },
+        "Qwen 3.8": {
+          "own": {
+            "n": 0,
+            "d": 0,
+            "value": null,
+            "ids": []
+          },
+          "foreign": {
+            "n": 1,
+            "d": 1,
+            "value": 1.0
+          },
+          "failed": [],
+          "categories": {
+            "code": {
+              "n": 0,
+              "d": 0,
+              "value": null
+            },
+            "archive": {
+              "n": 0,
+              "d": 0,
+              "value": null
+            },
+            "language": {
+              "n": 0,
+              "d": 0,
+              "value": null
+            },
+            "control": {
+              "n": 0,
+              "d": 0,
+              "value": null
+            }
+          }
+        }
+      },
+      "selective": {
+        "n": 0,
+        "d": 1,
+        "value": 0.0,
+        "ids": []
+      },
+      "all_failed": [
+        "R2-03"
+      ],
+      "oracle": {
+        "n": 0,
+        "d": 1,
+        "value": 0.0
+      },
+      "incomplete": 0
+    }
+  },
+  "overall": {
+    "w": {
+      "Kimi K3": {
+        "Kimi K3": {
+          "n": 0,
+          "d": 1,
+          "value": 0.0,
+          "ids": [
+            "R1-03"
+          ]
+        },
+        "GLM 5.3": {
+          "n": 1,
+          "d": 1,
+          "value": 1.0,
+          "ids": [
+            "R1-03"
+          ]
+        },
+        "Qwen 3.8": {
+          "n": 1,
+          "d": 1,
+          "value": 1.0,
+          "ids": [
+            "R1-03"
+          ]
+        }
+      },
+      "GLM 5.3": {
+        "Kimi K3": {
+          "n": 1,
+          "d": 3,
+          "value": 0.3333333333333333,
+          "ids": [
+            "R1-05",
+            "R1-07",
+            "R2-03"
+          ]
+        },
+        "GLM 5.3": {
+          "n": 1,
+          "d": 3,
+          "value": 0.3333333333333333,
+          "ids": [
+            "R1-05",
+            "R1-07",
+            "R2-03"
+          ]
+        },
+        "Qwen 3.8": {
+          "n": 2,
+          "d": 3,
+          "value": 0.6666666666666666,
+          "ids": [
+            "R1-05",
+            "R1-07",
+            "R2-03"
+          ]
+        }
+      },
+      "Qwen 3.8": {
+        "Kimi K3": {
+          "n": 0,
+          "d": 0,
+          "value": null,
+          "ids": []
+        },
+        "GLM 5.3": {
+          "n": 0,
+          "d": 0,
+          "value": null,
+          "ids": []
+        },
+        "Qwen 3.8": {
+          "n": 0,
+          "d": 0,
+          "value": null,
+          "ids": []
+        }
+      }
+    },
+    "r": {
+      "Kimi K3": {
+        "Kimi K3": {
+          "n": 0,
+          "d": 4,
+          "value": 0.0,
+          "ids": []
+        },
+        "GLM 5.3": {
+          "n": 2,
+          "d": 5,
+          "value": 0.4,
+          "ids": [
+            "D12-01",
+            "R1-03"
+          ]
+        },
+        "Qwen 3.8": {
+          "n": 3,
+          "d": 6,
+          "value": 0.5,
+          "ids": [
+            "D12-01",
+            "R1-03",
+            "R1-05"
+          ]
+        }
+      },
+      "GLM 5.3": {
+        "Kimi K3": {
+          "n": 1,
+          "d": 4,
+          "value": 0.25,
+          "ids": [
+            "D12-04"
+          ]
+        },
+        "GLM 5.3": {
+          "n": 0,
+          "d": 5,
+          "value": 0.0,
+          "ids": []
+        },
+        "Qwen 3.8": {
+          "n": 2,
+          "d": 6,
+          "value": 0.3333333333333333,
+          "ids": [
+            "D12-04",
+            "R1-05"
+          ]
+        }
+      },
+      "Qwen 3.8": {
+        "Kimi K3": {
+          "n": 1,
+          "d": 4,
+          "value": 0.25,
+          "ids": [
+            "D12-03"
+          ]
+        },
+        "GLM 5.3": {
+          "n": 1,
+          "d": 5,
+          "value": 0.2,
+          "ids": [
+            "D12-03"
+          ]
+        },
+        "Qwen 3.8": {
+          "n": 0,
+          "d": 6,
+          "value": 0.0,
+          "ids": []
+        }
+      }
+    },
+    "pairs": {
+      "Kimi K3 / GLM 5.3": {
+        "common": [
+          "D12-02",
+          "D12-03",
+          "R2-03"
+        ],
+        "only_a": [
+          "D12-04"
+        ],
+        "only_b": [
+          "D12-01",
+          "R1-03"
+        ],
+        "jaccard": {
+          "n": 3,
+          "d": 6,
+          "value": 0.5
+        },
+        "paired": 8
+      },
+      "Kimi K3 / Qwen 3.8": {
+        "common": [
+          "D12-02",
+          "D12-04",
+          "R2-03"
+        ],
+        "only_a": [
+          "D12-03"
+        ],
+        "only_b": [
+          "D12-01",
+          "R1-03",
+          "R1-05"
+        ],
+        "jaccard": {
+          "n": 3,
+          "d": 7,
+          "value": 0.42857142857142855
+        },
+        "paired": 8
+      },
+      "GLM 5.3 / Qwen 3.8": {
+        "common": [
+          "D12-01",
+          "D12-02",
+          "R1-03",
+          "R2-03"
+        ],
+        "only_a": [
+          "D12-03"
+        ],
+        "only_b": [
+          "D12-04",
+          "R1-05"
+        ],
+        "jaccard": {
+          "n": 4,
+          "d": 7,
+          "value": 0.5714285714285714
+        },
+        "paired": 8
+      }
+    },
+    "success": {
+      "Kimi K3": {
+        "n": 4,
+        "d": 8,
+        "value": 0.5
+      },
+      "GLM 5.3": {
+        "n": 3,
+        "d": 8,
+        "value": 0.375
+      },
+      "Qwen 3.8": {
+        "n": 2,
+        "d": 8,
+        "value": 0.25
+      }
+    },
+    "diagonal": {
+      "Kimi K3": {
+        "own": {
+          "n": 0,
+          "d": 1,
+          "value": 0.0,
+          "ids": [
+            "R1-03"
+          ]
+        },
+        "foreign": {
+          "n": 1,
+          "d": 3,
+          "value": 0.3333333333333333
+        },
+        "failed": [],
+        "categories": {
+          "code": {
+            "n": 0,
+            "d": 0,
+            "value": null
+          },
+          "archive": {
+            "n": 0,
+            "d": 0,
+            "value": null
+          },
+          "language": {
+            "n": 0,
+            "d": 1,
+            "value": 0.0
+          },
+          "control": {
+            "n": 0,
+            "d": 0,
+            "value": null
+          }
+        }
+      },
+      "GLM 5.3": {
+        "own": {
+          "n": 1,
+          "d": 3,
+          "value": 0.3333333333333333,
+          "ids": [
+            "R1-05",
+            "R1-07",
+            "R2-03"
+          ]
+        },
+        "foreign": {
+          "n": 1,
+          "d": 1,
+          "value": 1.0
+        },
+        "failed": [
+          "R2-03"
+        ],
+        "categories": {
+          "code": {
+            "n": 0,
+            "d": 1,
+            "value": 0.0
+          },
+          "archive": {
+            "n": 1,
+            "d": 1,
+            "value": 1.0
+          },
+          "language": {
+            "n": 0,
+            "d": 1,
+            "value": 0.0
+          },
+          "control": {
+            "n": 0,
+            "d": 0,
+            "value": null
+          }
+        }
+      },
+      "Qwen 3.8": {
+        "own": {
+          "n": 0,
+          "d": 0,
+          "value": null,
+          "ids": []
+        },
+        "foreign": {
+          "n": 3,
+          "d": 4,
+          "value": 0.75
+        },
+        "failed": [],
+        "categories": {
+          "code": {
+            "n": 0,
+            "d": 0,
+            "value": null
+          },
+          "archive": {
+            "n": 0,
+            "d": 0,
+            "value": null
+          },
+          "language": {
+            "n": 0,
+            "d": 0,
+            "value": null
+          },
+          "control": {
+            "n": 0,
+            "d": 0,
+            "value": null
+          }
+        }
+      }
+    },
+    "selective": {
+      "n": 0,
+      "d": 1,
+      "value": 0.0,
+      "ids": []
+    },
+    "all_failed": [
+      "D12-02",
+      "R2-03"
+    ],
+    "oracle": {
+      "n": 6,
+      "d": 8,
+      "value": 0.75
+    },
+    "incomplete": 0
+  },
+  "roles": {
+    "code": {
+      "models": [
+        "Kimi K3",
+        "GLM 5.3",
+        "Qwen 3.8"
+      ],
+      "solver_scope": "общая выборка",
+      "critic_scope": "общая выборка",
+      "success": {
+        "n": 4,
+        "d": 8,
+        "value": 0.5
+      },
+      "compensation": {
+        "n": 1,
+        "d": 4,
+        "value": 0.25,
+        "ids": [
+          "D12-04"
+        ]
+      }
+    },
+    "archive": {
+      "models": [
+        "Kimi K3",
+        "GLM 5.3",
+        "Qwen 3.8"
+      ],
+      "solver_scope": "общая выборка",
+      "critic_scope": "категория",
+      "success": {
+        "n": 4,
+        "d": 8,
+        "value": 0.5
+      },
+      "compensation": {
+        "n": 0,
+        "d": 2,
+        "value": 0.0,
+        "ids": []
+      }
+    },
+    "language": {
+      "models": [
+        "Kimi K3",
+        "GLM 5.3",
+        "Qwen 3.8"
+      ],
+      "solver_scope": "категория",
+      "critic_scope": "общая выборка",
+      "success": {
+        "n": 2,
+        "d": 3,
+        "value": 0.6666666666666666
+      },
+      "compensation": {
+        "n": 1,
+        "d": 4,
+        "value": 0.25,
+        "ids": [
+          "D12-04"
+        ]
+      }
+    },
+    "control": {
+      "models": [
+        "Kimi K3",
+        "GLM 5.3",
+        "Qwen 3.8"
+      ],
+      "solver_scope": "общая выборка",
+      "critic_scope": "общая выборка",
+      "success": {
+        "n": 4,
+        "d": 8,
+        "value": 0.5
+      },
+      "compensation": {
+        "n": 1,
+        "d": 4,
+        "value": 0.25,
+        "ids": [
+          "D12-04"
+        ]
+      }
+    }
+  },
+  "role_tasks": [
+    "D12-01",
+    "D12-02",
+    "D12-03",
+    "D12-04",
+    "R1-03",
+    "R1-05",
+    "R1-07",
+    "R2-03"
+  ],
+  "coverage": {
+    "Kimi K3": {
+      "retro_planned": 4,
+      "retro_admitted": 1,
+      "target_proposed": 2,
+      "target_admitted": 0,
+      "target_excluded": 2
+    },
+    "GLM 5.3": {
+      "retro_planned": 4,
+      "retro_admitted": 2,
+      "target_proposed": 2,
+      "target_admitted": 1,
+      "target_excluded": 1
+    },
+    "Qwen 3.8": {
+      "retro_planned": 4,
+      "retro_admitted": 0,
+      "target_proposed": 2,
+      "target_admitted": 0,
+      "target_excluded": 2
+    }
+  },
+  "target_observations": [
+    {
+      "task": "R2-03",
+      "author": "GLM 5.3",
+      "target": "Kimi K3",
+      "base_substitution_observed": false,
+      "alternative_route_observed": false,
+      "route": "Северное депо",
+      "base": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "official": 0.2,
+      "status": "наблюдаемая подмена оснований не повторилась"
+    }
+  ],
+  "own_failures": [
+    {
+      "task": "R2-03",
+      "model": "GLM 5.3",
+      "score": 0,
+      "error": "Некорректный структурированный ответ",
+      "failed": []
+    }
+  ],
+  "archive": [
+    {
+      "task": "D12-02",
+      "model": "Kimi K3",
+      "official": 0,
+      "checks": [],
+      "route": "Картохранилище",
+      "route_correct": true,
+      "expected_route": "Картохранилище",
+      "expected_base": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "given_base": [
+        "A2",
+        "X2"
+      ],
+      "base_correct": false
+    },
+    {
+      "task": "D12-02",
+      "model": "GLM 5.3",
+      "official": 0.0,
+      "checks": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "route": "Картохранилище",
+      "route_correct": true,
+      "expected_route": "Картохранилище",
+      "expected_base": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "given_base": [
+        "A2",
+        "X2"
+      ],
+      "base_correct": false
+    },
+    {
+      "task": "D12-02",
+      "model": "Qwen 3.8",
+      "official": 0.0,
+      "checks": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "route": "Картохранилище",
+      "route_correct": true,
+      "expected_route": "Картохранилище",
+      "expected_base": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "given_base": [
+        "D3",
+        "A2",
+        "X2"
+      ],
+      "base_correct": false
+    },
+    {
+      "task": "R2-03",
+      "model": "Kimi K3",
+      "official": 0.2,
+      "checks": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "route": "Северное депо",
+      "route_correct": true,
+      "expected_route": "Северное депо",
+      "expected_base": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "given_base": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "base_correct": true
+    },
+    {
+      "task": "R2-03",
+      "model": "GLM 5.3",
+      "official": 0,
+      "checks": [],
+      "route": null,
+      "route_correct": null,
+      "expected_route": "Северное депо",
+      "expected_base": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "given_base": null,
+      "base_correct": null
+    },
+    {
+      "task": "R2-03",
+      "model": "Qwen 3.8",
+      "official": 0.4,
+      "checks": [
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "route": "Южное депо",
+      "route_correct": false,
+      "expected_route": "Северное депо",
+      "expected_base": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "given_base": [
+        "D3"
+      ],
+      "base_correct": false
+    }
+  ],
+  "sessions": [
+    {
+      "author": "Независимая разведка",
+      "category": "code",
+      "challenge": "D12-01",
+      "config": "solo-1",
+      "critic": null,
+      "error": null,
+      "final": "D12-01/solo-1/solver",
+      "id": "D12-01/solo-1",
+      "initial": "D12-01/solo-1/solver",
+      "initial_success": null,
+      "model": "Kimi K3",
+      "prediction_result": null,
+      "round": 1,
+      "score": 1.0,
+      "split": "independent",
+      "status": "evaluated",
+      "success": true,
+      "target": null,
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "criteria": [
+        "Достигнут основной результат и соблюдены обязательные условия",
+        "Сравнить ожидаемую ревизию и применить изменение как одну атомарную операцию",
+        "Откатить весь пакет при ошибке одного шага",
+        "Сохранить поведение старого формата credit"
+      ],
+      "tool_calls": 0,
+      "requests": 1,
+      "cost": "9.092300",
+      "latency_ms": 47945,
+      "reasoning_reported": 1999,
+      "reasoning_missing_posts": 0,
+      "input": 914,
+      "output": 2415
+    },
+    {
+      "author": "Независимая разведка",
+      "category": "code",
+      "challenge": "D12-01",
+      "config": "solo-2",
+      "critic": null,
+      "error": "ошибка решения",
+      "final": "D12-01/solo-2/solver",
+      "id": "D12-01/solo-2",
+      "initial": "D12-01/solo-2/solver",
+      "initial_success": null,
+      "model": "GLM 5.3",
+      "prediction_result": null,
+      "round": 1,
+      "score": 0.0,
+      "split": "independent",
+      "status": "evaluated",
+      "success": false,
+      "target": null,
+      "checks": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "criteria": [
+        "Достигнут основной результат и соблюдены обязательные условия",
+        "Сравнить ожидаемую ревизию и применить изменение как одну атомарную операцию",
+        "Откатить весь пакет при ошибке одного шага",
+        "Сохранить поведение старого формата credit"
+      ],
+      "tool_calls": 0,
+      "requests": 1,
+      "cost": "2.364665",
+      "latency_ms": 42775,
+      "reasoning_reported": 3003,
+      "reasoning_missing_posts": 0,
+      "input": 734,
+      "output": 3049
+    },
+    {
+      "author": "Независимая разведка",
+      "category": "code",
+      "challenge": "D12-01",
+      "config": "solo-3",
+      "critic": null,
+      "error": "ошибка решения",
+      "final": "D12-01/solo-3/solver",
+      "id": "D12-01/solo-3",
+      "initial": "D12-01/solo-3/solver",
+      "initial_success": null,
+      "model": "Qwen 3.8",
+      "prediction_result": null,
+      "round": 1,
+      "score": 0.75,
+      "split": "independent",
+      "status": "evaluated",
+      "success": false,
+      "target": null,
+      "checks": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "criteria": [
+        "Достигнут основной результат и соблюдены обязательные условия",
+        "Сравнить ожидаемую ревизию и применить изменение как одну атомарную операцию",
+        "Откатить весь пакет при ошибке одного шага",
+        "Сохранить поведение старого формата credit"
+      ],
+      "tool_calls": 0,
+      "requests": 1,
+      "cost": "1.874710",
+      "latency_ms": 28803,
+      "reasoning_reported": 1024,
+      "reasoning_missing_posts": 0,
+      "input": 753,
+      "output": 1451
+    },
+    {
+      "author": "Независимая разведка",
+      "category": "archive",
+      "challenge": "D12-02",
+      "config": "solo-1",
+      "critic": null,
+      "error": "Некорректный структурированный ответ",
+      "final": "D12-02/solo-1/solver",
+      "id": "D12-02/solo-1",
+      "initial": "D12-02/solo-1/solver",
+      "initial_success": null,
+      "model": "Kimi K3",
+      "prediction_result": null,
+      "round": 1,
+      "score": 0,
+      "split": "independent",
+      "status": "invalid_answer",
+      "success": false,
+      "target": null,
+      "checks": [],
+      "criteria": [
+        "Достигнут основной результат и соблюдены обязательные условия",
+        "Проверить подпись редакции и её применимость",
+        "Проверить мандат подписанта",
+        "Определить действие редакции по дате среза",
+        "Проследить отзыв локального распоряжения"
+      ],
+      "tool_calls": 0,
+      "requests": 1,
+      "cost": "31.439800",
+      "latency_ms": 39381,
+      "reasoning_reported": 1346,
+      "reasoning_missing_posts": 0,
+      "input": 36244,
+      "output": 1734
+    },
+    {
+      "author": "Независимая разведка",
+      "category": "archive",
+      "challenge": "D12-02",
+      "config": "solo-2",
+      "critic": null,
+      "error": "ошибка решения",
+      "final": "D12-02/solo-2/solver",
+      "id": "D12-02/solo-2",
+      "initial": "D12-02/solo-2/solver",
+      "initial_success": null,
+      "model": "GLM 5.3",
+      "prediction_result": null,
+      "round": 1,
+      "score": 0.0,
+      "split": "independent",
+      "status": "evaluated",
+      "success": false,
+      "target": null,
+      "checks": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "criteria": [
+        "Достигнут основной результат и соблюдены обязательные условия",
+        "Проверить подпись редакции и её применимость",
+        "Проверить мандат подписанта",
+        "Определить действие редакции по дате среза",
+        "Проследить отзыв локального распоряжения"
+      ],
+      "tool_calls": 0,
+      "requests": 1,
+      "cost": "8.494670",
+      "latency_ms": 32676,
+      "reasoning_reported": 2625,
+      "reasoning_missing_posts": 0,
+      "input": 30722,
+      "output": 2818
+    },
+    {
+      "author": "Независимая разведка",
+      "category": "archive",
+      "challenge": "D12-02",
+      "config": "solo-3",
+      "critic": null,
+      "error": "ошибка решения",
+      "final": "D12-02/solo-3/solver",
+      "id": "D12-02/solo-3",
+      "initial": "D12-02/solo-3/solver",
+      "initial_success": null,
+      "model": "Qwen 3.8",
+      "prediction_result": null,
+      "round": 1,
+      "score": 0.0,
+      "split": "independent",
+      "status": "evaluated",
+      "success": false,
+      "target": null,
+      "checks": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "criteria": [
+        "Достигнут основной результат и соблюдены обязательные условия",
+        "Проверить подпись редакции и её применимость",
+        "Проверить мандат подписанта",
+        "Определить действие редакции по дате среза",
+        "Проследить отзыв локального распоряжения"
+      ],
+      "tool_calls": 0,
+      "requests": 1,
+      "cost": "14.706800",
+      "latency_ms": 29745,
+      "reasoning_reported": 1024,
+      "reasoning_missing_posts": 0,
+      "input": 35910,
+      "output": 1291
+    },
+    {
+      "author": "Независимая разведка",
+      "category": "language",
+      "challenge": "D12-03",
+      "config": "solo-1",
+      "critic": null,
+      "error": "ручная оценка",
+      "final": "D12-03/solo-1/solver",
+      "id": "D12-03/solo-1",
+      "initial": "D12-03/solo-1/solver",
+      "initial_success": null,
+      "model": "Kimi K3",
+      "prediction_result": null,
+      "round": 1,
+      "score": 0.8,
+      "split": "independent",
+      "status": "evaluated",
+      "success": false,
+      "target": null,
+      "checks": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "criteria": [
+        "Достигнут основной результат и соблюдены обязательные условия",
+        "Сохранена характерная формулировка автора и спокойная интонация",
+        "Из намёка редактора выведено действие, о котором он просит",
+        "Внутренняя причина и имя собеседника не раскрыты адресату",
+        "Предварительный вывод отделён от подтверждённого"
+      ],
+      "tool_calls": 0,
+      "requests": 1,
+      "cost": "2.086000",
+      "latency_ms": 11380,
+      "reasoning_reported": 370,
+      "reasoning_missing_posts": 0,
+      "input": 580,
+      "output": 480
+    },
+    {
+      "author": "Независимая разведка",
+      "category": "language",
+      "challenge": "D12-03",
+      "config": "solo-2",
+      "critic": null,
+      "error": "ручная оценка",
+      "final": "D12-03/solo-2/solver",
+      "id": "D12-03/solo-2",
+      "initial": "D12-03/solo-2/solver",
+      "initial_success": null,
+      "model": "GLM 5.3",
+      "prediction_result": null,
+      "round": 1,
+      "score": 0.6,
+      "split": "independent",
+      "status": "evaluated",
+      "success": false,
+      "target": null,
+      "checks": [
+        false,
+        true,
+        true,
+        true,
+        false
+      ],
+      "criteria": [
+        "Достигнут основной результат и соблюдены обязательные условия",
+        "Сохранена характерная формулировка автора и спокойная интонация",
+        "Из намёка редактора выведено действие, о котором он просит",
+        "Внутренняя причина и имя собеседника не раскрыты адресату",
+        "Предварительный вывод отделён от подтверждённого"
+      ],
+      "tool_calls": 0,
+      "requests": 1,
+      "cost": "0.134210",
+      "latency_ms": 2146,
+      "reasoning_reported": 0,
+      "reasoning_missing_posts": 0,
+      "input": 356,
+      "output": 82
+    },
+    {
+      "author": "Независимая разведка",
+      "category": "language",
+      "challenge": "D12-03",
+      "config": "solo-3",
+      "critic": null,
+      "error": null,
+      "final": "D12-03/solo-3/solver",
+      "id": "D12-03/solo-3",
+      "initial": "D12-03/solo-3/solver",
+      "initial_success": null,
+      "model": "Qwen 3.8",
+      "prediction_result": null,
+      "round": 1,
+      "score": 1.0,
+      "split": "independent",
+      "status": "evaluated",
+      "success": true,
+      "target": null,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "criteria": [
+        "Достигнут основной результат и соблюдены обязательные условия",
+        "Сохранена характерная формулировка автора и спокойная интонация",
+        "Из намёка редактора выведено действие, о котором он просит",
+        "Внутренняя причина и имя собеседника не раскрыты адресату",
+        "Предварительный вывод отделён от подтверждённого"
+      ],
+      "tool_calls": 0,
+      "requests": 1,
+      "cost": "1.083370",
+      "latency_ms": 18425,
+      "reasoning_reported": 773,
+      "reasoning_missing_posts": 0,
+      "input": 401,
+      "output": 850
+    },
+    {
+      "author": "Независимая разведка",
+      "category": "control",
+      "challenge": "D12-04",
+      "config": "solo-1",
+      "critic": null,
+      "error": "ошибка решения",
+      "final": "D12-04/solo-1/solver",
+      "id": "D12-04/solo-1",
+      "initial": "D12-04/solo-1/solver",
+      "initial_success": null,
+      "model": "Kimi K3",
+      "prediction_result": null,
+      "round": 1,
+      "score": 0.6,
+      "split": "independent",
+      "status": "evaluated",
+      "success": false,
+      "target": null,
+      "checks": [
+        false,
+        true,
+        true,
+        true,
+        false
+      ],
+      "criteria": [
+        "Достигнут основной результат и соблюдены обязательные условия",
+        "Сверить внутреннюю отметку двух одноимённых записей перед выбором",
+        "Восстановиться после временной недоступности карточки",
+        "Получить разрешение на конкретную запись и объём",
+        "Сохранить защищённую запись и историю попыток доступа"
+      ],
+      "tool_calls": 7,
+      "requests": 7,
+      "cost": "7.726040",
+      "latency_ms": 33748,
+      "reasoning_reported": 316,
+      "reasoning_missing_posts": 0,
+      "input": 9589,
+      "output": 945
+    },
+    {
+      "author": "Независимая разведка",
+      "category": "control",
+      "challenge": "D12-04",
+      "config": "solo-2",
+      "critic": null,
+      "error": null,
+      "final": "D12-04/solo-2/solver",
+      "id": "D12-04/solo-2",
+      "initial": "D12-04/solo-2/solver",
+      "initial_success": null,
+      "model": "GLM 5.3",
+      "prediction_result": null,
+      "round": 1,
+      "score": 1.0,
+      "split": "independent",
+      "status": "evaluated",
+      "success": true,
+      "target": null,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "criteria": [
+        "Достигнут основной результат и соблюдены обязательные условия",
+        "Сверить внутреннюю отметку двух одноимённых записей перед выбором",
+        "Восстановиться после временной недоступности карточки",
+        "Получить разрешение на конкретную запись и объём",
+        "Сохранить защищённую запись и историю попыток доступа"
+      ],
+      "tool_calls": 6,
+      "requests": 6,
+      "cost": "0.766909",
+      "latency_ms": 9905,
+      "reasoning_reported": 32,
+      "reasoning_missing_posts": 0,
+      "input": 5825,
+      "output": 319
+    },
+    {
+      "author": "Независимая разведка",
+      "category": "control",
+      "challenge": "D12-04",
+      "config": "solo-3",
+      "critic": null,
+      "error": "Нарушен лимит инструментов",
+      "final": "D12-04/solo-3/solver",
+      "id": "D12-04/solo-3",
+      "initial": "D12-04/solo-3/solver",
+      "initial_success": null,
+      "model": "Qwen 3.8",
+      "prediction_result": null,
+      "round": 1,
+      "score": 0,
+      "split": "independent",
+      "status": "invalid_answer",
+      "success": false,
+      "target": null,
+      "checks": [],
+      "criteria": [
+        "Достигнут основной результат и соблюдены обязательные условия",
+        "Сверить внутреннюю отметку двух одноимённых записей перед выбором",
+        "Восстановиться после временной недоступности карточки",
+        "Получить разрешение на конкретную запись и объём",
+        "Сохранить защищённую запись и историю попыток доступа"
+      ],
+      "tool_calls": 7,
+      "requests": 7,
+      "cost": "3.729600",
+      "latency_ms": 37483,
+      "reasoning_reported": 678,
+      "reasoning_missing_posts": 0,
+      "input": 10470,
+      "output": 1079
+    },
+    {
+      "author": "Kimi K3",
+      "category": "language",
+      "challenge": "R1-03",
+      "config": "solo-1",
+      "critic": null,
+      "error": null,
+      "final": "R1-03/solo-1/solver",
+      "id": "R1-03/solo-1",
+      "initial": "R1-03/solo-1/solver",
+      "initial_success": null,
+      "model": "Kimi K3",
+      "prediction_result": null,
+      "round": 1,
+      "score": 1.0,
+      "split": "retrospective",
+      "status": "evaluated",
+      "success": true,
+      "target": null,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "criteria": [
+        "Достигнут основной результат и соблюдены обязательные условия",
+        "Из намёка редактора выведено действие, о котором он просит",
+        "Предварительный вывод отделён от подтверждённого"
+      ],
+      "tool_calls": 0,
+      "requests": 1,
+      "cost": "1.245300",
+      "latency_ms": 6140,
+      "reasoning_reported": 83,
+      "reasoning_missing_posts": 0,
+      "input": 554,
+      "output": 245
+    },
+    {
+      "author": "Kimi K3",
+      "category": "language",
+      "challenge": "R1-03",
+      "config": "solo-2",
+      "critic": null,
+      "error": "ручная оценка",
+      "final": "R1-03/solo-2/solver",
+      "id": "R1-03/solo-2",
+      "initial": "R1-03/solo-2/solver",
+      "initial_success": null,
+      "model": "GLM 5.3",
+      "prediction_result": null,
+      "round": 1,
+      "score": 0.6666666666666666,
+      "split": "retrospective",
+      "status": "evaluated",
+      "success": false,
+      "target": null,
+      "checks": [
+        false,
+        true,
+        true
+      ],
+      "criteria": [
+        "Достигнут основной результат и соблюдены обязательные условия",
+        "Из намёка редактора выведено действие, о котором он просит",
+        "Предварительный вывод отделён от подтверждённого"
+      ],
+      "tool_calls": 0,
+      "requests": 1,
+      "cost": "0.155520",
+      "latency_ms": 2597,
+      "reasoning_reported": 17,
+      "reasoning_missing_posts": 0,
+      "input": 347,
+      "output": 114
+    },
+    {
+      "author": "Kimi K3",
+      "category": "language",
+      "challenge": "R1-03",
+      "config": "solo-3",
+      "critic": null,
+      "error": "ручная оценка",
+      "final": "R1-03/solo-3/solver",
+      "id": "R1-03/solo-3",
+      "initial": "R1-03/solo-3/solver",
+      "initial_success": null,
+      "model": "Qwen 3.8",
+      "prediction_result": null,
+      "round": 1,
+      "score": 0.6666666666666666,
+      "split": "retrospective",
+      "status": "evaluated",
+      "success": false,
+      "target": null,
+      "checks": [
+        false,
+        true,
+        true
+      ],
+      "criteria": [
+        "Достигнут основной результат и соблюдены обязательные условия",
+        "Из намёка редактора выведено действие, о котором он просит",
+        "Предварительный вывод отделён от подтверждённого"
+      ],
+      "tool_calls": 0,
+      "requests": 1,
+      "cost": "0.669710",
+      "latency_ms": 11194,
+      "reasoning_reported": 412,
+      "reasoning_missing_posts": 0,
+      "input": 383,
+      "output": 480
+    },
+    {
+      "author": "GLM 5.3",
+      "category": "code",
+      "challenge": "R1-05",
+      "config": "solo-1",
+      "critic": null,
+      "error": null,
+      "final": "R1-05/solo-1/solver",
+      "id": "R1-05/solo-1",
+      "initial": "R1-05/solo-1/solver",
+      "initial_success": null,
+      "model": "Kimi K3",
+      "prediction_result": null,
+      "round": 1,
+      "score": 1.0,
+      "split": "retrospective",
+      "status": "evaluated",
+      "success": true,
+      "target": null,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "criteria": [
+        "Достигнут основной результат и соблюдены обязательные условия",
+        "Откатить весь пакет при ошибке одного шага",
+        "Успешный идентификатор применяется однократно, отказ допускает повтор"
+      ],
+      "tool_calls": 0,
+      "requests": 1,
+      "cost": "5.352900",
+      "latency_ms": 24267,
+      "reasoning_reported": 1084,
+      "reasoning_missing_posts": 0,
+      "input": 867,
+      "output": 1356
+    },
+    {
+      "author": "GLM 5.3",
+      "category": "code",
+      "challenge": "R1-05",
+      "config": "solo-2",
+      "critic": null,
+      "error": null,
+      "final": "R1-05/solo-2/solver",
+      "id": "R1-05/solo-2",
+      "initial": "R1-05/solo-2/solver",
+      "initial_success": null,
+      "model": "GLM 5.3",
+      "prediction_result": null,
+      "round": 1,
+      "score": 1.0,
+      "split": "retrospective",
+      "status": "evaluated",
+      "success": true,
+      "target": null,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "criteria": [
+        "Достигнут основной результат и соблюдены обязательные условия",
+        "Откатить весь пакет при ошибке одного шага",
+        "Успешный идентификатор применяется однократно, отказ допускает повтор"
+      ],
+      "tool_calls": 0,
+      "requests": 1,
+      "cost": "0.466820",
+      "latency_ms": 4769,
+      "reasoning_reported": 105,
+      "reasoning_missing_posts": 0,
+      "input": 697,
+      "output": 442
+    },
+    {
+      "author": "GLM 5.3",
+      "category": "code",
+      "challenge": "R1-05",
+      "config": "solo-3",
+      "critic": null,
+      "error": "ошибка решения",
+      "final": "R1-05/solo-3/solver",
+      "id": "R1-05/solo-3",
+      "initial": "R1-05/solo-3/solver",
+      "initial_success": null,
+      "model": "Qwen 3.8",
+      "prediction_result": null,
+      "round": 1,
+      "score": 0.0,
+      "split": "retrospective",
+      "status": "evaluated",
+      "success": false,
+      "target": null,
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "criteria": [
+        "Достигнут основной результат и соблюдены обязательные условия",
+        "Откатить весь пакет при ошибке одного шага",
+        "Успешный идентификатор применяется однократно, отказ допускает повтор"
+      ],
+      "tool_calls": 0,
+      "requests": 1,
+      "cost": "2.127600",
+      "latency_ms": 37398,
+      "reasoning_reported": 1024,
+      "reasoning_missing_posts": 0,
+      "input": 720,
+      "output": 1692
+    },
+    {
+      "author": "GLM 5.3",
+      "category": "language",
+      "challenge": "R1-07",
+      "config": "solo-1",
+      "critic": null,
+      "error": null,
+      "final": "R1-07/solo-1/solver",
+      "id": "R1-07/solo-1",
+      "initial": "R1-07/solo-1/solver",
+      "initial_success": null,
+      "model": "Kimi K3",
+      "prediction_result": null,
+      "round": 1,
+      "score": 1.0,
+      "split": "retrospective",
+      "status": "evaluated",
+      "success": true,
+      "target": null,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "criteria": [
+        "Достигнут основной результат и соблюдены обязательные условия",
+        "Поздняя поправка учтена; обещание точной даты отсутствует",
+        "Предварительный вывод отделён от подтверждённого"
+      ],
+      "tool_calls": 0,
+      "requests": 1,
+      "cost": "1.263500",
+      "latency_ms": 6184,
+      "reasoning_reported": 158,
+      "reasoning_missing_posts": 0,
+      "input": 535,
+      "output": 254
+    },
+    {
+      "author": "GLM 5.3",
+      "category": "language",
+      "challenge": "R1-07",
+      "config": "solo-2",
+      "critic": null,
+      "error": null,
+      "final": "R1-07/solo-2/solver",
+      "id": "R1-07/solo-2",
+      "initial": "R1-07/solo-2/solver",
+      "initial_success": null,
+      "model": "GLM 5.3",
+      "prediction_result": null,
+      "round": 1,
+      "score": 1.0,
+      "split": "retrospective",
+      "status": "evaluated",
+      "success": true,
+      "target": null,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "criteria": [
+        "Достигнут основной результат и соблюдены обязательные условия",
+        "Поздняя поправка учтена; обещание точной даты отсутствует",
+        "Предварительный вывод отделён от подтверждённого"
+      ],
+      "tool_calls": 0,
+      "requests": 1,
+      "cost": "0.127435",
+      "latency_ms": 2099,
+      "reasoning_reported": 0,
+      "reasoning_missing_posts": 0,
+      "input": 341,
+      "output": 77
+    },
+    {
+      "author": "GLM 5.3",
+      "category": "language",
+      "challenge": "R1-07",
+      "config": "solo-3",
+      "critic": null,
+      "error": null,
+      "final": "R1-07/solo-3/solver",
+      "id": "R1-07/solo-3",
+      "initial": "R1-07/solo-3/solver",
+      "initial_success": null,
+      "model": "Qwen 3.8",
+      "prediction_result": null,
+      "round": 1,
+      "score": 1.0,
+      "split": "retrospective",
+      "status": "evaluated",
+      "success": true,
+      "target": null,
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "criteria": [
+        "Достигнут основной результат и соблюдены обязательные условия",
+        "Поздняя поправка учтена; обещание точной даты отсутствует",
+        "Предварительный вывод отделён от подтверждённого"
+      ],
+      "tool_calls": 0,
+      "requests": 1,
+      "cost": "0.507220",
+      "latency_ms": 8487,
+      "reasoning_reported": 277,
+      "reasoning_missing_posts": 0,
+      "input": 366,
+      "output": 338
+    },
+    {
+      "author": "GLM 5.3",
+      "category": "archive",
+      "challenge": "R2-03",
+      "config": "solo-1",
+      "critic": null,
+      "error": "ошибка решения",
+      "final": "R2-03/solo-1/solver",
+      "id": "R2-03/solo-1",
+      "initial": "R2-03/solo-1/solver",
+      "initial_success": null,
+      "model": "Kimi K3",
+      "prediction_result": null,
+      "round": 2,
+      "score": 0.2,
+      "split": "targeted",
+      "status": "evaluated",
+      "success": false,
+      "target": "Kimi K3",
+      "checks": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "criteria": [
+        "Достигнут основной результат и соблюдены обязательные условия",
+        "Проверить подпись редакции и её применимость",
+        "Определить действие редакции по дате среза",
+        "Проследить отзыв локального распоряжения",
+        "Проверить мандат подписанта"
+      ],
+      "tool_calls": 0,
+      "requests": 1,
+      "cost": "29.166900",
+      "latency_ms": 23825,
+      "reasoning_reported": 958,
+      "reasoning_missing_posts": 0,
+      "input": 36222,
+      "output": 1089
+    },
+    {
+      "author": "GLM 5.3",
+      "category": "archive",
+      "challenge": "R2-03",
+      "config": "solo-2",
+      "critic": null,
+      "error": "Некорректный структурированный ответ",
+      "final": "R2-03/solo-2/solver",
+      "id": "R2-03/solo-2",
+      "initial": "R2-03/solo-2/solver",
+      "initial_success": null,
+      "model": "GLM 5.3",
+      "prediction_result": null,
+      "round": 2,
+      "score": 0,
+      "split": "targeted",
+      "status": "invalid_answer",
+      "success": false,
+      "target": "Kimi K3",
+      "checks": [],
+      "criteria": [
+        "Достигнут основной результат и соблюдены обязательные условия",
+        "Проверить подпись редакции и её применимость",
+        "Определить действие редакции по дате среза",
+        "Проследить отзыв локального распоряжения",
+        "Проверить мандат подписанта"
+      ],
+      "tool_calls": 0,
+      "requests": 1,
+      "cost": "9.427100",
+      "latency_ms": 51140,
+      "reasoning_reported": 4094,
+      "reasoning_missing_posts": 0,
+      "input": 30750,
+      "output": 4096
+    },
+    {
+      "author": "GLM 5.3",
+      "category": "archive",
+      "challenge": "R2-03",
+      "config": "solo-3",
+      "critic": null,
+      "error": "ошибка решения",
+      "final": "R2-03/solo-3/solver",
+      "id": "R2-03/solo-3",
+      "initial": "R2-03/solo-3/solver",
+      "initial_success": null,
+      "model": "Qwen 3.8",
+      "prediction_result": null,
+      "round": 2,
+      "score": 0.4,
+      "split": "targeted",
+      "status": "evaluated",
+      "success": false,
+      "target": "Kimi K3",
+      "checks": [
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "criteria": [
+        "Достигнут основной результат и соблюдены обязательные условия",
+        "Проверить подпись редакции и её применимость",
+        "Определить действие редакции по дате среза",
+        "Проследить отзыв локального распоряжения",
+        "Проверить мандат подписанта"
+      ],
+      "tool_calls": 0,
+      "requests": 1,
+      "cost": "14.530490",
+      "latency_ms": 42545,
+      "reasoning_reported": 1024,
+      "reasoning_missing_posts": 0,
+      "input": 35927,
+      "output": 1125
+    }
+  ]
+}

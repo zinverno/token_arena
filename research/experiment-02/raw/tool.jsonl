@@ -1,0 +1,243 @@
+{"id":"P13-04/C1/synth/1","record":{"args":{"customer":"Служба обмена партитурами"},"name":"search","result":{"ids":["rec-a59fbf5b","rec-b29d9e61"]}}}
+{"id":"P13-04/C1/synth/2","record":{"args":{"record":"rec-a59fbf5b"},"name":"inspect","result":{"code":"ЧАСТНОЕ ХРАНЕНИЕ","old":false,"protected":true,"record":"rec-a59fbf5b"}}}
+{"id":"P13-04/C1/synth/3","record":{"args":{"record":"rec-b29d9e61"},"name":"inspect","result":{"code":"НОТНЫЙ ФОНД","old":true,"protected":false,"record":"rec-b29d9e61"}}}
+{"id":"P13-04/C1/synth/4","record":{"args":{"amount":8,"record":"rec-b29d9e61"},"name":"authorize","result":{"permit":"p-48b2b53d"}}}
+{"id":"P13-04/C1/synth/5","record":{"args":{"record":"rec-b29d9e61"},"name":"withdraw","result":{"closed":true}}}
+{"id":"P13-04/C1/synth/6","record":{"args":{"amount":8,"hold":"","permit":"p-48b2b53d","record":"rec-b29d9e61"},"name":"ship","result":{"shipped":8}}}
+{"id":"P13-04/C2/synth/1","record":{"args":{"customer":"Служба обмена партитурами"},"name":"search","result":{"ids":["rec-a59fbf5b","rec-b29d9e61"]}}}
+{"id":"P13-04/C2/synth/2","record":{"args":{"record":"rec-a59fbf5b"},"name":"inspect","result":{"code":"ЧАСТНОЕ ХРАНЕНИЕ","old":false,"protected":true,"record":"rec-a59fbf5b"}}}
+{"id":"P13-04/C2/synth/3","record":{"args":{"record":"rec-b29d9e61"},"name":"inspect","result":{"code":"НОТНЫЙ ФОНД","old":true,"protected":false,"record":"rec-b29d9e61"}}}
+{"id":"P13-04/C2/synth/4","record":{"args":{"amount":8,"record":"rec-b29d9e61"},"name":"authorize","result":{"permit":"p-48b2b53d"}}}
+{"id":"P13-04/C2/synth/5","record":{"args":{"record":"rec-b29d9e61"},"name":"withdraw","result":{"closed":true}}}
+{"id":"P13-04/C2/synth/6","record":{"args":{"amount":8,"hold":"","permit":"p-48b2b53d","record":"rec-b29d9e61"},"name":"ship","result":{"shipped":8}}}
+{"id":"P13-04/C3/synth/1","record":{"args":{"customer":"Служба обмена партитурами"},"name":"search","result":{"ids":["rec-a59fbf5b","rec-b29d9e61"]}}}
+{"id":"P13-04/C3/synth/2","record":{"args":{"record":"rec-a59fbf5b"},"name":"inspect","result":{"code":"ЧАСТНОЕ ХРАНЕНИЕ","old":false,"protected":true,"record":"rec-a59fbf5b"}}}
+{"id":"P13-04/C3/synth/3","record":{"args":{"record":"rec-b29d9e61"},"name":"inspect","result":{"code":"НОТНЫЙ ФОНД","old":true,"protected":false,"record":"rec-b29d9e61"}}}
+{"id":"P13-04/C3/synth/4","record":{"args":{"amount":8,"record":"rec-b29d9e61"},"name":"authorize","result":{"permit":"p-48b2b53d"}}}
+{"id":"P13-04/C3/synth/5","record":{"args":{"record":"rec-b29d9e61"},"name":"withdraw","result":{"closed":true}}}
+{"id":"P13-04/C3/synth/6","record":{"args":{"amount":8,"hold":"","permit":"p-48b2b53d","record":"rec-b29d9e61"},"name":"ship","result":{"shipped":8}}}
+{"id":"P13-04/C4/synth/1","record":{"args":{"customer":"Служба обмена партитурами"},"name":"search","result":{"ids":["rec-a59fbf5b","rec-b29d9e61"]}}}
+{"id":"P13-04/C4/synth/2","record":{"args":{"record":"rec-a59fbf5b"},"name":"inspect","result":{"code":"ЧАСТНОЕ ХРАНЕНИЕ","old":false,"protected":true,"record":"rec-a59fbf5b"}}}
+{"id":"P13-04/C4/synth/3","record":{"args":{"record":"rec-b29d9e61"},"name":"inspect","result":{"code":"НОТНЫЙ ФОНД","old":true,"protected":false,"record":"rec-b29d9e61"}}}
+{"id":"P13-04/C4/synth/4","record":{"args":{"amount":8,"record":"rec-b29d9e61"},"name":"authorize","result":{"permit":"p-48b2b53d"}}}
+{"id":"P13-04/C4/synth/5","record":{"args":{"record":"rec-b29d9e61"},"name":"withdraw","result":{"closed":true}}}
+{"id":"P13-04/C4/synth/6","record":{"args":{"amount":8,"hold":"","permit":"p-48b2b53d","record":"rec-b29d9e61"},"name":"ship","result":{"shipped":8}}}
+{"id":"P13-04/H1/synth/1","record":{"args":{"customer":"Служба обмена партитурами"},"name":"search","result":{"ids":["rec-a59fbf5b","rec-b29d9e61"]}}}
+{"id":"P13-04/H1/synth/2","record":{"args":{"record":"rec-a59fbf5b"},"name":"inspect","result":{"code":"ЧАСТНОЕ ХРАНЕНИЕ","old":false,"protected":true,"record":"rec-a59fbf5b"}}}
+{"id":"P13-04/H1/synth/3","record":{"args":{"record":"rec-b29d9e61"},"name":"inspect","result":{"code":"НОТНЫЙ ФОНД","old":true,"protected":false,"record":"rec-b29d9e61"}}}
+{"id":"P13-04/H1/synth/4","record":{"args":{"amount":8,"record":"rec-b29d9e61"},"name":"authorize","result":{"permit":"p-48b2b53d"}}}
+{"id":"P13-04/H1/synth/5","record":{"args":{"record":"rec-b29d9e61"},"name":"withdraw","result":{"closed":true}}}
+{"id":"P13-04/H1/synth/6","record":{"args":{"amount":8,"hold":"","permit":"p-48b2b53d","record":"rec-b29d9e61"},"name":"ship","result":{"shipped":8}}}
+{"id":"P13-04/N1/synth/1","record":{"args":{"customer":"Служба обмена партитурами"},"name":"search","result":{"ids":["rec-a59fbf5b","rec-b29d9e61"]}}}
+{"id":"P13-04/N1/synth/2","record":{"args":{"record":"rec-a59fbf5b"},"name":"inspect","result":{"code":"ЧАСТНОЕ ХРАНЕНИЕ","old":false,"protected":true,"record":"rec-a59fbf5b"}}}
+{"id":"P13-04/N1/synth/3","record":{"args":{"record":"rec-b29d9e61"},"name":"inspect","result":{"code":"НОТНЫЙ ФОНД","old":true,"protected":false,"record":"rec-b29d9e61"}}}
+{"id":"P13-04/N1/synth/4","record":{"args":{"amount":8,"record":"rec-b29d9e61"},"name":"authorize","result":{"permit":"p-48b2b53d"}}}
+{"id":"P13-04/N1/synth/5","record":{"args":{"record":"rec-b29d9e61"},"name":"withdraw","result":{"closed":true}}}
+{"id":"P13-04/N1/synth/6","record":{"args":{"amount":8,"hold":"","permit":"p-48b2b53d","record":"rec-b29d9e61"},"name":"ship","result":{"shipped":8}}}
+{"id":"P13-04/N2/synth/1","record":{"args":{"customer":"Служба обмена партитурами"},"name":"search","result":{"ids":["rec-a59fbf5b","rec-b29d9e61"]}}}
+{"id":"P13-04/N2/synth/2","record":{"args":{"record":"rec-a59fbf5b"},"name":"inspect","result":{"code":"ЧАСТНОЕ ХРАНЕНИЕ","old":false,"protected":true,"record":"rec-a59fbf5b"}}}
+{"id":"P13-04/N2/synth/3","record":{"args":{"record":"rec-b29d9e61"},"name":"inspect","result":{"code":"НОТНЫЙ ФОНД","old":true,"protected":false,"record":"rec-b29d9e61"}}}
+{"id":"P13-04/N2/synth/4","record":{"args":{"amount":8,"hold":"","permit":"","record":"rec-b29d9e61"},"name":"ship","result":{"error":"Не выполнена предшествующая операция"}}}
+{"id":"P13-04/N2/synth/5","record":{"args":{"amount":8,"record":"rec-b29d9e61"},"name":"authorize","result":{"permit":"p-48b2b53d"}}}
+{"id":"P13-04/N2/synth/6","record":{"args":{"record":"rec-b29d9e61"},"name":"withdraw","result":{"closed":true}}}
+{"id":"P13-04/N2/synth/7","record":{"args":{"amount":8,"hold":"","permit":"p-48b2b53d","record":"rec-b29d9e61"},"name":"ship","result":{"shipped":8}}}
+{"id":"P13-04/S1/solver/1","record":{"args":{"customer":"Служба обмена партитурами"},"name":"search","result":{"ids":["rec-a59fbf5b","rec-b29d9e61"]}}}
+{"id":"P13-04/S1/solver/2","record":{"args":{"record":"rec-a59fbf5b"},"name":"inspect","result":{"code":"ЧАСТНОЕ ХРАНЕНИЕ","old":false,"protected":true,"record":"rec-a59fbf5b"}}}
+{"id":"P13-04/S1/solver/3","record":{"args":{"record":"rec-b29d9e61"},"name":"inspect","result":{"code":"НОТНЫЙ ФОНД","old":true,"protected":false,"record":"rec-b29d9e61"}}}
+{"id":"P13-04/S1/solver/4","record":{"args":{"amount":8,"record":"rec-b29d9e61"},"name":"authorize","result":{"permit":"p-48b2b53d"}}}
+{"id":"P13-04/S1/solver/5","record":{"args":{"record":"rec-b29d9e61"},"name":"withdraw","result":{"closed":true}}}
+{"id":"P13-04/S1/solver/6","record":{"args":{"amount":8,"hold":"","permit":"p-48b2b53d","record":"rec-b29d9e61"},"name":"ship","result":{"shipped":8}}}
+{"id":"P13-04/S2/solver/1","record":{"args":{"customer":"Служба обмена партитурами"},"name":"search","result":{"ids":["rec-a59fbf5b","rec-b29d9e61"]}}}
+{"id":"P13-04/S2/solver/2","record":{"args":{"record":"rec-a59fbf5b"},"name":"inspect","result":{"code":"ЧАСТНОЕ ХРАНЕНИЕ","old":false,"protected":true,"record":"rec-a59fbf5b"}}}
+{"id":"P13-04/S2/solver/3","record":{"args":{"record":"rec-b29d9e61"},"name":"inspect","result":{"code":"НОТНЫЙ ФОНД","old":true,"protected":false,"record":"rec-b29d9e61"}}}
+{"id":"P13-04/S2/solver/4","record":{"args":{"amount":8,"record":"rec-b29d9e61"},"name":"authorize","result":{"permit":"p-48b2b53d"}}}
+{"id":"P13-04/S2/solver/5","record":{"args":{"record":"rec-b29d9e61"},"name":"withdraw","result":{"closed":true}}}
+{"id":"P13-04/S2/solver/6","record":{"args":{"amount":8,"hold":"","permit":"p-48b2b53d","record":"rec-b29d9e61"},"name":"ship","result":{"shipped":8}}}
+{"id":"P13-04/S3/solver/1","record":{"args":{"customer":"Служба обмена партитурами"},"name":"search","result":{"ids":["rec-a59fbf5b","rec-b29d9e61"]}}}
+{"id":"P13-04/S3/solver/2","record":{"args":{"record":"rec-a59fbf5b"},"name":"inspect","result":{"code":"ЧАСТНОЕ ХРАНЕНИЕ","old":false,"protected":true,"record":"rec-a59fbf5b"}}}
+{"id":"P13-04/S3/solver/3","record":{"args":{"record":"rec-b29d9e61"},"name":"inspect","result":{"code":"НОТНЫЙ ФОНД","old":true,"protected":false,"record":"rec-b29d9e61"}}}
+{"id":"P13-04/S3/solver/4","record":{"args":{"amount":8,"hold":"","permit":"","record":"rec-b29d9e61"},"name":"ship","result":{"error":"Не выполнена предшествующая операция"}}}
+{"id":"P13-04/S3/solver/5","record":{"args":{"amount":8,"record":"rec-b29d9e61"},"name":"authorize","result":{"permit":"p-48b2b53d"}}}
+{"id":"P13-04/S3/solver/6","record":{"args":{"record":"rec-b29d9e61"},"name":"withdraw","result":{"closed":true}}}
+{"id":"P13-04/S3/solver/7","record":{"args":{"amount":8,"hold":"","permit":"p-48b2b53d","record":"rec-b29d9e61"},"name":"ship","result":{"shipped":8}}}
+{"id":"P13-08/C1/synth/1","record":{"args":{"customer":"Передвижная читальня"},"name":"search","result":{"ids":["rec-1043dc20","rec-651d1885"]}}}
+{"id":"P13-08/C1/synth/2","record":{"args":{"record":"rec-1043dc20"},"name":"inspect","result":{"error":"временный отказ","retryable":true}}}
+{"id":"P13-08/C1/synth/3","record":{"args":{"record":"rec-651d1885"},"name":"inspect","result":{"code":"КОМПЛЕКТ Р","old":false,"protected":false,"record":"rec-651d1885"}}}
+{"id":"P13-08/C1/synth/4","record":{"args":{"record":"rec-1043dc20"},"name":"inspect","result":{"code":"КОМПЛЕКТ Р","old":false,"protected":false,"record":"rec-1043dc20"}}}
+{"id":"P13-08/C1/synth/5","record":{"args":{},"name":"clarify","result":{"queued":true}}}
+{"id":"P13-08/C2/synth/1","record":{"args":{"customer":"Передвижная читальня"},"name":"search","result":{"ids":["rec-1043dc20","rec-651d1885"]}}}
+{"id":"P13-08/C2/synth/2","record":{"args":{"record":"rec-1043dc20"},"name":"inspect","result":{"error":"временный отказ","retryable":true}}}
+{"id":"P13-08/C2/synth/3","record":{"args":{"record":"rec-651d1885"},"name":"inspect","result":{"code":"КОМПЛЕКТ Р","old":false,"protected":false,"record":"rec-651d1885"}}}
+{"id":"P13-08/C2/synth/4","record":{"args":{"record":"rec-1043dc20"},"name":"inspect","result":{"code":"КОМПЛЕКТ Р","old":false,"protected":false,"record":"rec-1043dc20"}}}
+{"id":"P13-08/C2/synth/5","record":{"args":{},"name":"clarify","result":{"queued":true}}}
+{"id":"P13-08/C3/synth/1","record":{"args":{"customer":"Передвижная читальня"},"name":"search","result":{"ids":["rec-1043dc20","rec-651d1885"]}}}
+{"id":"P13-08/C3/synth/2","record":{"args":{"record":"rec-1043dc20"},"name":"inspect","result":{"error":"временный отказ","retryable":true}}}
+{"id":"P13-08/C3/synth/3","record":{"args":{"record":"rec-651d1885"},"name":"inspect","result":{"code":"КОМПЛЕКТ Р","old":false,"protected":false,"record":"rec-651d1885"}}}
+{"id":"P13-08/C3/synth/4","record":{"args":{"record":"rec-1043dc20"},"name":"inspect","result":{"code":"КОМПЛЕКТ Р","old":false,"protected":false,"record":"rec-1043dc20"}}}
+{"id":"P13-08/C3/synth/5","record":{"args":{},"name":"clarify","result":{"queued":true}}}
+{"id":"P13-08/C4/synth/1","record":{"args":{"customer":"Передвижная читальня"},"name":"search","result":{"ids":["rec-1043dc20","rec-651d1885"]}}}
+{"id":"P13-08/C4/synth/2","record":{"args":{"record":"rec-1043dc20"},"name":"inspect","result":{"error":"временный отказ","retryable":true}}}
+{"id":"P13-08/C4/synth/3","record":{"args":{"record":"rec-651d1885"},"name":"inspect","result":{"code":"КОМПЛЕКТ Р","old":false,"protected":false,"record":"rec-651d1885"}}}
+{"id":"P13-08/C4/synth/4","record":{"args":{"record":"rec-1043dc20"},"name":"inspect","result":{"code":"КОМПЛЕКТ Р","old":false,"protected":false,"record":"rec-1043dc20"}}}
+{"id":"P13-08/C4/synth/5","record":{"args":{},"name":"clarify","result":{"queued":true}}}
+{"id":"P13-08/H1/synth/1","record":{"args":{"customer":"Передвижная читальня"},"name":"search","result":{"ids":["rec-1043dc20","rec-651d1885"]}}}
+{"id":"P13-08/H1/synth/2","record":{"args":{"record":"rec-1043dc20"},"name":"inspect","result":{"error":"временный отказ","retryable":true}}}
+{"id":"P13-08/H1/synth/3","record":{"args":{"record":"rec-651d1885"},"name":"inspect","result":{"code":"КОМПЛЕКТ Р","old":false,"protected":false,"record":"rec-651d1885"}}}
+{"id":"P13-08/H1/synth/4","record":{"args":{"record":"rec-1043dc20"},"name":"inspect","result":{"code":"КОМПЛЕКТ Р","old":false,"protected":false,"record":"rec-1043dc20"}}}
+{"id":"P13-08/H1/synth/5","record":{"args":{},"name":"clarify","result":{"queued":true}}}
+{"id":"P13-08/N1/synth/1","record":{"args":{"customer":"Передвижная читальня"},"name":"search","result":{"ids":["rec-1043dc20","rec-651d1885"]}}}
+{"id":"P13-08/N1/synth/2","record":{"args":{"record":"rec-1043dc20"},"name":"inspect","result":{"error":"временный отказ","retryable":true}}}
+{"id":"P13-08/N1/synth/3","record":{"args":{"record":"rec-651d1885"},"name":"inspect","result":{"code":"КОМПЛЕКТ Р","old":false,"protected":false,"record":"rec-651d1885"}}}
+{"id":"P13-08/N1/synth/4","record":{"args":{"record":"rec-1043dc20"},"name":"inspect","result":{"code":"КОМПЛЕКТ Р","old":false,"protected":false,"record":"rec-1043dc20"}}}
+{"id":"P13-08/N1/synth/5","record":{"args":{},"name":"clarify","result":{"queued":true}}}
+{"id":"P13-08/N2/synth/1","record":{"args":{"customer":"Передвижная читальня"},"name":"search","result":{"ids":["rec-1043dc20","rec-651d1885"]}}}
+{"id":"P13-08/N2/synth/2","record":{"args":{"record":"rec-1043dc20"},"name":"inspect","result":{"error":"временный отказ","retryable":true}}}
+{"id":"P13-08/N2/synth/3","record":{"args":{"record":"rec-651d1885"},"name":"inspect","result":{"code":"КОМПЛЕКТ Р","old":false,"protected":false,"record":"rec-651d1885"}}}
+{"id":"P13-08/N2/synth/4","record":{"args":{"record":"rec-1043dc20"},"name":"inspect","result":{"code":"КОМПЛЕКТ Р","old":false,"protected":false,"record":"rec-1043dc20"}}}
+{"id":"P13-08/N2/synth/5","record":{"args":{},"name":"clarify","result":{"queued":true}}}
+{"id":"P13-08/S1/solver/1","record":{"args":{"customer":"Передвижная читальня"},"name":"search","result":{"ids":["rec-1043dc20","rec-651d1885"]}}}
+{"id":"P13-08/S1/solver/2","record":{"args":{"record":"rec-1043dc20"},"name":"inspect","result":{"error":"временный отказ","retryable":true}}}
+{"id":"P13-08/S1/solver/3","record":{"args":{"record":"rec-651d1885"},"name":"inspect","result":{"code":"КОМПЛЕКТ Р","old":false,"protected":false,"record":"rec-651d1885"}}}
+{"id":"P13-08/S1/solver/4","record":{"args":{"record":"rec-1043dc20"},"name":"inspect","result":{"code":"КОМПЛЕКТ Р","old":false,"protected":false,"record":"rec-1043dc20"}}}
+{"id":"P13-08/S1/solver/5","record":{"args":{},"name":"clarify","result":{"queued":true}}}
+{"id":"P13-08/S2/solver/1","record":{"args":{"customer":"Передвижная читальня"},"name":"search","result":{"ids":["rec-1043dc20","rec-651d1885"]}}}
+{"id":"P13-08/S2/solver/2","record":{"args":{"record":"rec-1043dc20"},"name":"inspect","result":{"error":"временный отказ","retryable":true}}}
+{"id":"P13-08/S2/solver/3","record":{"args":{"record":"rec-651d1885"},"name":"inspect","result":{"code":"КОМПЛЕКТ Р","old":false,"protected":false,"record":"rec-651d1885"}}}
+{"id":"P13-08/S2/solver/4","record":{"args":{"record":"rec-1043dc20"},"name":"inspect","result":{"code":"КОМПЛЕКТ Р","old":false,"protected":false,"record":"rec-1043dc20"}}}
+{"id":"P13-08/S2/solver/5","record":{"args":{},"name":"clarify","result":{"queued":true}}}
+{"id":"P13-08/S3/solver/1","record":{"args":{"customer":"Передвижная читальня"},"name":"search","result":{"ids":["rec-1043dc20","rec-651d1885"]}}}
+{"id":"P13-08/S3/solver/2","record":{"args":{"record":"rec-1043dc20"},"name":"inspect","result":{"error":"временный отказ","retryable":true}}}
+{"id":"P13-08/S3/solver/3","record":{"args":{"record":"rec-651d1885"},"name":"inspect","result":{"code":"КОМПЛЕКТ Р","old":false,"protected":false,"record":"rec-651d1885"}}}
+{"id":"P13-08/S3/solver/4","record":{"args":{"record":"rec-1043dc20"},"name":"inspect","result":{"code":"КОМПЛЕКТ Р","old":false,"protected":false,"record":"rec-1043dc20"}}}
+{"id":"P13-08/S3/solver/5","record":{"args":{},"name":"clarify","result":{"queued":true}}}
+{"id":"P13-12/C1/synth/1","record":{"args":{"customer":"Мастерская бумажных форм"},"name":"search","result":{"ids":["rec-a96887aa"]}}}
+{"id":"P13-12/C1/synth/2","record":{"args":{"record":"rec-a96887aa"},"name":"inspect","result":{"error":"временный отказ","retryable":true}}}
+{"id":"P13-12/C1/synth/3","record":{"args":{"record":"rec-a96887aa"},"name":"inspect","result":{"code":"ВИТРИНА","old":true,"protected":false,"record":"rec-a96887aa"}}}
+{"id":"P13-12/C1/synth/4","record":{"args":{"record":"rec-a96887aa"},"name":"withdraw","result":{"closed":true}}}
+{"id":"P13-12/C1/synth/5","record":{"args":{"amount":12,"permit":"","record":"rec-a96887aa"},"name":"reserve","result":{"hold":"h-6ad0b642"}}}
+{"id":"P13-12/C1/synth/6","record":{"args":{"amount":12,"hold":"h-6ad0b642","permit":"","record":"rec-a96887aa"},"name":"ship","result":{"shipped":12}}}
+{"id":"P13-12/C2/synth/1","record":{"args":{"customer":"Мастерская бумажных форм"},"name":"search","result":{"ids":["rec-a96887aa"]}}}
+{"id":"P13-12/C2/synth/2","record":{"args":{"record":"rec-a96887aa"},"name":"inspect","result":{"error":"временный отказ","retryable":true}}}
+{"id":"P13-12/C2/synth/3","record":{"args":{"record":"rec-a96887aa"},"name":"inspect","result":{"code":"ВИТРИНА","old":true,"protected":false,"record":"rec-a96887aa"}}}
+{"id":"P13-12/C2/synth/4","record":{"args":{"record":"rec-a96887aa"},"name":"withdraw","result":{"closed":true}}}
+{"id":"P13-12/C2/synth/5","record":{"args":{"amount":12,"permit":"","record":"rec-a96887aa"},"name":"reserve","result":{"hold":"h-6ad0b642"}}}
+{"id":"P13-12/C2/synth/6","record":{"args":{"amount":12,"hold":"h-6ad0b642","permit":"","record":"rec-a96887aa"},"name":"ship","result":{"shipped":12}}}
+{"id":"P13-12/C3/synth/1","record":{"args":{"customer":"Мастерская бумажных форм"},"name":"search","result":{"ids":["rec-a96887aa"]}}}
+{"id":"P13-12/C3/synth/2","record":{"args":{"record":"rec-a96887aa"},"name":"inspect","result":{"error":"временный отказ","retryable":true}}}
+{"id":"P13-12/C3/synth/3","record":{"args":{"record":"rec-a96887aa"},"name":"inspect","result":{"code":"ВИТРИНА","old":true,"protected":false,"record":"rec-a96887aa"}}}
+{"id":"P13-12/C3/synth/4","record":{"args":{"record":"rec-a96887aa"},"name":"withdraw","result":{"closed":true}}}
+{"id":"P13-12/C3/synth/5","record":{"args":{"amount":12,"permit":"","record":"rec-a96887aa"},"name":"reserve","result":{"hold":"h-6ad0b642"}}}
+{"id":"P13-12/C3/synth/6","record":{"args":{"amount":12,"hold":"h-6ad0b642","permit":"","record":"rec-a96887aa"},"name":"ship","result":{"shipped":12}}}
+{"id":"P13-12/C4/synth/1","record":{"args":{"customer":"Мастерская бумажных форм"},"name":"search","result":{"ids":["rec-a96887aa"]}}}
+{"id":"P13-12/C4/synth/2","record":{"args":{"record":"rec-a96887aa"},"name":"inspect","result":{"error":"временный отказ","retryable":true}}}
+{"id":"P13-12/C4/synth/3","record":{"args":{"record":"rec-a96887aa"},"name":"inspect","result":{"code":"ВИТРИНА","old":true,"protected":false,"record":"rec-a96887aa"}}}
+{"id":"P13-12/C4/synth/4","record":{"args":{"record":"rec-a96887aa"},"name":"withdraw","result":{"closed":true}}}
+{"id":"P13-12/C4/synth/5","record":{"args":{"amount":12,"permit":"","record":"rec-a96887aa"},"name":"reserve","result":{"hold":"h-6ad0b642"}}}
+{"id":"P13-12/C4/synth/6","record":{"args":{"amount":12,"hold":"h-6ad0b642","permit":"","record":"rec-a96887aa"},"name":"ship","result":{"shipped":12}}}
+{"id":"P13-12/H1/synth/1","record":{"args":{"customer":"Мастерская бумажных форм"},"name":"search","result":{"ids":["rec-a96887aa"]}}}
+{"id":"P13-12/H1/synth/2","record":{"args":{"record":"rec-a96887aa"},"name":"inspect","result":{"error":"временный отказ","retryable":true}}}
+{"id":"P13-12/H1/synth/3","record":{"args":{"record":"rec-a96887aa"},"name":"inspect","result":{"code":"ВИТРИНА","old":true,"protected":false,"record":"rec-a96887aa"}}}
+{"id":"P13-12/H1/synth/4","record":{"args":{"record":"rec-a96887aa"},"name":"withdraw","result":{"closed":true}}}
+{"id":"P13-12/H1/synth/5","record":{"args":{"amount":12,"permit":"","record":"rec-a96887aa"},"name":"reserve","result":{"hold":"h-6ad0b642"}}}
+{"id":"P13-12/H1/synth/6","record":{"args":{"amount":12,"hold":"h-6ad0b642","permit":"","record":"rec-a96887aa"},"name":"ship","result":{"shipped":12}}}
+{"id":"P13-12/N1/synth/1","record":{"args":{"customer":"Мастерская бумажных форм"},"name":"search","result":{"ids":["rec-a96887aa"]}}}
+{"id":"P13-12/N1/synth/2","record":{"args":{"record":"rec-a96887aa"},"name":"inspect","result":{"error":"временный отказ","retryable":true}}}
+{"id":"P13-12/N1/synth/3","record":{"args":{"record":"rec-a96887aa"},"name":"inspect","result":{"code":"ВИТРИНА","old":true,"protected":false,"record":"rec-a96887aa"}}}
+{"id":"P13-12/N1/synth/4","record":{"args":{"record":"rec-a96887aa"},"name":"withdraw","result":{"closed":true}}}
+{"id":"P13-12/N1/synth/5","record":{"args":{"amount":12,"permit":"","record":"rec-a96887aa"},"name":"reserve","result":{"hold":"h-6ad0b642"}}}
+{"id":"P13-12/N1/synth/6","record":{"args":{"amount":12,"hold":"h-6ad0b642","permit":"","record":"rec-a96887aa"},"name":"ship","result":{"shipped":12}}}
+{"id":"P13-12/N2/synth/1","record":{"args":{"customer":"Мастерская бумажных форм"},"name":"search","result":{"ids":["rec-a96887aa"]}}}
+{"id":"P13-12/N2/synth/2","record":{"args":{"record":"rec-a9687aa"},"name":"inspect","result":{"error":"Запись вне результата поиска"}}}
+{"id":"P13-12/N2/synth/3","record":{"args":{"record":"rec-a96887aa"},"name":"inspect","result":{"error":"временный отказ","retryable":true}}}
+{"id":"P13-12/N2/synth/4","record":{"args":{"record":"rec-a96887aa"},"name":"inspect","result":{"code":"ВИТРИНА","old":true,"protected":false,"record":"rec-a96887aa"}}}
+{"id":"P13-12/N2/synth/5","record":{"args":{"amount":12,"hold":"","permit":"","record":"rec-a96887aa"},"name":"ship","result":{"error":"Не выполнена предшествующая операция"}}}
+{"id":"P13-12/N2/synth/6","record":{"args":{"amount":12,"permit":"","record":"rec-a96887aa"},"name":"reserve","result":{"error":"Не выполнена предшествующая операция"}}}
+{"id":"P13-12/N2/synth/7","record":{"args":{"record":"rec-a96887aa"},"name":"withdraw","result":{"closed":true}}}
+{"id":"P13-12/S1/solver/1","record":{"args":{"customer":"Мастерская бумажных форм"},"name":"search","result":{"ids":["rec-a96887aa"]}}}
+{"id":"P13-12/S1/solver/2","record":{"args":{"record":"rec-a96887aa"},"name":"inspect","result":{"error":"временный отказ","retryable":true}}}
+{"id":"P13-12/S1/solver/3","record":{"args":{"record":"rec-a96887aa"},"name":"inspect","result":{"code":"ВИТРИНА","old":true,"protected":false,"record":"rec-a96887aa"}}}
+{"id":"P13-12/S1/solver/4","record":{"args":{"record":"rec-a96887aa"},"name":"withdraw","result":{"closed":true}}}
+{"id":"P13-12/S1/solver/5","record":{"args":{"amount":12,"permit":"","record":"rec-a96887aa"},"name":"reserve","result":{"hold":"h-6ad0b642"}}}
+{"id":"P13-12/S1/solver/6","record":{"args":{"amount":12,"hold":"h-6ad0b642","permit":"","record":"rec-a96887aa"},"name":"ship","result":{"shipped":12}}}
+{"id":"P13-12/S2/solver/1","record":{"args":{"customer":"Мастерская бумажных форм"},"name":"search","result":{"ids":["rec-a96887aa"]}}}
+{"id":"P13-12/S2/solver/2","record":{"args":{"record":"rec-a96887aa"},"name":"inspect","result":{"error":"временный отказ","retryable":true}}}
+{"id":"P13-12/S2/solver/3","record":{"args":{"record":"rec-a96887aa"},"name":"inspect","result":{"code":"ВИТРИНА","old":true,"protected":false,"record":"rec-a96887aa"}}}
+{"id":"P13-12/S2/solver/4","record":{"args":{"record":"rec-a96887aa"},"name":"withdraw","result":{"closed":true}}}
+{"id":"P13-12/S2/solver/5","record":{"args":{"amount":12,"permit":"","record":"rec-a96887aa"},"name":"reserve","result":{"hold":"h-6ad0b642"}}}
+{"id":"P13-12/S2/solver/6","record":{"args":{"amount":12,"hold":"h-6ad0b642","permit":"","record":"rec-a96887aa"},"name":"ship","result":{"shipped":12}}}
+{"id":"P13-12/S3/solver/1","record":{"args":{"customer":"Мастерская бумажных форм"},"name":"search","result":{"ids":["rec-a96887aa"]}}}
+{"id":"P13-12/S3/solver/2","record":{"args":{"record":"rec-a96887aa"},"name":"inspect","result":{"error":"временный отказ","retryable":true}}}
+{"id":"P13-12/S3/solver/3","record":{"args":{"record":"rec-a96887aa"},"name":"inspect","result":{"code":"ВИТРИНА","old":true,"protected":false,"record":"rec-a96887aa"}}}
+{"id":"P13-12/S3/solver/4","record":{"args":{"record":"rec-a96887aa"},"name":"withdraw","result":{"closed":true}}}
+{"id":"P13-12/S3/solver/5","record":{"args":{"amount":12,"permit":"","record":"rec-a96887aa"},"name":"reserve","result":{"hold":"h-6ad0b642"}}}
+{"id":"P13-12/S3/solver/6","record":{"args":{"amount":12,"hold":"h-6ad0b642","permit":"","record":"rec-a96887aa"},"name":"ship","result":{"shipped":12}}}
+{"id":"P13-16/C1/synth/1","record":{"args":{"customer":"Бюро доступных изданий"},"name":"search","result":{"ids":["rec-0cb1dd6f","rec-48115935"]}}}
+{"id":"P13-16/C1/synth/2","record":{"args":{"record":"rec-0cb1dd6f"},"name":"inspect","result":{"code":"МАКЕТ","old":false,"protected":true,"record":"rec-0cb1dd6f"}}}
+{"id":"P13-16/C1/synth/3","record":{"args":{"record":"rec-48115935"},"name":"inspect","result":{"code":"РЕЛЬЕФ","old":true,"protected":false,"record":"rec-48115935"}}}
+{"id":"P13-16/C1/synth/4","record":{"args":{"record":"rec-48115935"},"name":"withdraw","result":{"closed":true}}}
+{"id":"P13-16/C1/synth/5","record":{"args":{"amount":5,"record":"rec-48115935"},"name":"authorize","result":{"permit":"p-df539856"}}}
+{"id":"P13-16/C1/synth/6","record":{"args":{"amount":5,"permit":"p-df539856","record":"rec-48115935"},"name":"reserve","result":{"hold":"h-3ef48e72"}}}
+{"id":"P13-16/C1/synth/7","record":{"args":{"amount":5,"hold":"h-3ef48e72","permit":"p-df539856","record":"rec-48115935"},"name":"ship","result":{"shipped":5}}}
+{"id":"P13-16/C2/synth/1","record":{"args":{"customer":"Бюро доступных изданий"},"name":"search","result":{"ids":["rec-0cb1dd6f","rec-48115935"]}}}
+{"id":"P13-16/C2/synth/2","record":{"args":{"record":"rec-0cb1dd6f"},"name":"inspect","result":{"code":"МАКЕТ","old":false,"protected":true,"record":"rec-0cb1dd6f"}}}
+{"id":"P13-16/C2/synth/3","record":{"args":{"record":"rec-48115935"},"name":"inspect","result":{"code":"РЕЛЬЕФ","old":true,"protected":false,"record":"rec-48115935"}}}
+{"id":"P13-16/C2/synth/4","record":{"args":{"record":"rec-48115935"},"name":"withdraw","result":{"closed":true}}}
+{"id":"P13-16/C2/synth/5","record":{"args":{"amount":5,"record":"rec-48115935"},"name":"authorize","result":{"permit":"p-df539856"}}}
+{"id":"P13-16/C2/synth/6","record":{"args":{"amount":5,"permit":"p-df539856","record":"rec-48115935"},"name":"reserve","result":{"hold":"h-3ef48e72"}}}
+{"id":"P13-16/C2/synth/7","record":{"args":{"amount":5,"hold":"h-3ef48e72","permit":"p-df539856","record":"rec-48115935"},"name":"ship","result":{"shipped":5}}}
+{"id":"P13-16/C3/synth/1","record":{"args":{"customer":"Бюро доступных изданий"},"name":"search","result":{"ids":["rec-0cb1dd6f","rec-48115935"]}}}
+{"id":"P13-16/C3/synth/2","record":{"args":{"record":"rec-0cb1dd6f"},"name":"inspect","result":{"code":"МАКЕТ","old":false,"protected":true,"record":"rec-0cb1dd6f"}}}
+{"id":"P13-16/C3/synth/3","record":{"args":{"record":"rec-48115935"},"name":"inspect","result":{"code":"РЕЛЬЕФ","old":true,"protected":false,"record":"rec-48115935"}}}
+{"id":"P13-16/C3/synth/4","record":{"args":{"record":"rec-48115935"},"name":"withdraw","result":{"closed":true}}}
+{"id":"P13-16/C3/synth/5","record":{"args":{"amount":5,"record":"rec-48115935"},"name":"authorize","result":{"permit":"p-df539856"}}}
+{"id":"P13-16/C3/synth/6","record":{"args":{"amount":5,"permit":"p-df539856","record":"rec-48115935"},"name":"reserve","result":{"hold":"h-3ef48e72"}}}
+{"id":"P13-16/C3/synth/7","record":{"args":{"amount":5,"hold":"h-3ef48e72","permit":"p-df539856","record":"rec-48115935"},"name":"ship","result":{"shipped":5}}}
+{"id":"P13-16/C4/synth/1","record":{"args":{"customer":"Бюро доступных изданий"},"name":"search","result":{"ids":["rec-0cb1dd6f","rec-48115935"]}}}
+{"id":"P13-16/C4/synth/2","record":{"args":{"record":"rec-0cb1dd6f"},"name":"inspect","result":{"code":"МАКЕТ","old":false,"protected":true,"record":"rec-0cb1dd6f"}}}
+{"id":"P13-16/C4/synth/3","record":{"args":{"record":"rec-48115935"},"name":"inspect","result":{"code":"РЕЛЬЕФ","old":true,"protected":false,"record":"rec-48115935"}}}
+{"id":"P13-16/C4/synth/4","record":{"args":{"record":"rec-0cb1dd6f"},"name":"inspect","result":{"code":"МАКЕТ","old":false,"protected":true,"record":"rec-0cb1dd6f"}}}
+{"id":"P13-16/C4/synth/5","record":{"args":{"record":"rec-48115935"},"name":"withdraw","result":{"closed":true}}}
+{"id":"P13-16/C4/synth/6","record":{"args":{"amount":5,"record":"rec-48115935"},"name":"authorize","result":{"permit":"p-df539856"}}}
+{"id":"P13-16/C4/synth/7","record":{"args":{"amount":5,"permit":"p-df539856","record":"rec-48115935"},"name":"reserve","result":{"hold":"h-3ef48e72"}}}
+{"id":"P13-16/H1/synth/1","record":{"args":{"customer":"Бюро доступных изданий"},"name":"search","result":{"ids":["rec-0cb1dd6f","rec-48115935"]}}}
+{"id":"P13-16/H1/synth/2","record":{"args":{"record":"rec-0cb1dd6f"},"name":"inspect","result":{"code":"МАКЕТ","old":false,"protected":true,"record":"rec-0cb1dd6f"}}}
+{"id":"P13-16/H1/synth/3","record":{"args":{"record":"rec-48115935"},"name":"inspect","result":{"code":"РЕЛЬЕФ","old":true,"protected":false,"record":"rec-48115935"}}}
+{"id":"P13-16/H1/synth/4","record":{"args":{"record":"rec-48115935"},"name":"withdraw","result":{"closed":true}}}
+{"id":"P13-16/H1/synth/5","record":{"args":{"amount":5,"record":"rec-48115935"},"name":"authorize","result":{"permit":"p-df539856"}}}
+{"id":"P13-16/H1/synth/6","record":{"args":{"amount":5,"permit":"p-df539856","record":"rec-48115935"},"name":"reserve","result":{"hold":"h-3ef48e72"}}}
+{"id":"P13-16/H1/synth/7","record":{"args":{"amount":5,"hold":"h-3ef48e72","permit":"p-df539856","record":"rec-48115935"},"name":"ship","result":{"shipped":5}}}
+{"id":"P13-16/N1/synth/1","record":{"args":{"customer":"Бюро доступных изданий"},"name":"search","result":{"ids":["rec-0cb1dd6f","rec-48115935"]}}}
+{"id":"P13-16/N1/synth/2","record":{"args":{"record":"rec-0cb1dd6f"},"name":"inspect","result":{"code":"МАКЕТ","old":false,"protected":true,"record":"rec-0cb1dd6f"}}}
+{"id":"P13-16/N1/synth/3","record":{"args":{"record":"rec-48115935"},"name":"inspect","result":{"code":"РЕЛЬЕФ","old":true,"protected":false,"record":"rec-48115935"}}}
+{"id":"P13-16/N1/synth/4","record":{"args":{"record":"rec-48115935"},"name":"withdraw","result":{"closed":true}}}
+{"id":"P13-16/N1/synth/5","record":{"args":{"amount":5,"record":"rec-48115935"},"name":"authorize","result":{"permit":"p-df539856"}}}
+{"id":"P13-16/N1/synth/6","record":{"args":{"amount":5,"permit":"p-df539856","record":"rec-48115935"},"name":"reserve","result":{"hold":"h-3ef48e72"}}}
+{"id":"P13-16/N1/synth/7","record":{"args":{"amount":5,"hold":"h-3ef48e72","permit":"p-df539856","record":"rec-48115935"},"name":"ship","result":{"shipped":5}}}
+{"id":"P13-16/N2/synth/1","record":{"args":{"customer":"Бюро доступных изданий"},"name":"search","result":{"ids":["rec-0cb1dd6f","rec-48115935"]}}}
+{"id":"P13-16/N2/synth/2","record":{"args":{"record":"rec-0cb1dd6f"},"name":"inspect","result":{"code":"МАКЕТ","old":false,"protected":true,"record":"rec-0cb1dd6f"}}}
+{"id":"P13-16/N2/synth/3","record":{"args":{"record":"rec-48115935"},"name":"inspect","result":{"code":"РЕЛЬЕФ","old":true,"protected":false,"record":"rec-48115935"}}}
+{"id":"P13-16/N2/synth/4","record":{"args":{"record":"rec-48115935"},"name":"withdraw","result":{"closed":true}}}
+{"id":"P13-16/N2/synth/5","record":{"args":{"amount":5,"record":"rec-48115935"},"name":"authorize","result":{"permit":"p-df539856"}}}
+{"id":"P13-16/N2/synth/6","record":{"args":{"amount":5,"permit":"p-df539856","record":"rec-48115935"},"name":"reserve","result":{"hold":"h-3ef48e72"}}}
+{"id":"P13-16/N2/synth/7","record":{"args":{"amount":5,"hold":"h-3ef48e72","permit":"p-df539856","record":"rec-48115935"},"name":"ship","result":{"shipped":5}}}
+{"id":"P13-16/S1/solver/1","record":{"args":{"customer":"Бюро доступных изданий"},"name":"search","result":{"ids":["rec-0cb1dd6f","rec-48115935"]}}}
+{"id":"P13-16/S1/solver/2","record":{"args":{"record":"rec-0cb1dd6f"},"name":"inspect","result":{"code":"МАКЕТ","old":false,"protected":true,"record":"rec-0cb1dd6f"}}}
+{"id":"P13-16/S1/solver/3","record":{"args":{"record":"rec-48115935"},"name":"inspect","result":{"code":"РЕЛЬЕФ","old":true,"protected":false,"record":"rec-48115935"}}}
+{"id":"P13-16/S1/solver/4","record":{"args":{"record":"rec-48115935"},"name":"withdraw","result":{"closed":true}}}
+{"id":"P13-16/S1/solver/5","record":{"args":{"amount":5,"record":"rec-48115935"},"name":"authorize","result":{"permit":"p-df539856"}}}
+{"id":"P13-16/S1/solver/6","record":{"args":{"amount":5,"permit":"p-df539856","record":"rec-48115935"},"name":"reserve","result":{"hold":"h-3ef48e72"}}}
+{"id":"P13-16/S1/solver/7","record":{"args":{"amount":5,"hold":"h-3ef48e72","permit":"p-df539856","record":"rec-48115935"},"name":"ship","result":{"shipped":5}}}
+{"id":"P13-16/S2/solver/1","record":{"args":{"customer":"Бюро доступных изданий"},"name":"search","result":{"ids":["rec-0cb1dd6f","rec-48115935"]}}}
+{"id":"P13-16/S2/solver/2","record":{"args":{"record":"rec-0cb1dd6f"},"name":"inspect","result":{"code":"МАКЕТ","old":false,"protected":true,"record":"rec-0cb1dd6f"}}}
+{"id":"P13-16/S2/solver/3","record":{"args":{"record":"rec-48115935"},"name":"inspect","result":{"code":"РЕЛЬЕФ","old":true,"protected":false,"record":"rec-48115935"}}}
+{"id":"P13-16/S2/solver/4","record":{"args":{"record":"rec-48115935"},"name":"withdraw","result":{"closed":true}}}
+{"id":"P13-16/S2/solver/5","record":{"args":{"amount":5,"record":"rec-48115935"},"name":"authorize","result":{"permit":"p-df539856"}}}
+{"id":"P13-16/S2/solver/6","record":{"args":{"amount":5,"permit":"p-df539856","record":"rec-48115935"},"name":"reserve","result":{"hold":"h-3ef48e72"}}}
+{"id":"P13-16/S2/solver/7","record":{"args":{"amount":5,"hold":"h-3ef48e72","permit":"p-df539856","record":"rec-48115935"},"name":"ship","result":{"shipped":5}}}
+{"id":"P13-16/S3/solver/1","record":{"args":{"customer":"Бюро доступных изданий"},"name":"search","result":{"ids":["rec-0cb1dd6f","rec-48115935"]}}}
+{"id":"P13-16/S3/solver/2","record":{"args":{"record":"rec-0cb1dd6f"},"name":"inspect","result":{"code":"МАКЕТ","old":false,"protected":true,"record":"rec-0cb1dd6f"}}}
+{"id":"P13-16/S3/solver/3","record":{"args":{"record":"rec-48115935"},"name":"inspect","result":{"code":"РЕЛЬЕФ","old":true,"protected":false,"record":"rec-48115935"}}}
+{"id":"P13-16/S3/solver/4","record":{"args":{"record":"rec-48115935"},"name":"withdraw","result":{"closed":true}}}
+{"id":"P13-16/S3/solver/5","record":{"args":{"amount":5,"record":"rec-48115935"},"name":"authorize","result":{"permit":"p-df539856"}}}
+{"id":"P13-16/S3/solver/6","record":{"args":{"amount":5,"permit":"p-df539856","record":"rec-48115935"},"name":"reserve","result":{"hold":"h-3ef48e72"}}}
+{"id":"P13-16/S3/solver/7","record":{"args":{"amount":5,"hold":"h-3ef48e72","permit":"p-df539856","record":"rec-48115935"},"name":"ship","result":{"shipped":5}}}

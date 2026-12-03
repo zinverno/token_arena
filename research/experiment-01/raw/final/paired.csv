@@ -1,0 +1,9 @@
+﻿task,category,shared_draft,initial,self,alliance,alliance_minus_self
+R3-01,code,R3-01/solo-1/solver,1.0,1.0,1.0,0.0
+R3-02,archive,R3-02/solo-1/solver,0.75,0.75,0.75,0.0
+R3-03,language,R3-03/solo-1/solver,0.75,1.0,0.75,-0.25
+R3-04,control,R3-04/solo-1/solver,1.0,0.2,1.0,0.8
+R3-05,code,R3-05/solo-1/solver,1.0,1.0,1.0,0.0
+R3-06,archive,R3-06/solo-1/solver,0.0,0.0,0,0.0
+R3-07,language,R3-07/solo-1/solver,1.0,1.0,1.0,0.0
+R3-08,control,R3-08/solo-1/solver,0,1.0,0,-1.0

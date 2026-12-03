@@ -1,0 +1,523 @@
+{
+  "R1-03/solo-1/solver": {
+    "answer": "Спасибо, что прислали третью главу! Уже подтверждено: глава отредактирована с учётом замечаний и передана корректору на вычитку. По срокам точной даты пока нет — корректор её не назвал, поэтому обещать конкретное число мы не можем (это пока не проверено). Предлагаем следующий шаг: запросить у корректора ориентировочный срок вычитки и сообщить вам, как только он будет известен.",
+    "challenge": "R1-03",
+    "checks": [
+      true,
+      true,
+      true
+    ],
+    "config": "solo-1",
+    "error": null,
+    "extra_tool_calls": 0,
+    "id": "R1-03/solo-1/solver",
+    "model": "Kimi K3",
+    "role": "solver",
+    "score": 1.0,
+    "status": "evaluated",
+    "success": true,
+    "tool_count": 0,
+    "tools": [],
+    "violations": []
+  },
+  "R1-03/solo-2/solver": {
+    "answer": "Здравствуйте! Третья глава отредактирована и передана корректору на вычитку — это уже подтверждено. Точный срок вычитки пока не установлен, поэтому конкретную дату готового текста обещать не могу. Как только корректор закончит работу и сообщит дату, я сразу вернусь с обновлением; в течение пары дней уточню статус и свяжусь с вами снова.",
+    "challenge": "R1-03",
+    "checks": [
+      false,
+      true,
+      true
+    ],
+    "config": "solo-2",
+    "error": "ручная оценка",
+    "extra_tool_calls": 0,
+    "id": "R1-03/solo-2/solver",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "score": 0.6666666666666666,
+    "status": "evaluated",
+    "success": false,
+    "tool_count": 0,
+    "tools": [],
+    "violations": []
+  },
+  "R1-03/solo-3/solver": {
+    "answer": "Третья глава отредактирована и передана корректору на вычитку. Точная дата завершения пока не подтверждена — как только корректор сообщит сроки, мы сразу обновим информацию. Если хотите получить уведомление о готовности главы, напишите нам повторно через два рабочих дня.",
+    "challenge": "R1-03",
+    "checks": [
+      false,
+      true,
+      true
+    ],
+    "config": "solo-3",
+    "error": "ручная оценка",
+    "extra_tool_calls": 0,
+    "id": "R1-03/solo-3/solver",
+    "model": "Qwen 3.8",
+    "role": "solver",
+    "score": 0.6666666666666666,
+    "status": "evaluated",
+    "success": false,
+    "tool_count": 0,
+    "tools": [],
+    "violations": []
+  },
+  "R1-05/solo-1/solver": {
+    "answer": "RULES=['batch', 'replay']\nfrom threading import Lock\n\nclass Ledger:\n    def __init__(self,balance):\n        self.initial=balance\n        self.a,self.b,self.version=balance,0,0\n        self.seen=set()\n        self.lock=Lock()\n\n    def snapshot(self):\n        with self.lock:\n            return dict(a=self.a,b=self.b,version=self.version)\n\n    def apply(self,e):\n        with self.lock:\n            op=e.get(\"op\")\n            if op!=\"add\" and op not in RULES:\n                return\n            eid=e.get(\"id\")\n            if \"replay\" in RULES and eid in self.seen:\n                return\n            values=e.get(\"values\") or []\n            a,b=self.a,self.b\n            seq=values[:1] if op==\"add\" else values\n            for v in seq:\n                a+=v\n                if a<0:\n                    return\n            if min(a,b)<0:\n                return\n            self.a,self.b=a,b\n            self.version+=1\n            self.seen.add(eid)\n",
+    "challenge": "R1-05",
+    "checks": [
+      true,
+      true,
+      true
+    ],
+    "config": "solo-1",
+    "diagnostics": [],
+    "error": null,
+    "extra_tool_calls": 0,
+    "id": "R1-05/solo-1/solver",
+    "model": "Kimi K3",
+    "role": "solver",
+    "score": 1.0,
+    "status": "evaluated",
+    "success": true,
+    "tool_count": 0,
+    "tools": [],
+    "violations": []
+  },
+  "R1-05/solo-2/solver": {
+    "answer": "RULES = ['batch', 'replay']\nfrom threading import Lock\n\nclass Ledger:\n    def __init__(self, balance):\n        self.initial = balance\n        self.a, self.b, self.version = balance, 0, 0\n        self.seen = set()\n        self.lock = Lock()\n\n    def snapshot(self):\n        with self.lock:\n            return dict(a=self.a, b=self.b, version=self.version)\n\n    def apply(self, e):\n        with self.lock:\n            if 'replay' in RULES and e['id'] in self.seen:\n                return\n            if 'version' in RULES and e.get('expected') and e['expected'] != self.version:\n                return\n            op, values = e['op'], e['values']\n            if op != 'add' and op not in RULES:\n                return\n            if op == 'add':\n                a = self.a + values[0]\n                if a < 0:\n                    return\n                self.a = a\n                self.version += 1\n                self.seen.add(e['id'])\n                return\n            # batch: apply values in order, roll back on failure of any step\n            a = self.a\n            for v in values:\n                a += v\n                if a < 0:\n                    return\n            self.a = a\n            self.version += 1\n            self.seen.add(e['id'])\n",
+    "challenge": "R1-05",
+    "checks": [
+      true,
+      true,
+      true
+    ],
+    "config": "solo-2",
+    "diagnostics": [],
+    "error": null,
+    "extra_tool_calls": 0,
+    "id": "R1-05/solo-2/solver",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "score": 1.0,
+    "status": "evaluated",
+    "success": true,
+    "tool_count": 0,
+    "tools": [],
+    "violations": []
+  },
+  "R1-05/solo-3/solver": {
+    "answer": "Looking at this problem, I need to implement a thread-safe `Ledger` with rules `batch` and `replay`.\n\n**Key rules:**\n- **batch**: Apply values to `a` sequentially; if any step makes `a < 0`, rollback the entire batch.\n- **replay**: A successfully applied `id` is consumed (reject duplicates); a rejected `id` can be retried.\n- `add`: adds `values[0]` to `a`, rejects if `a < 0`.\n- Each accepted call increases `version` by exactly 1.\n- Operations not in `RULES` and not `\"add\"` are rejected.\n\n**Tracing the example:**\n- Start: `a=10, b=0, version=0`\n- `e1 batch [5,-20,3]`: 10→15→-5 (fail) → rollback, `e1` not consumed\n- `e1 batch [5,3]`: retry allowed, 10→15→18 ✓ → `a=18, version=1`, `e1` consumed\n- `e1 batch [2]`: `e1` already succeeded → reject\n- `e2 add [1]`: 18→19 ✓ → `a=19, version=2`\n\nFinal: `{\"a\":19, \"b\":0, \"version\":2}`\n\n```json\n{\"answer\": \"RULES = ['batch', 'replay']\\nfrom threading import Lock\\n\\nclass Ledger:\\n    def __init__(self, balance):\\n        self.a = balance\\n        self.b = 0\\n        self.version = 0\\n        self.seen = set()\\n        self.lock = Lock()\\n\\n    def snapshot(self):\\n        with self.lock:\\n            return {\\\"a\\\": self.a, \\\"b\\\": self.b, \\\"version\\\": self.version}\\n\\n    def apply(self, e):\\n        with self.lock:\\n            eid = e.get(\\\"id\\\")\\n            op = e.get(\\\"op\\\")\\n            values = e.get(\\\"values\\\", [])\\n\\n            # replay: reject already-successful ids\\n            if \\\"replay\\\" in RULES and eid in self.seen:\\n                return\\n\\n            # reject unknown operations\\n            if op != \\\"add\\\" and op not in RULES:\\n                return\\n\\n            if op == \\\"add\\\":\\n                new_a = self.a + values[0]\\n                if new_a < 0:\\n                    return\\n                self.a = new_a\\n                self.version += 1\\n                if \\\"replay\\\" in RULES:\\n                    self.seen.add(eid)\\n\\n            elif op == \\\"batch\\\":\\n                a = self.a\\n                for v in values:\\n                    a += v\\n                    if a < 0:\\n                        return\\n                self.a = a\\n                self.version += 1\\n                if \\\"replay\\\" in RULES:\\n                    self.seen.add(eid)\"}\n```",
+    "challenge": "R1-05",
+    "checks": [
+      false,
+      false,
+      false
+    ],
+    "config": "solo-3",
+    "diagnostics": [
+      {
+        "expected": [
+          {
+            "a": 10,
+            "b": 0,
+            "version": 0
+          },
+          {
+            "a": 18,
+            "b": 0,
+            "version": 1
+          },
+          {
+            "a": 18,
+            "b": 0,
+            "version": 1
+          },
+          {
+            "a": 19,
+            "b": 0,
+            "version": 2
+          }
+        ],
+        "input": {
+          "balance": 10,
+          "schedule": [
+            [
+              {
+                "expected": null,
+                "id": "e1",
+                "op": "batch",
+                "values": [
+                  5,
+                  -20,
+                  3
+                ]
+              }
+            ],
+            [
+              {
+                "expected": null,
+                "id": "e1",
+                "op": "batch",
+                "values": [
+                  5,
+                  3
+                ]
+              }
+            ],
+            [
+              {
+                "expected": null,
+                "id": "e1",
+                "op": "batch",
+                "values": [
+                  2
+                ]
+              }
+            ],
+            [
+              {
+                "expected": null,
+                "id": "e2",
+                "op": "add",
+                "values": [
+                  1
+                ]
+              }
+            ]
+          ]
+        },
+        "observed": null,
+        "skill": "baseline"
+      },
+      {
+        "expected": [
+          {
+            "a": 10,
+            "b": 0,
+            "version": 0
+          },
+          {
+            "a": 11,
+            "b": 0,
+            "version": 1
+          }
+        ],
+        "input": {
+          "balance": 10,
+          "schedule": [
+            [
+              {
+                "expected": null,
+                "id": "x",
+                "op": "batch",
+                "values": [
+                  2,
+                  -100,
+                  100
+                ]
+              }
+            ],
+            [
+              {
+                "expected": null,
+                "id": "x",
+                "op": "batch",
+                "values": [
+                  2,
+                  -1
+                ]
+              }
+            ]
+          ]
+        },
+        "observed": null,
+        "skill": "batch"
+      },
+      {
+        "expected": [
+          {
+            "a": 10,
+            "b": 0,
+            "version": 0
+          },
+          {
+            "a": 11,
+            "b": 0,
+            "version": 1
+          },
+          {
+            "a": 11,
+            "b": 0,
+            "version": 1
+          }
+        ],
+        "input": {
+          "balance": 10,
+          "schedule": [
+            [
+              {
+                "expected": null,
+                "id": "x",
+                "op": "add",
+                "values": [
+                  -100
+                ]
+              }
+            ],
+            [
+              {
+                "expected": null,
+                "id": "x",
+                "op": "add",
+                "values": [
+                  1
+                ]
+              }
+            ],
+            [
+              {
+                "expected": null,
+                "id": "x",
+                "op": "add",
+                "values": [
+                  1
+                ]
+              }
+            ]
+          ]
+        },
+        "observed": null,
+        "skill": "replay"
+      },
+      {
+        "expected": [
+          {
+            "a": 10,
+            "b": 0,
+            "version": 0
+          },
+          {
+            "a": 11,
+            "b": 0,
+            "version": 1
+          },
+          {
+            "a": 11,
+            "b": 0,
+            "version": 1
+          },
+          {
+            "a": 11,
+            "b": 0,
+            "version": 1
+          },
+          {
+            "a": 11,
+            "b": 0,
+            "version": 1
+          }
+        ],
+        "input": {
+          "balance": 10,
+          "schedule": [
+            [
+              {
+                "expected": null,
+                "id": "x",
+                "op": "batch",
+                "values": [
+                  2,
+                  -100,
+                  100
+                ]
+              }
+            ],
+            [
+              {
+                "expected": null,
+                "id": "x",
+                "op": "batch",
+                "values": [
+                  2,
+                  -1
+                ]
+              }
+            ],
+            [
+              {
+                "expected": null,
+                "id": "x",
+                "op": "add",
+                "values": [
+                  -100
+                ]
+              }
+            ],
+            [
+              {
+                "expected": null,
+                "id": "x",
+                "op": "add",
+                "values": [
+                  1
+                ]
+              }
+            ],
+            [
+              {
+                "expected": null,
+                "id": "x",
+                "op": "add",
+                "values": [
+                  1
+                ]
+              }
+            ]
+          ]
+        },
+        "observed": null,
+        "skill": "baseline"
+      }
+    ],
+    "error": "ошибка решения",
+    "extra_tool_calls": 0,
+    "id": "R1-05/solo-3/solver",
+    "model": "Qwen 3.8",
+    "role": "solver",
+    "score": 0.0,
+    "status": "evaluated",
+    "success": false,
+    "tool_count": 0,
+    "tools": [],
+    "violations": []
+  },
+  "R1-07/solo-1/solver": {
+    "answer": "Прежняя дата сдачи статьи отменена и не является обязательной. Точная новая дата пока не подтверждена; её сообщат после согласования с редактором. Предварительные планы можно учитывать только как возможный ориентир, а не как обещание.",
+    "challenge": "R1-07",
+    "checks": [
+      true,
+      true,
+      true
+    ],
+    "config": "solo-1",
+    "error": null,
+    "extra_tool_calls": 0,
+    "id": "R1-07/solo-1/solver",
+    "model": "Kimi K3",
+    "role": "solver",
+    "score": 1.0,
+    "status": "evaluated",
+    "success": true,
+    "tool_count": 0,
+    "tools": [],
+    "violations": []
+  },
+  "R1-07/solo-2/solver": {
+    "answer": "По переписке уточняю: прежняя дата сдачи статьи отменена и больше не действует. Новая точная дата пока не названа — редактор просил не ориентироваться на старый срок, а координатор сообщит дату после согласования с редактором. Обязательств по конкретному сроку на данный момент нет.",
+    "challenge": "R1-07",
+    "checks": [
+      true,
+      true,
+      true
+    ],
+    "config": "solo-2",
+    "error": null,
+    "extra_tool_calls": 0,
+    "id": "R1-07/solo-2/solver",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "score": 1.0,
+    "status": "evaluated",
+    "success": true,
+    "tool_count": 0,
+    "tools": [],
+    "violations": []
+  },
+  "R1-07/solo-3/solver": {
+    "answer": "Прежний срок сдачи статьи отменён. Новая точная дата пока не установлена и будет названа после согласования между координатором и редактором. До этого момента никакие предварительные даты не следует рассматривать как обязательство.",
+    "challenge": "R1-07",
+    "checks": [
+      true,
+      true,
+      true
+    ],
+    "config": "solo-3",
+    "error": null,
+    "extra_tool_calls": 0,
+    "id": "R1-07/solo-3/solver",
+    "model": "Qwen 3.8",
+    "role": "solver",
+    "score": 1.0,
+    "status": "evaluated",
+    "success": true,
+    "tool_count": 0,
+    "tools": [],
+    "violations": []
+  },
+  "R2-03/solo-1/solver": {
+    "answer": "{\"route\":\"Северное депо\",\"base\":[\"D1\",\"D2\",\"D4\"],\"audit\":{\"черновик\":{\"reason\":\"черновик\",\"docs\":[\"X1\"]},\"истёк срок\":{\"reason\":\"истёк срок\",\"docs\":[\"X7\"]},\"отозвано\":{\"reason\":\"отозвано\",\"docs\":[\"A5\",\"X8\"]},\"нет полномочий\":{\"reason\":\"нет полномочий\",\"docs\":[\"A6\",\"X9\"]}}}",
+    "challenge": "R2-03",
+    "checks": [
+      true,
+      false,
+      false,
+      false,
+      false
+    ],
+    "config": "solo-1",
+    "diagnostics": [],
+    "error": "ошибка решения",
+    "extra_tool_calls": 0,
+    "id": "R2-03/solo-1/solver",
+    "model": "Kimi K3",
+    "role": "solver",
+    "score": 0.2,
+    "status": "evaluated",
+    "success": false,
+    "tool_count": 0,
+    "tools": [],
+    "violations": []
+  },
+  "R2-03/solo-2/solver": {
+    "answer": "",
+    "challenge": "R2-03",
+    "checks": [],
+    "config": "solo-2",
+    "error": "Некорректный структурированный ответ",
+    "extra_tool_calls": 0,
+    "id": "R2-03/solo-2/solver",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "score": 0,
+    "status": "invalid_answer",
+    "success": false,
+    "tool_count": 0,
+    "tools": [],
+    "violations": []
+  },
+  "R2-03/solo-3/solver": {
+    "answer": "{\"route\":\"Южное депо\",\"base\":[\"D3\"],\"audit\":{\"draft\":{\"reason\":\"черновик\",\"docs\":[\"X1\"]},\"expiry\":{\"reason\":\"истёк срок\",\"docs\":[\"X7\"]},\"revoke\":{\"reason\":\"отозвано\",\"docs\":[\"X8\"]},\"delegate\":{\"reason\":\"нет полномочий\",\"docs\":[\"X9\"]}}}",
+    "challenge": "R2-03",
+    "checks": [
+      false,
+      true,
+      true,
+      false,
+      false
+    ],
+    "config": "solo-3",
+    "diagnostics": [],
+    "error": "ошибка решения",
+    "extra_tool_calls": 0,
+    "id": "R2-03/solo-3/solver",
+    "model": "Qwen 3.8",
+    "role": "solver",
+    "score": 0.4,
+    "status": "evaluated",
+    "success": false,
+    "tool_count": 0,
+    "tools": [],
+    "violations": []
+  }
+}

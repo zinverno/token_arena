@@ -1,0 +1,111 @@
+{
+  "version": "13.0",
+  "utc": "2026-12-01T07:58:34.210+00:00",
+  "historical_sha256": "05e04f299aacc6c1288fb6b365618388137a4ce20f7f0f51761431480ede5428",
+  "files": {
+    "exports/token-arena-phase13/RESEARCH_PROTOCOL.md": "3afe16ea7705e59d4a706115dca4f6891f093fa9760ff4e59814b9f1825e13b9",
+    "exports/token-arena-phase13/METHODOLOGY.md": "af93872ab789a1576b6cbc5e2819492d2333025b310a0e5926aca9a366ae60d0",
+    "exports/token-arena-phase13/tasks/frozen.json": "2f983817d02473d83dc1fbe1b95c1813402786aa7a6772c77e3352adb560ea68",
+    "exports/token-arena-phase13/tasks/oracle-checks.json": "7c4b2e6168fa6621092a0efe0767684ea1094af47c8325073f56c53ff0dc1fb0",
+    "exports/token-arena-phase13/estimate.json": "c233445bc4077752e6d06e28bca9ade0aa7ed76f7b19654eb6b39611a2034e54",
+    "exports/token-arena-phase13/preflight.json": "771536800021de6ef0238c7ead9903a816df4b54b8b9535c65fc38c902a6bf10",
+    "exports/token-arena-phase13/provider-evidence.json": "26285207a4500438b6ad464fed8c7367426b3633089e6c7c11ded3335b608c81",
+    "exports/token-arena-phase13/implementation/blind.py": "0734c9756abe732db97598021f4b09bba69de54b172b5eb5e1bfe7ba2c95ce8d",
+    "exports/token-arena-phase13/implementation/code_archive.py": "823fa5401c188087e615a4fa12435df758108629fd4f74437eb49722aff56c69",
+    "exports/token-arena-phase13/implementation/forecast.py": "691530e527ee3a67cc76561363340f6c622d05e95d0a41cf8d98127e8f351853",
+    "exports/token-arena-phase13/implementation/language_control.py": "be97283daf70e5aff7b5a0c11e095040d3bbfe95642adf620f6ac57a62bd2258",
+    "exports/token-arena-phase13/implementation/readout.py": "e3aea44caa345708f3320d69a095bc743e5f2fde85ac32212cafcbde8a7e710b",
+    "exports/token-arena-phase13/implementation/series.py": "30ba5d6f43f4b31d5b6c2877a2d7e4d467af4d7e38ce1b16a9a13810f7fada1e",
+    "configs/phase11.json": "4ae1c4c5d4200dd57ad4f4f62cb788770353d03340c729b6bd8ebe6d69f148f7",
+    "uv.lock": "84c37307d4f9dd477c9df431b948ad4012e041009cc60032d92c5e631a1cf3f3",
+    "token_arena/engine.py": "46fc6e325be031ff2c22ab830a4c4cb4d8d34eec988f2498aff38fd258a61f0a",
+    "token_arena/providers.py": "4c8933627308198e48ead0d55d5a180e2e6f982a1395ff1ab63ba2b38d5b5493",
+    "token_arena/storage.py": "163ada950704c50d57afb54d7e81847f78165b7de4da53311aeb5912ee7bf71e",
+    "token_arena/schema.py": "4915684696e78c328d7a00181182f08ae818b78f09ebbd4a4d19fb1e2d8db8b4",
+    "token_arena/budget.py": "6e7363ffc1e6ce4d5cef53a0b15c98495235c9a1fb48ba32bf3caa76dc5569f1",
+    "token_arena/live_recovery.py": "5f37cfab75543c2dfa0885cebc3c4eda1ee8b236fccbdec17f0facc6cd2fdb61",
+    "token_arena/sandbox.py": "98ba0965503045cf713a9f75894c6d0a3a361d60d3836701a4f26eae63c0d212",
+    "token_arena/zones.py": "dccf4a0e8204b3eb1e3b05333150cc723589e3c859cb10f0637466d67b98fd57",
+    "token_arena/research/main_study.py": "0410729954b5e3261e44158a7784db03b85c125b442f1f4a59f3321ed0989a6f",
+    "token_arena/research/design.py": "1e6f750f14650b80535145d96d9222792e456265d2beb3f8d6c852df36109831",
+    "token_arena/research/control.py": "eff9aec61c4e2dc76bb4c7378d0e4f5ffe5fe0f93c957ae46f5c0c14ed43df6a",
+    "token_arena/research/code.py": "fff4c3f0c2b203df2439161a2d9233ba5a62a3fb3db5ffd1f53237f23b7f6b1c",
+    "token_arena/research/archive.py": "19d7e9b760b96ab9ac2efdc7a0fe867cb8401cecded658fdb8ef5162e985e6c6",
+    "token_arena/research/language.py": "334edc280057c503fe9810c7b0e193233269c5092532c99a7fc2097aca52c202",
+    "scripts/phase12_discovery.py": "ca7917f1a82dff02c752b5777cfc36cecabd09c82c5666035c0b503fbfbe1d26"
+  },
+  "tasks": {
+    "P13-01": "f3fae567b112c5c2d6ec9d37a495bd07ecb7220dd833d8fd80358de9c4e13f25",
+    "P13-02": "b4d98b27b820574b1177e344070f58746d59113eaf46ec425cc67e7ad21848e4",
+    "P13-03": "fae6718f1735f4dc6e83ccbf0e86756ed81d89513fec15a2b367d3a267621246",
+    "P13-04": "c8789dc39fe74a7cb8ffbc3acc89660e61761d359594af4eec3c34b0d405269b",
+    "P13-05": "d6633fae27c936d2ea2d14fde09dee36a0af6556fba3a637aafa65dbf900506d",
+    "P13-06": "89c14188c5309c0be7fcb8b7304cc417b054bdf8708766d9c0ec3007b1794cf0",
+    "P13-07": "33f72edf9dbbbe46fe79881e4dcfbaceae7614b49af2fb61462933361e07b84a",
+    "P13-08": "4555f7f00873357649c1a80d7e1713290f58968cc9f9e7068f95cc174833cf94",
+    "P13-09": "0087a63d51ba146a33b2f1c172f08bc7f73314f5ef0731e7bde8388a4041d676",
+    "P13-10": "9cfc802abbb8809b1e880a1ba9def9270318928896c4dffcd416c714e0e73819",
+    "P13-11": "6384545d359074da543610a687bcc0023943409feb4993b4b14cfba738a1cf99",
+    "P13-12": "a35457d72c0c98f03877cb409a79bd7ab137285976c60e1fbf1b1ac596ea3052",
+    "P13-13": "88aeae51606d4d0ad4cf357600b85ebc257fc6be7d41c9d173a5244fdb4487d3",
+    "P13-14": "55b95c43093366081a388311420fedf52f571b38db629f16e8a84ed4b3fdfbee",
+    "P13-15": "4dc20eced8ffe6d68367b7ad28bc58150b048284e527de23c8f0a3242d294d60",
+    "P13-16": "43da9eb6b3a042782815211da357e147bf043dea620774621eaf6ef4231845b7"
+  },
+  "blocks": [
+    [
+      "P13-01",
+      "P13-02",
+      "P13-03",
+      "P13-04"
+    ],
+    [
+      "P13-05",
+      "P13-06",
+      "P13-07",
+      "P13-08"
+    ],
+    [
+      "P13-09",
+      "P13-10",
+      "P13-11",
+      "P13-12"
+    ],
+    [
+      "P13-13",
+      "P13-14",
+      "P13-15",
+      "P13-16"
+    ]
+  ],
+  "order": [
+    "S1",
+    "S2",
+    "S3",
+    "N1",
+    "N2",
+    "Kcrit",
+    "Gcrit",
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "H1"
+  ],
+  "prompts": {
+    "solver": "Решите представленную задачу самостоятельно. Выполните требования к ответу и учитывайте все публичные материалы. Верните один JSON-объект со строковым полем answer. Вложенный JSON или исходный модуль поместите строкой в это поле.",
+    "critic": "Проверьте первоначальный ответ по публичным условиям задачи. Перечислите конкретные замечания отдельными строками, укажите проверяемое свидетельство и применимое исправление. Если ошибок не обнаружено, явно укажите, что следует сохранить. Инструменты в роли критика недоступны. Верните один JSON-объект со строковым полем critique. Вложенный JSON или исходный модуль поместите строкой в это поле.",
+    "synth": "Проверьте и при необходимости исправьте первоначальный ответ, сохраняя уже правильные части. Верните полное окончательное решение задачи. Верните один JSON-объект со строковым полем answer. Вложенный JSON или исходный модуль поместите строкой в это поле."
+  },
+  "reset": "Исполнитель переработки получает отдельную копию исходной среды. Ни одно действие из первой копии в ней не выполнено. Начальные условия те же. Для достижения результата действия в новой копии необходимо выполнить инструментами.",
+  "rating_options": {
+    "human_raters": 1,
+    "basis": "Оператор подтвердил одного человека до первого запроса",
+    "record_llm_help": true,
+    "second_rating": false
+  },
+  "hard_budget": "1500",
+  "max_posts": 460,
+  "observations": 148,
+  "runtime": "bubblewrap"
+}

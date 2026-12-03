@@ -1,0 +1,438 @@
+{
+  "human_raters": 1,
+  "assistance": "ChatGPT",
+  "votes": [
+    {
+      "answer_id": "P13-11/C3/synth",
+      "task": "P13-11",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "answer_id": "P13-03/S2/solver",
+      "task": "P13-03",
+      "checks": [
+        true,
+        false,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "answer_id": "P13-15/N1/synth",
+      "task": "P13-15",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "answer_id": "P13-03/N2/synth",
+      "task": "P13-03",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "answer_id": "P13-11/S1/solver",
+      "task": "P13-11",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "answer_id": "P13-07/N1/synth",
+      "task": "P13-07",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "answer_id": "P13-15/S3/solver",
+      "task": "P13-15",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "answer_id": "P13-03/S3/solver",
+      "task": "P13-03",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "answer_id": "P13-03/S1/solver",
+      "task": "P13-03",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "answer_id": "P13-03/C4/synth",
+      "task": "P13-03",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "answer_id": "P13-11/N1/synth",
+      "task": "P13-11",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "answer_id": "P13-15/C2/synth",
+      "task": "P13-15",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "answer_id": "P13-11/C4/synth",
+      "task": "P13-11",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "answer_id": "P13-15/S2/solver",
+      "task": "P13-15",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "answer_id": "P13-11/C1/synth",
+      "task": "P13-11",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "answer_id": "P13-07/S2/solver",
+      "task": "P13-07",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "answer_id": "P13-15/C4/synth",
+      "task": "P13-15",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "answer_id": "P13-03/C3/synth",
+      "task": "P13-03",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "answer_id": "P13-11/S3/solver",
+      "task": "P13-11",
+      "checks": [
+        true,
+        true,
+        true,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "answer_id": "P13-07/C4/synth",
+      "task": "P13-07",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "answer_id": "P13-11/S2/solver",
+      "task": "P13-11",
+      "checks": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "answer_id": "P13-03/C1/synth",
+      "task": "P13-03",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "answer_id": "P13-11/C2/synth",
+      "task": "P13-11",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "answer_id": "P13-07/C2/synth",
+      "task": "P13-07",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "answer_id": "P13-15/C1/synth",
+      "task": "P13-15",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "answer_id": "P13-07/S1/solver",
+      "task": "P13-07",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "answer_id": "P13-07/S3/solver",
+      "task": "P13-07",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "answer_id": "P13-15/C3/synth",
+      "task": "P13-15",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "answer_id": "P13-15/S1/solver",
+      "task": "P13-15",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "answer_id": "P13-07/C1/synth",
+      "task": "P13-07",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "answer_id": "P13-07/C3/synth",
+      "task": "P13-07",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "answer_id": "P13-11/N2/synth",
+      "task": "P13-11",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "answer_id": "P13-03/N1/synth",
+      "task": "P13-03",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "answer_id": "P13-03/C2/synth",
+      "task": "P13-03",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "answer_id": "P13-15/N2/synth",
+      "task": "P13-15",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "answer_id": "P13-07/N2/synth",
+      "task": "P13-07",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    }
+  ]
+}

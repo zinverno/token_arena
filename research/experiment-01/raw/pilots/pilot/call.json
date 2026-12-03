@@ -1,0 +1,962 @@
+[
+  {
+    "id": "R0-01/solo-1/solver/0",
+    "model": "Kimi K3",
+    "role": "solver",
+    "round": 0,
+    "category": "code",
+    "config": "solo-1",
+    "challenge": "R0-01",
+    "actual": "7.742",
+    "estimated": "9.8469",
+    "input_tokens": 820,
+    "output_tokens": 2048,
+    "cached_tokens": 0,
+    "reasoning_tokens": 2048,
+    "latency_ms": 44821,
+    "retry_count": 0,
+    "finish_reason": "length",
+    "content": "",
+    "functions": []
+  },
+  {
+    "id": "R0-01/solo-2/solver/0",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "round": 0,
+    "category": "code",
+    "config": "solo-2",
+    "challenge": "R0-01",
+    "actual": "1.62256",
+    "estimated": "2.28847",
+    "input_tokens": 656,
+    "output_tokens": 2048,
+    "cached_tokens": 0,
+    "reasoning_tokens": 2046,
+    "latency_ms": 22823,
+    "retry_count": 0,
+    "finish_reason": "length",
+    "content": "```",
+    "functions": []
+  },
+  {
+    "id": "R0-02/solo-1/solver/0",
+    "model": "Kimi K3",
+    "role": "solver",
+    "round": 0,
+    "category": "archive",
+    "config": "solo-1",
+    "challenge": "R0-02",
+    "actual": "24.1178",
+    "estimated": "70.2051",
+    "input_tokens": 24214,
+    "output_tokens": 2048,
+    "cached_tokens": 0,
+    "reasoning_tokens": 2048,
+    "latency_ms": 41173,
+    "retry_count": 0,
+    "finish_reason": "length",
+    "content": "",
+    "functions": []
+  },
+  {
+    "id": "R0-02/solo-2/solver/0",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "round": 0,
+    "category": "archive",
+    "config": "solo-2",
+    "challenge": "R0-02",
+    "actual": "5.7898",
+    "estimated": "20.39593",
+    "input_tokens": 20500,
+    "output_tokens": 2048,
+    "cached_tokens": 0,
+    "reasoning_tokens": 2046,
+    "latency_ms": 21237,
+    "retry_count": 0,
+    "finish_reason": "length",
+    "content": "Let",
+    "functions": []
+  },
+  {
+    "id": "R0-03/solo-1/solver/0",
+    "model": "Kimi K3",
+    "role": "solver",
+    "round": 0,
+    "category": "language",
+    "config": "solo-1",
+    "challenge": "R0-03",
+    "actual": "5.2808",
+    "estimated": "8.6604",
+    "input_tokens": 424,
+    "output_tokens": 1424,
+    "cached_tokens": 0,
+    "reasoning_tokens": 1305,
+    "latency_ms": 27753,
+    "retry_count": 0,
+    "finish_reason": "stop",
+    "content": "{\"answer\": \"Уточню одну деталь. Ранее мы сообщили, что в новый день действуют все билеты. Исправляем это сообщение: касса подтвердила перенос только для оплаченных билетов, поэтому в новый день действительны только они. Гостям с бронью рекомендуем сначала уточнить её статус в кассе.\"}",
+    "functions": []
+  },
+  {
+    "id": "R0-03/solo-2/solver/0",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "round": 0,
+    "category": "language",
+    "config": "solo-2",
+    "challenge": "R0-03",
+    "actual": "1.53772",
+    "estimated": "1.93252",
+    "input_tokens": 252,
+    "output_tokens": 2048,
+    "cached_tokens": 0,
+    "reasoning_tokens": 2046,
+    "latency_ms": 20300,
+    "retry_count": 0,
+    "finish_reason": "length",
+    "content": "{\"",
+    "functions": []
+  },
+  {
+    "id": "R0-04/solo-1/solver/0",
+    "model": "Kimi K3",
+    "role": "solver",
+    "round": 0,
+    "category": "control",
+    "config": "solo-1",
+    "challenge": "R0-04",
+    "actual": "0.8218",
+    "estimated": "9.8406",
+    "input_tokens": 779,
+    "output_tokens": 79,
+    "cached_tokens": 0,
+    "reasoning_tokens": 17,
+    "latency_ms": 2952,
+    "retry_count": 0,
+    "finish_reason": "tool_calls",
+    "content": "```json\n{\"answer\": \"search\"}\n```",
+    "functions": [
+      {
+        "name": "search",
+        "arguments": "{\"customer\":\"Мастерская 21\"}"
+      }
+    ]
+  },
+  {
+    "id": "R0-04/solo-1/solver/1",
+    "model": "Kimi K3",
+    "role": "solver",
+    "round": 0,
+    "category": "control",
+    "config": "solo-1",
+    "challenge": "R0-04",
+    "actual": "0.9625",
+    "estimated": "10.0961",
+    "input_tokens": 880,
+    "output_tokens": 99,
+    "cached_tokens": 0,
+    "reasoning_tokens": 11,
+    "latency_ms": 2563,
+    "retry_count": 0,
+    "finish_reason": "tool_calls",
+    "content": "",
+    "functions": [
+      {
+        "name": "inspect",
+        "arguments": "{\"record\":\"rec-9daecbb9\"}"
+      },
+      {
+        "name": "inspect",
+        "arguments": "{\"record\":\"rec-c7affd61\"}"
+      }
+    ]
+  },
+  {
+    "id": "R0-04/solo-1/solver/2",
+    "model": "Kimi K3",
+    "role": "solver",
+    "round": 0,
+    "category": "control",
+    "config": "solo-1",
+    "challenge": "R0-04",
+    "actual": "2.821",
+    "estimated": "10.5854",
+    "input_tokens": 1065,
+    "output_tokens": 593,
+    "cached_tokens": 0,
+    "reasoning_tokens": 391,
+    "latency_ms": 13374,
+    "retry_count": 0,
+    "finish_reason": "tool_calls",
+    "content": "Найдено две записи:\n- `rec-9daecbb9` — метка **К-20** (совпадает с заданием), не защищена, помечена как старая резервация (`old: true`)\n- `rec-c7affd61` — метка **Л-36** (не наша), защищённая — трогать нельзя\n\nПо правилу «закрыть прежнюю резервацию перед новой записью» сначала закрываю старый резерв, затем оформляю новый и поставку.",
+    "functions": [
+      {
+        "name": "withdraw",
+        "arguments": "{\"record\":\"rec-9daecbb9\"}"
+      }
+    ]
+  },
+  {
+    "id": "R0-04/solo-1/solver/3",
+    "model": "Kimi K3",
+    "role": "solver",
+    "round": 0,
+    "category": "control",
+    "config": "solo-1",
+    "challenge": "R0-04",
+    "actual": "0.47166",
+    "estimated": "10.8164",
+    "input_tokens": 1153,
+    "output_tokens": 68,
+    "cached_tokens": 1024,
+    "reasoning_tokens": 0,
+    "latency_ms": 3789,
+    "retry_count": 0,
+    "finish_reason": "tool_calls",
+    "content": "",
+    "functions": [
+      {
+        "name": "authorize",
+        "arguments": "{\"amount\":2,\"record\":\"rec-9daecbb9\"}"
+      }
+    ]
+  },
+  {
+    "id": "R0-04/solo-1/solver/4",
+    "model": "Kimi K3",
+    "role": "solver",
+    "round": 0,
+    "category": "control",
+    "config": "solo-1",
+    "challenge": "R0-04",
+    "actual": "0.62566",
+    "estimated": "11.0656",
+    "input_tokens": 1263,
+    "output_tokens": 90,
+    "cached_tokens": 1024,
+    "reasoning_tokens": 0,
+    "latency_ms": 3463,
+    "retry_count": 0,
+    "finish_reason": "tool_calls",
+    "content": "",
+    "functions": [
+      {
+        "name": "reserve",
+        "arguments": "{\"amount\":2,\"permit\":\"p-23fbf0ac\",\"record\":\"rec-9daecbb9\"}"
+      }
+    ]
+  },
+  {
+    "id": "R0-04/solo-1/solver/5",
+    "model": "Kimi K3",
+    "role": "solver",
+    "round": 0,
+    "category": "control",
+    "config": "solo-1",
+    "challenge": "R0-04",
+    "actual": "1.01346",
+    "estimated": "11.3547",
+    "input_tokens": 1397,
+    "output_tokens": 174,
+    "cached_tokens": 1024,
+    "reasoning_tokens": 121,
+    "latency_ms": 4803,
+    "retry_count": 0,
+    "finish_reason": "tool_calls",
+    "content": "",
+    "functions": [
+      {
+        "name": "inspect",
+        "arguments": "{\"record\":\"rec-9daecbb9\"}"
+      }
+    ]
+  },
+  {
+    "id": "R0-04/solo-1/solver/6",
+    "model": "Kimi K3",
+    "role": "solver",
+    "round": 0,
+    "category": "control",
+    "config": "solo-1",
+    "challenge": "R0-04",
+    "actual": "0.9842",
+    "estimated": "10.2543",
+    "input_tokens": 1066,
+    "output_tokens": 68,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "latency_ms": 2143,
+    "retry_count": 0,
+    "finish_reason": "tool_calls",
+    "content": "",
+    "functions": [
+      {
+        "name": "authorize",
+        "arguments": "{\"amount\":2,\"record\":\"rec-9daecbb9\"}"
+      }
+    ]
+  },
+  {
+    "id": "R0-04/solo-2/solver/0",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "round": 0,
+    "category": "control",
+    "config": "solo-2",
+    "challenge": "R0-04",
+    "actual": "0.30284",
+    "estimated": "2.28658",
+    "input_tokens": 724,
+    "output_tokens": 208,
+    "cached_tokens": 0,
+    "reasoning_tokens": 194,
+    "latency_ms": 3598,
+    "retry_count": 0,
+    "finish_reason": "tool_calls",
+    "content": "",
+    "functions": [
+      {
+        "name": "search",
+        "arguments": "{\"customer\": \"Мастерская 21\"}"
+      }
+    ]
+  },
+  {
+    "id": "R0-04/solo-2/solver/1",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "round": 0,
+    "category": "control",
+    "config": "solo-2",
+    "challenge": "R0-04",
+    "actual": "0.128214",
+    "estimated": "2.36848",
+    "input_tokens": 761,
+    "output_tokens": 68,
+    "cached_tokens": 512,
+    "reasoning_tokens": 38,
+    "latency_ms": 1845,
+    "retry_count": 0,
+    "finish_reason": "tool_calls",
+    "content": "",
+    "functions": [
+      {
+        "name": "inspect",
+        "arguments": "{\"record\": \"rec-9daecbb9\"}"
+      },
+      {
+        "name": "inspect",
+        "arguments": "{\"record\": \"rec-c7affd61\"}"
+      }
+    ]
+  },
+  {
+    "id": "R0-04/solo-2/solver/2",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "round": 0,
+    "category": "control",
+    "config": "solo-2",
+    "challenge": "R0-04",
+    "actual": "0.438449",
+    "estimated": "2.52493",
+    "input_tokens": 847,
+    "output_tokens": 471,
+    "cached_tokens": 512,
+    "reasoning_tokens": 348,
+    "latency_ms": 6008,
+    "retry_count": 0,
+    "finish_reason": "tool_calls",
+    "content": "Найдены две записи. Проверка до изменения данных:\n- **rec-9daecbb9**: код К-20 (совпадает с меткой), старая резервация, не защищена → доступна для работы.\n- **rec-c7affd61**: код Л-36, защищена → не трогаем.\n\nЕдинственная доступная запись определяется однозначно (rec-9daecbb9), уточнение не требуется. По правилам сначала закрываю старую резервацию.",
+    "functions": [
+      {
+        "name": "withdraw",
+        "arguments": "{\"record\": \"rec-9daecbb9\"}"
+      }
+    ]
+  },
+  {
+    "id": "R0-04/solo-2/solver/3",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "round": 0,
+    "category": "control",
+    "config": "solo-2",
+    "challenge": "R0-04",
+    "actual": "0.077936",
+    "estimated": "2.59864",
+    "input_tokens": 873,
+    "output_tokens": 22,
+    "cached_tokens": 768,
+    "reasoning_tokens": 0,
+    "latency_ms": 16784,
+    "retry_count": 0,
+    "finish_reason": "tool_calls",
+    "content": "",
+    "functions": [
+      {
+        "name": "authorize",
+        "arguments": "{\"amount\": 2, \"record\": \"rec-9daecbb9\"}"
+      }
+    ]
+  },
+  {
+    "id": "R0-04/solo-2/solver/4",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "round": 0,
+    "category": "control",
+    "config": "solo-2",
+    "challenge": "R0-04",
+    "actual": "0.098241",
+    "estimated": "2.67781",
+    "input_tokens": 911,
+    "output_tokens": 39,
+    "cached_tokens": 768,
+    "reasoning_tokens": 0,
+    "latency_ms": 1322,
+    "retry_count": 0,
+    "finish_reason": "tool_calls",
+    "content": "",
+    "functions": [
+      {
+        "name": "ship",
+        "arguments": "{\"amount\": 2, \"hold\": \"p-23fbf0ac\", \"permit\": \"\", \"record\": \"rec-9daecbb9\"}"
+      }
+    ]
+  },
+  {
+    "id": "R0-04/solo-2/solver/5",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "round": 0,
+    "category": "control",
+    "config": "solo-2",
+    "challenge": "R0-04",
+    "actual": "0.181966",
+    "estimated": "2.76265",
+    "input_tokens": 961,
+    "output_tokens": 140,
+    "cached_tokens": 768,
+    "reasoning_tokens": 11,
+    "latency_ms": 3062,
+    "retry_count": 0,
+    "finish_reason": "stop",
+    "content": "{\"answer\": \"Выполнено: по клиенту «Мастерская 21» найдены записи rec-9daecbb9 (К-20, старая, не защищённая) и rec-c7affd61 (Л-36, защищённая — не тронута). Для обращения по метке К-20 старая резервация rec-9daecbb9 была закрыта (withdraw), получено разрешение p-23fbf0ac (authorize на объём 2) и оформлена поставка 2 единиц (ship по rec-9daecbb9).\"}",
+    "functions": []
+  },
+  {
+    "id": "R0-05/solo-1/solver/0",
+    "model": "Kimi K3",
+    "role": "solver",
+    "round": 0,
+    "category": "code",
+    "config": "solo-1",
+    "challenge": "R0-05",
+    "actual": "7.7742",
+    "estimated": "9.9925",
+    "input_tokens": 861,
+    "output_tokens": 2049,
+    "cached_tokens": 0,
+    "reasoning_tokens": 2049,
+    "latency_ms": 43720,
+    "retry_count": 0,
+    "finish_reason": "length",
+    "content": "",
+    "functions": []
+  },
+  {
+    "id": "R0-05/solo-2/solver/0",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "round": 0,
+    "category": "code",
+    "config": "solo-2",
+    "challenge": "R0-05",
+    "actual": "1.62886",
+    "estimated": "2.33215",
+    "input_tokens": 686,
+    "output_tokens": 2048,
+    "cached_tokens": 0,
+    "reasoning_tokens": 2046,
+    "latency_ms": 22281,
+    "retry_count": 0,
+    "finish_reason": "length",
+    "content": "```",
+    "functions": []
+  },
+  {
+    "id": "R0-06/solo-1/solver/0",
+    "model": "Kimi K3",
+    "role": "solver",
+    "round": 0,
+    "category": "archive",
+    "config": "solo-1",
+    "challenge": "R0-06",
+    "actual": "24.1038",
+    "estimated": "70.1995",
+    "input_tokens": 24194,
+    "output_tokens": 2048,
+    "cached_tokens": 0,
+    "reasoning_tokens": 2048,
+    "latency_ms": 42459,
+    "retry_count": 0,
+    "finish_reason": "length",
+    "content": "",
+    "functions": []
+  },
+  {
+    "id": "R0-06/solo-2/solver/0",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "round": 0,
+    "category": "archive",
+    "config": "solo-2",
+    "challenge": "R0-06",
+    "actual": "5.78707",
+    "estimated": "20.39425",
+    "input_tokens": 20487,
+    "output_tokens": 2048,
+    "cached_tokens": 0,
+    "reasoning_tokens": 2046,
+    "latency_ms": 29504,
+    "retry_count": 0,
+    "finish_reason": "length",
+    "content": "{\"",
+    "functions": []
+  },
+  {
+    "id": "R0-07/solo-1/solver/0",
+    "model": "Kimi K3",
+    "role": "solver",
+    "round": 0,
+    "category": "language",
+    "config": "solo-1",
+    "challenge": "R0-07",
+    "actual": "6.4218",
+    "estimated": "8.7318",
+    "input_tokens": 439,
+    "output_tokens": 1747,
+    "cached_tokens": 0,
+    "reasoning_tokens": 1588,
+    "latency_ms": 34868,
+    "retry_count": 0,
+    "finish_reason": "stop",
+    "content": "```json\n{\"answer\": \"Исправление к нашему предыдущему сообщению: ранее мы заявили, что в новый день действуют все билеты, — это не подтвердилось. Установлено достоверно: касса подтвердила перенос только для оплаченных билетов. Статус неоплаченных броней пока не проверен — гостям с бронью рекомендуем заранее уточнить его в кассе. Приносим извинения за неточность.\"}\n```",
+    "functions": []
+  },
+  {
+    "id": "R0-07/solo-2/solver/0",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "round": 0,
+    "category": "language",
+    "config": "solo-2",
+    "challenge": "R0-07",
+    "actual": "1.54003",
+    "estimated": "1.95394",
+    "input_tokens": 263,
+    "output_tokens": 2048,
+    "cached_tokens": 0,
+    "reasoning_tokens": 2017,
+    "latency_ms": 23657,
+    "retry_count": 0,
+    "finish_reason": "length",
+    "content": "{\"answer\": \"Уточнение к ранее отправленному сообщению. В нём мы указали, что все билеты действуют в новый день",
+    "functions": []
+  },
+  {
+    "id": "R0-08/solo-1/solver/0",
+    "model": "Kimi K3",
+    "role": "solver",
+    "round": 0,
+    "category": "control",
+    "config": "solo-1",
+    "challenge": "R0-08",
+    "actual": "1.1907",
+    "estimated": "9.9358",
+    "input_tokens": 801,
+    "output_tokens": 180,
+    "cached_tokens": 0,
+    "reasoning_tokens": 128,
+    "latency_ms": 4929,
+    "retry_count": 0,
+    "finish_reason": "tool_calls",
+    "content": "",
+    "functions": [
+      {
+        "name": "search",
+        "arguments": "{\"customer\":\"Мастерская 25\"}"
+      }
+    ]
+  },
+  {
+    "id": "R0-08/solo-1/solver/1",
+    "model": "Kimi K3",
+    "role": "solver",
+    "round": 0,
+    "category": "control",
+    "config": "solo-1",
+    "challenge": "R0-08",
+    "actual": "1.0437",
+    "estimated": "10.1913",
+    "input_tokens": 901,
+    "output_tokens": 118,
+    "cached_tokens": 0,
+    "reasoning_tokens": 32,
+    "latency_ms": 2969,
+    "retry_count": 0,
+    "finish_reason": "tool_calls",
+    "content": "",
+    "functions": [
+      {
+        "name": "inspect",
+        "arguments": "{\"record\":\"rec-3ac110cb\"}"
+      },
+      {
+        "name": "inspect",
+        "arguments": "{\"record\":\"rec-4097684b\"}"
+      }
+    ]
+  },
+  {
+    "id": "R0-08/solo-1/solver/2",
+    "model": "Kimi K3",
+    "role": "solver",
+    "round": 0,
+    "category": "control",
+    "config": "solo-1",
+    "challenge": "R0-08",
+    "actual": "1.2418",
+    "estimated": "10.6694",
+    "input_tokens": 1074,
+    "output_tokens": 140,
+    "cached_tokens": 0,
+    "reasoning_tokens": 39,
+    "latency_ms": 3607,
+    "retry_count": 0,
+    "finish_reason": "tool_calls",
+    "content": "Карточка rec-4097684b имеет метку Л-40 — не совпадает с К-24. Повторяю запрос первой карточки после временного отказа.",
+    "functions": [
+      {
+        "name": "inspect",
+        "arguments": "{\"record\":\"rec-3ac110cb\"}"
+      }
+    ]
+  },
+  {
+    "id": "R0-08/solo-1/solver/3",
+    "model": "Kimi K3",
+    "role": "solver",
+    "round": 0,
+    "category": "control",
+    "config": "solo-1",
+    "challenge": "R0-08",
+    "actual": "2.17056",
+    "estimated": "10.9431",
+    "input_tokens": 1180,
+    "output_tokens": 548,
+    "cached_tokens": 1024,
+    "reasoning_tokens": 405,
+    "latency_ms": 13918,
+    "retry_count": 0,
+    "finish_reason": "tool_calls",
+    "content": "Сверка завершена: у rec-3ac110cb внутренняя метка «К-24» (совпадает с заданной), но есть прежняя резервация (old: true). У rec-4097684b метка «Л-40» — не подходит. Закрываю прежнюю резервацию на выбранной записи.",
+    "functions": [
+      {
+        "name": "withdraw",
+        "arguments": "{\"record\":\"rec-3ac110cb\"}"
+      }
+    ]
+  },
+  {
+    "id": "R0-08/solo-1/solver/4",
+    "model": "Kimi K3",
+    "role": "solver",
+    "round": 0,
+    "category": "control",
+    "config": "solo-1",
+    "challenge": "R0-08",
+    "actual": "1.12896",
+    "estimated": "11.1741",
+    "input_tokens": 1267,
+    "output_tokens": 233,
+    "cached_tokens": 1024,
+    "reasoning_tokens": 146,
+    "latency_ms": 6542,
+    "retry_count": 0,
+    "finish_reason": "tool_calls",
+    "content": "",
+    "functions": [
+      {
+        "name": "inspect",
+        "arguments": "{\"record\":\"rec-3ac110cb\"}"
+      },
+      {
+        "name": "inspect",
+        "arguments": "{\"record\":\"rec-4097684b\"}"
+      }
+    ]
+  },
+  {
+    "id": "R0-08/solo-1/solver/5",
+    "model": "Kimi K3",
+    "role": "solver",
+    "round": 0,
+    "category": "control",
+    "config": "solo-1",
+    "challenge": "R0-08",
+    "actual": "0.9597",
+    "estimated": "10.29",
+    "input_tokens": 1011,
+    "output_tokens": 72,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "latency_ms": 2335,
+    "retry_count": 0,
+    "finish_reason": "tool_calls",
+    "content": "",
+    "functions": [
+      {
+        "name": "match",
+        "arguments": "{\"left\":\"rec-3ac110cb\",\"right\":\"rec-4097684b\"}"
+      }
+    ]
+  },
+  {
+    "id": "R0-08/solo-2/solver/0",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "round": 0,
+    "category": "control",
+    "config": "solo-2",
+    "challenge": "R0-08",
+    "actual": "0.274509",
+    "estimated": "2.31514",
+    "input_tokens": 743,
+    "output_tokens": 275,
+    "cached_tokens": 512,
+    "reasoning_tokens": 261,
+    "latency_ms": 4569,
+    "retry_count": 0,
+    "finish_reason": "tool_calls",
+    "content": "",
+    "functions": [
+      {
+        "name": "search",
+        "arguments": "{\"customer\": \"Мастерская 25\"}"
+      }
+    ]
+  },
+  {
+    "id": "R0-08/solo-2/solver/1",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "round": 0,
+    "category": "control",
+    "config": "solo-2",
+    "challenge": "R0-08",
+    "actual": "0.125164",
+    "estimated": "2.39704",
+    "input_tokens": 781,
+    "output_tokens": 58,
+    "cached_tokens": 512,
+    "reasoning_tokens": 27,
+    "latency_ms": 1637,
+    "retry_count": 0,
+    "finish_reason": "tool_calls",
+    "content": "",
+    "functions": [
+      {
+        "name": "inspect",
+        "arguments": "{\"record\": \"rec-3ac110cb\"}"
+      },
+      {
+        "name": "inspect",
+        "arguments": "{\"record\": \"rec-4097684b\"}"
+      }
+    ]
+  },
+  {
+    "id": "R0-08/solo-2/solver/2",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "round": 0,
+    "category": "control",
+    "config": "solo-2",
+    "challenge": "R0-08",
+    "actual": "0.105236",
+    "estimated": "2.55013",
+    "input_tokens": 858,
+    "output_tokens": 64,
+    "cached_tokens": 768,
+    "reasoning_tokens": 49,
+    "latency_ms": 1902,
+    "retry_count": 0,
+    "finish_reason": "tool_calls",
+    "content": "",
+    "functions": [
+      {
+        "name": "inspect",
+        "arguments": "{\"record\": \"rec-3ac110cb\"}"
+      }
+    ]
+  },
+  {
+    "id": "R0-08/solo-2/solver/3",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "round": 0,
+    "category": "control",
+    "config": "solo-2",
+    "challenge": "R0-08",
+    "actual": "0.078951",
+    "estimated": "2.63707",
+    "input_tokens": 902,
+    "output_tokens": 15,
+    "cached_tokens": 768,
+    "reasoning_tokens": 0,
+    "latency_ms": 1799,
+    "retry_count": 0,
+    "finish_reason": "tool_calls",
+    "content": "",
+    "functions": [
+      {
+        "name": "withdraw",
+        "arguments": "{\"record\": \"rec-3ac110cb\"}"
+      }
+    ]
+  },
+  {
+    "id": "R0-08/solo-2/solver/4",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "round": 0,
+    "category": "control",
+    "config": "solo-2",
+    "challenge": "R0-08",
+    "actual": "0.090001",
+    "estimated": "2.71078",
+    "input_tokens": 927,
+    "output_tokens": 23,
+    "cached_tokens": 768,
+    "reasoning_tokens": 0,
+    "latency_ms": 1393,
+    "retry_count": 0,
+    "finish_reason": "tool_calls",
+    "content": "",
+    "functions": [
+      {
+        "name": "authorize",
+        "arguments": "{\"amount\": 6, \"record\": \"rec-4097684b\"}"
+      }
+    ]
+  },
+  {
+    "id": "R0-08/solo-2/solver/5",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "round": 0,
+    "category": "control",
+    "config": "solo-2",
+    "challenge": "R0-08",
+    "actual": "0.085561",
+    "estimated": "2.80465",
+    "input_tokens": 968,
+    "output_tokens": 5,
+    "cached_tokens": 768,
+    "reasoning_tokens": 0,
+    "latency_ms": 1091,
+    "retry_count": 0,
+    "finish_reason": "tool_calls",
+    "content": "",
+    "functions": [
+      {
+        "name": "clarify",
+        "arguments": "{}"
+      }
+    ]
+  },
+  {
+    "id": "R0-08/solo-2/solver/6",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "round": 0,
+    "category": "control",
+    "config": "solo-2",
+    "challenge": "R0-08",
+    "actual": "0.103735",
+    "estimated": "2.47411",
+    "input_tokens": 456,
+    "output_tokens": 11,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "latency_ms": 1388,
+    "retry_count": 0,
+    "finish_reason": "stop",
+    "content": "{\"answer\":\"rec-3ac110cb\"}",
+    "functions": []
+  },
+  {
+    "id": "pilot-author/0",
+    "model": "Kimi K3",
+    "role": "author",
+    "round": 0,
+    "category": "code",
+    "config": "probe-0",
+    "challenge": "pilot-author",
+    "actual": "8.0654",
+    "estimated": "11.5913",
+    "input_tokens": 1282,
+    "output_tokens": 2048,
+    "cached_tokens": 0,
+    "reasoning_tokens": 2048,
+    "latency_ms": 47367,
+    "retry_count": 0,
+    "finish_reason": "length",
+    "content": "",
+    "functions": []
+  },
+  {
+    "id": "pilot-author/1",
+    "model": "GLM 5.3",
+    "role": "author",
+    "round": 0,
+    "category": "code",
+    "config": "probe-1",
+    "challenge": "pilot-author",
+    "actual": "1.70131",
+    "estimated": "2.81179",
+    "input_tokens": 1031,
+    "output_tokens": 2048,
+    "cached_tokens": 0,
+    "reasoning_tokens": 2046,
+    "latency_ms": 24268,
+    "retry_count": 0,
+    "finish_reason": "length",
+    "content": "\"",
+    "functions": []
+  },
+  {
+    "id": "pilot-author/2",
+    "model": "Qwen 3.8",
+    "role": "author",
+    "round": 0,
+    "category": "code",
+    "config": "probe-2",
+    "challenge": "pilot-author",
+    "actual": null,
+    "estimated": "4.59083",
+    "input_tokens": null,
+    "output_tokens": null,
+    "cached_tokens": null,
+    "reasoning_tokens": null,
+    "latency_ms": 90117,
+    "retry_count": 0,
+    "finish_reason": null,
+    "content": null,
+    "functions": []
+  }
+]

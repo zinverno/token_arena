@@ -1,0 +1,15 @@
+{
+  "models_http": 200,
+  "model_timestamp": "2026-12-01T07:48:31.407+00:00",
+  "models": [
+    {
+      "id": "moonshotai/kimi-k3"
+    },
+    {
+      "id": "qwen/qwen3.8-max-0902"
+    },
+    {
+      "id": "z-ai/glm-5.3"
+    }
+  ]
+}

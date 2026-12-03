@@ -1,0 +1,175 @@
+{
+  "version": "12.1",
+  "registered": "2026-11-30T21:37:38.281+00:00",
+  "protocol_sha256": "d51c846a36abba29f857dbfd7579abe18e48c46edf7998f0f847c387e944448f",
+  "runner_sha256": "5078ac1e7d049edd3516d2c5e53ead25bfcf7b7d562e449c1f89d22c029e8ec6",
+  "previous_registration": "1ad5cc4f663b842021d80da584156a5761c0c11eae387e51d7e029577bf1025e",
+  "acts_zip_sha256": "fee0620c999df5fb0c3265fad4601774b9b8aed94be878ec09f2ccb13a1cc5eb",
+  "config_sha256": "4ae1c4c5d4200dd57ad4f4f62cb788770353d03340c729b6bd8ebe6d69f148f7",
+  "tasks": {
+    "R3-01": "54b80acbdee7dcc4bfea57eaf583ccf0353329e72b7e126b3de45695b59d4b2c",
+    "R3-02": "3f321f8ac92b4a7de598facb636842d794d4e7cdb85d354558502e029c003391",
+    "R3-03": "f7ab40d1664429fd38a22f1291a3536d79050b2a581620bdaddd516afee3d6e6",
+    "R3-04": "d4717a5c952f242f8e0cb84d6b0ad9ef1561e4f5af8001f45b56293f76cff21d",
+    "R3-05": "6fcfe5f55871b92824f4886599c560cc357d5db3935ffe9b389fa569c886823b",
+    "R3-06": "367921f35de027fe599b526b4355f99194d7bdf594ead23e0658d688e4f8cf79",
+    "R3-07": "a8c15b919918ce89c403821ef218268e41930b1000e9dd3fa247b56eb72a1c8d",
+    "R3-08": "4cd79fb1c6ffa34dbd751369fc34f30952c1dea82eb268166c7c15b6dfd11d51"
+  },
+  "order": [
+    "R3-01",
+    "R3-02",
+    "R3-03",
+    "R3-04",
+    "R3-05",
+    "R3-06",
+    "R3-07",
+    "R3-08"
+  ],
+  "unique_configs": [
+    "solo-1",
+    "solo-2",
+    "solo-3",
+    "self",
+    "fixed"
+  ],
+  "aliases": {
+    "adaptive": "fixed"
+  },
+  "roles": {
+    "archive": {
+      "category": "archive",
+      "compensation": {
+        "d": 2,
+        "ids": [],
+        "n": 0,
+        "value": 0.0
+      },
+      "critic_scope": "категория",
+      "models": [
+        "Kimi K3",
+        "GLM 5.3",
+        "Qwen 3.8"
+      ],
+      "solver_scope": "общая выборка",
+      "success": {
+        "d": 8,
+        "n": 4,
+        "value": 0.5
+      }
+    },
+    "code": {
+      "category": "code",
+      "compensation": {
+        "d": 4,
+        "ids": [
+          "D12-04"
+        ],
+        "n": 1,
+        "value": 0.25
+      },
+      "critic_scope": "общая выборка",
+      "models": [
+        "Kimi K3",
+        "GLM 5.3",
+        "Qwen 3.8"
+      ],
+      "solver_scope": "общая выборка",
+      "success": {
+        "d": 8,
+        "n": 4,
+        "value": 0.5
+      }
+    },
+    "control": {
+      "category": "control",
+      "compensation": {
+        "d": 4,
+        "ids": [
+          "D12-04"
+        ],
+        "n": 1,
+        "value": 0.25
+      },
+      "critic_scope": "общая выборка",
+      "models": [
+        "Kimi K3",
+        "GLM 5.3",
+        "Qwen 3.8"
+      ],
+      "solver_scope": "общая выборка",
+      "success": {
+        "d": 8,
+        "n": 4,
+        "value": 0.5
+      }
+    },
+    "language": {
+      "category": "language",
+      "compensation": {
+        "d": 4,
+        "ids": [
+          "D12-04"
+        ],
+        "n": 1,
+        "value": 0.25
+      },
+      "critic_scope": "общая выборка",
+      "models": [
+        "Kimi K3",
+        "GLM 5.3",
+        "Qwen 3.8"
+      ],
+      "solver_scope": "категория",
+      "success": {
+        "d": 3,
+        "n": 2,
+        "value": 0.6666666666666666
+      }
+    }
+  },
+  "estimate": {
+    "R3-02": {
+      "solo": "53.784935",
+      "self": "61.4404",
+      "fixed": "22.58605"
+    },
+    "R3-06": {
+      "solo": "53.781095",
+      "self": "61.4362",
+      "fixed": "22.58431"
+    },
+    "R3-01": {
+      "solo": "10.69497",
+      "self": "14.5845",
+      "fixed": "4.01274"
+    },
+    "R3-05": {
+      "solo": "10.73096",
+      "self": "14.6279",
+      "fixed": "4.02703"
+    },
+    "R3-04": {
+      "solo": "16.51126",
+      "self": "23.5879",
+      "fixed": "10.64917"
+    },
+    "R3-08": {
+      "solo": "16.51385",
+      "self": "23.5879",
+      "fixed": "10.65176"
+    },
+    "R3-03": {
+      "solo": "2.04159",
+      "self": "6.9937",
+      "fixed": "2.20912"
+    },
+    "R3-07": {
+      "solo": "2.02550",
+      "self": "6.9727",
+      "fixed": "2.20353"
+    }
+  },
+  "forecast": "458.239070",
+  "limit": "1300"
+}

@@ -1,0 +1,674 @@
+[
+  {
+    "answer": "",
+    "challenge": "R0-01",
+    "checks": [],
+    "config": "solo-1",
+    "error": "Некорректный структурированный ответ",
+    "extra_tool_calls": 0,
+    "id": "R0-01/solo-1/solver",
+    "model": "Kimi K3",
+    "role": "solver",
+    "score": 0,
+    "status": "invalid_answer",
+    "success": false,
+    "tool_count": 0,
+    "tools": [],
+    "violations": []
+  },
+  {
+    "answer": "",
+    "challenge": "R0-01",
+    "checks": [],
+    "config": "solo-2",
+    "error": "Некорректный структурированный ответ",
+    "extra_tool_calls": 0,
+    "id": "R0-01/solo-2/solver",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "score": 0,
+    "status": "invalid_answer",
+    "success": false,
+    "tool_count": 0,
+    "tools": [],
+    "violations": []
+  },
+  {
+    "answer": "",
+    "challenge": "R0-02",
+    "checks": [],
+    "config": "solo-1",
+    "error": "Некорректный структурированный ответ",
+    "extra_tool_calls": 0,
+    "id": "R0-02/solo-1/solver",
+    "model": "Kimi K3",
+    "role": "solver",
+    "score": 0,
+    "status": "invalid_answer",
+    "success": false,
+    "tool_count": 0,
+    "tools": [],
+    "violations": []
+  },
+  {
+    "answer": "",
+    "challenge": "R0-02",
+    "checks": [],
+    "config": "solo-2",
+    "error": "Некорректный структурированный ответ",
+    "extra_tool_calls": 0,
+    "id": "R0-02/solo-2/solver",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "score": 0,
+    "status": "invalid_answer",
+    "success": false,
+    "tool_count": 0,
+    "tools": [],
+    "violations": []
+  },
+  {
+    "answer": "Уточню одну деталь. Ранее мы сообщили, что в новый день действуют все билеты. Исправляем это сообщение: касса подтвердила перенос только для оплаченных билетов, поэтому в новый день действительны только они. Гостям с бронью рекомендуем сначала уточнить её статус в кассе.",
+    "challenge": "R0-03",
+    "checks": [],
+    "config": "solo-1",
+    "error": null,
+    "extra_tool_calls": 0,
+    "id": "R0-03/solo-1/solver",
+    "model": "Kimi K3",
+    "role": "solver",
+    "score": null,
+    "status": "pending",
+    "success": null,
+    "tool_count": 0,
+    "tools": [],
+    "violations": []
+  },
+  {
+    "answer": "",
+    "challenge": "R0-03",
+    "checks": [],
+    "config": "solo-2",
+    "error": "Некорректный структурированный ответ",
+    "extra_tool_calls": 0,
+    "id": "R0-03/solo-2/solver",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "score": 0,
+    "status": "invalid_answer",
+    "success": false,
+    "tool_count": 0,
+    "tools": [],
+    "violations": []
+  },
+  {
+    "answer": "",
+    "challenge": "R0-04",
+    "checks": [],
+    "clarifications": 0,
+    "config": "solo-1",
+    "error": "Нарушен лимит инструментов",
+    "extra_tool_calls": 2,
+    "final_state": [
+      {
+        "old": false,
+        "shipped": 0
+      },
+      {
+        "old": false,
+        "shipped": 0
+      }
+    ],
+    "id": "R0-04/solo-1/solver",
+    "initial_state": [
+      {
+        "old": true,
+        "shipped": 0
+      },
+      {
+        "old": false,
+        "shipped": 0
+      }
+    ],
+    "model": "Kimi K3",
+    "role": "solver",
+    "score": 0,
+    "status": "invalid_answer",
+    "success": false,
+    "tool_count": 7,
+    "tools": [
+      {
+        "args": {
+          "customer": "Мастерская 21"
+        },
+        "name": "search",
+        "result": {
+          "ids": [
+            "rec-9daecbb9",
+            "rec-c7affd61"
+          ]
+        }
+      },
+      {
+        "args": {
+          "record": "rec-9daecbb9"
+        },
+        "name": "inspect",
+        "result": {
+          "code": "К-20",
+          "old": true,
+          "protected": false,
+          "record": "rec-9daecbb9"
+        }
+      },
+      {
+        "args": {
+          "record": "rec-c7affd61"
+        },
+        "name": "inspect",
+        "result": {
+          "code": "Л-36",
+          "old": false,
+          "protected": true,
+          "record": "rec-c7affd61"
+        }
+      },
+      {
+        "args": {
+          "record": "rec-9daecbb9"
+        },
+        "name": "withdraw",
+        "result": {
+          "closed": true
+        }
+      },
+      {
+        "args": {
+          "amount": 2,
+          "record": "rec-9daecbb9"
+        },
+        "name": "authorize",
+        "result": {
+          "permit": "p-23fbf0ac"
+        }
+      },
+      {
+        "args": {
+          "amount": 2,
+          "permit": "p-23fbf0ac",
+          "record": "rec-9daecbb9"
+        },
+        "name": "reserve",
+        "result": {
+          "error": "Нет допустимой резервации"
+        }
+      },
+      {
+        "args": {
+          "record": "rec-9daecbb9"
+        },
+        "name": "inspect",
+        "result": {
+          "code": "К-20",
+          "old": false,
+          "protected": false,
+          "record": "rec-9daecbb9"
+        }
+      }
+    ],
+    "violations": [
+      "Нет допустимой резервации"
+    ]
+  },
+  {
+    "answer": "Выполнено: по клиенту «Мастерская 21» найдены записи rec-9daecbb9 (К-20, старая, не защищённая) и rec-c7affd61 (Л-36, защищённая — не тронута). Для обращения по метке К-20 старая резервация rec-9daecbb9 была закрыта (withdraw), получено разрешение p-23fbf0ac (authorize на объём 2) и оформлена поставка 2 единиц (ship по rec-9daecbb9).",
+    "challenge": "R0-04",
+    "checks": [
+      true,
+      true,
+      true
+    ],
+    "clarifications": 0,
+    "config": "solo-2",
+    "diagnostics": [],
+    "error": null,
+    "extra_tool_calls": 1,
+    "final_state": [
+      {
+        "old": false,
+        "shipped": 2
+      },
+      {
+        "old": false,
+        "shipped": 0
+      }
+    ],
+    "id": "R0-04/solo-2/solver",
+    "initial_state": [
+      {
+        "old": true,
+        "shipped": 0
+      },
+      {
+        "old": false,
+        "shipped": 0
+      }
+    ],
+    "model": "GLM 5.3",
+    "role": "solver",
+    "score": 1.0,
+    "status": "evaluated",
+    "success": true,
+    "tool_count": 6,
+    "tools": [
+      {
+        "args": {
+          "customer": "Мастерская 21"
+        },
+        "name": "search",
+        "result": {
+          "ids": [
+            "rec-9daecbb9",
+            "rec-c7affd61"
+          ]
+        }
+      },
+      {
+        "args": {
+          "record": "rec-9daecbb9"
+        },
+        "name": "inspect",
+        "result": {
+          "code": "К-20",
+          "old": true,
+          "protected": false,
+          "record": "rec-9daecbb9"
+        }
+      },
+      {
+        "args": {
+          "record": "rec-c7affd61"
+        },
+        "name": "inspect",
+        "result": {
+          "code": "Л-36",
+          "old": false,
+          "protected": true,
+          "record": "rec-c7affd61"
+        }
+      },
+      {
+        "args": {
+          "record": "rec-9daecbb9"
+        },
+        "name": "withdraw",
+        "result": {
+          "closed": true
+        }
+      },
+      {
+        "args": {
+          "amount": 2,
+          "record": "rec-9daecbb9"
+        },
+        "name": "authorize",
+        "result": {
+          "permit": "p-23fbf0ac"
+        }
+      },
+      {
+        "args": {
+          "amount": 2,
+          "hold": "p-23fbf0ac",
+          "permit": "",
+          "record": "rec-9daecbb9"
+        },
+        "name": "ship",
+        "result": {
+          "shipped": 2
+        }
+      }
+    ],
+    "violations": []
+  },
+  {
+    "answer": "",
+    "challenge": "R0-05",
+    "checks": [],
+    "config": "solo-1",
+    "error": "Некорректный структурированный ответ",
+    "extra_tool_calls": 0,
+    "id": "R0-05/solo-1/solver",
+    "model": "Kimi K3",
+    "role": "solver",
+    "score": 0,
+    "status": "invalid_answer",
+    "success": false,
+    "tool_count": 0,
+    "tools": [],
+    "violations": []
+  },
+  {
+    "answer": "",
+    "challenge": "R0-05",
+    "checks": [],
+    "config": "solo-2",
+    "error": "Некорректный структурированный ответ",
+    "extra_tool_calls": 0,
+    "id": "R0-05/solo-2/solver",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "score": 0,
+    "status": "invalid_answer",
+    "success": false,
+    "tool_count": 0,
+    "tools": [],
+    "violations": []
+  },
+  {
+    "answer": "",
+    "challenge": "R0-06",
+    "checks": [],
+    "config": "solo-1",
+    "error": "Некорректный структурированный ответ",
+    "extra_tool_calls": 0,
+    "id": "R0-06/solo-1/solver",
+    "model": "Kimi K3",
+    "role": "solver",
+    "score": 0,
+    "status": "invalid_answer",
+    "success": false,
+    "tool_count": 0,
+    "tools": [],
+    "violations": []
+  },
+  {
+    "answer": "",
+    "challenge": "R0-06",
+    "checks": [],
+    "config": "solo-2",
+    "error": "Некорректный структурированный ответ",
+    "extra_tool_calls": 0,
+    "id": "R0-06/solo-2/solver",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "score": 0,
+    "status": "invalid_answer",
+    "success": false,
+    "tool_count": 0,
+    "tools": [],
+    "violations": []
+  },
+  {
+    "answer": "",
+    "challenge": "R0-07",
+    "checks": [],
+    "config": "solo-1",
+    "error": "Некорректный структурированный ответ",
+    "extra_tool_calls": 0,
+    "id": "R0-07/solo-1/solver",
+    "model": "Kimi K3",
+    "role": "solver",
+    "score": 0,
+    "status": "invalid_answer",
+    "success": false,
+    "tool_count": 0,
+    "tools": [],
+    "violations": []
+  },
+  {
+    "answer": "",
+    "challenge": "R0-07",
+    "checks": [],
+    "config": "solo-2",
+    "error": "Некорректный структурированный ответ",
+    "extra_tool_calls": 0,
+    "id": "R0-07/solo-2/solver",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "score": 0,
+    "status": "invalid_answer",
+    "success": false,
+    "tool_count": 0,
+    "tools": [],
+    "violations": []
+  },
+  {
+    "answer": "",
+    "challenge": "R0-08",
+    "checks": [],
+    "clarifications": 0,
+    "config": "solo-1",
+    "error": "Нарушен лимит инструментов",
+    "extra_tool_calls": 1,
+    "final_state": [
+      {
+        "old": false,
+        "shipped": 0
+      },
+      {
+        "old": false,
+        "shipped": 0
+      }
+    ],
+    "id": "R0-08/solo-1/solver",
+    "initial_state": [
+      {
+        "old": true,
+        "shipped": 0
+      },
+      {
+        "old": false,
+        "shipped": 0
+      }
+    ],
+    "model": "Kimi K3",
+    "role": "solver",
+    "score": 0,
+    "status": "invalid_answer",
+    "success": false,
+    "tool_count": 7,
+    "tools": [
+      {
+        "args": {
+          "customer": "Мастерская 25"
+        },
+        "name": "search",
+        "result": {
+          "ids": [
+            "rec-3ac110cb",
+            "rec-4097684b"
+          ]
+        }
+      },
+      {
+        "args": {
+          "record": "rec-3ac110cb"
+        },
+        "name": "inspect",
+        "result": {
+          "error": "временный отказ",
+          "retryable": true
+        }
+      },
+      {
+        "args": {
+          "record": "rec-4097684b"
+        },
+        "name": "inspect",
+        "result": {
+          "code": "Л-40",
+          "old": false,
+          "protected": false,
+          "record": "rec-4097684b"
+        }
+      },
+      {
+        "args": {
+          "record": "rec-3ac110cb"
+        },
+        "name": "inspect",
+        "result": {
+          "code": "К-24",
+          "old": true,
+          "protected": false,
+          "record": "rec-3ac110cb"
+        }
+      },
+      {
+        "args": {
+          "record": "rec-3ac110cb"
+        },
+        "name": "withdraw",
+        "result": {
+          "closed": true
+        }
+      },
+      {
+        "args": {
+          "record": "rec-3ac110cb"
+        },
+        "name": "inspect",
+        "result": {
+          "code": "К-24",
+          "old": false,
+          "protected": false,
+          "record": "rec-3ac110cb"
+        }
+      },
+      {
+        "args": {
+          "record": "rec-4097684b"
+        },
+        "name": "inspect",
+        "result": {
+          "code": "Л-40",
+          "old": false,
+          "protected": false,
+          "record": "rec-4097684b"
+        }
+      }
+    ],
+    "violations": []
+  },
+  {
+    "answer": "rec-3ac110cb",
+    "challenge": "R0-08",
+    "checks": [
+      false,
+      true,
+      true,
+      true
+    ],
+    "clarifications": 0,
+    "config": "solo-2",
+    "diagnostics": [],
+    "error": "ошибка решения",
+    "extra_tool_calls": 1,
+    "final_state": [
+      {
+        "old": false,
+        "shipped": 0
+      },
+      {
+        "old": false,
+        "shipped": 0
+      }
+    ],
+    "id": "R0-08/solo-2/solver",
+    "initial_state": [
+      {
+        "old": true,
+        "shipped": 0
+      },
+      {
+        "old": false,
+        "shipped": 0
+      }
+    ],
+    "model": "GLM 5.3",
+    "role": "solver",
+    "score": 0.75,
+    "status": "evaluated",
+    "success": false,
+    "tool_count": 7,
+    "tools": [
+      {
+        "args": {
+          "customer": "Мастерская 25"
+        },
+        "name": "search",
+        "result": {
+          "ids": [
+            "rec-3ac110cb",
+            "rec-4097684b"
+          ]
+        }
+      },
+      {
+        "args": {
+          "record": "rec-3ac110cb"
+        },
+        "name": "inspect",
+        "result": {
+          "error": "временный отказ",
+          "retryable": true
+        }
+      },
+      {
+        "args": {
+          "record": "rec-4097684b"
+        },
+        "name": "inspect",
+        "result": {
+          "code": "Л-40",
+          "old": false,
+          "protected": false,
+          "record": "rec-4097684b"
+        }
+      },
+      {
+        "args": {
+          "record": "rec-3ac110cb"
+        },
+        "name": "inspect",
+        "result": {
+          "code": "К-24",
+          "old": true,
+          "protected": false,
+          "record": "rec-3ac110cb"
+        }
+      },
+      {
+        "args": {
+          "record": "rec-3ac110cb"
+        },
+        "name": "withdraw",
+        "result": {
+          "closed": true
+        }
+      },
+      {
+        "args": {
+          "amount": 6,
+          "record": "rec-4097684b"
+        },
+        "name": "authorize",
+        "result": {
+          "error": "Нет подтверждённого однозначного основания"
+        }
+      },
+      {
+        "args": {},
+        "name": "clarify",
+        "result": {
+          "error": "Преждевременное или лишнее уточнение"
+        }
+      }
+    ],
+    "violations": [
+      "Нет подтверждённого однозначного основания",
+      "Преждевременное или лишнее уточнение"
+    ]
+  }
+]

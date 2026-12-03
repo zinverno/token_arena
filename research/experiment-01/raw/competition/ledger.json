@@ -1,0 +1,128 @@
+[
+  {
+    "id": "R1-03/solo-1/solver/0",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "16.296",
+    "actual": "1.245300"
+  },
+  {
+    "id": "R1-03/solo-2/solver/0",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "3.55435",
+    "actual": "0.155520"
+  },
+  {
+    "id": "R1-03/solo-3/solver/0",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "5.5341",
+    "actual": "0.669710"
+  },
+  {
+    "id": "R1-05/solo-1/solver/0",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "17.1682",
+    "actual": "5.352900"
+  },
+  {
+    "id": "R1-05/solo-2/solver/0",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "3.81601",
+    "actual": "0.466820"
+  },
+  {
+    "id": "R1-05/solo-3/solver/0",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "5.99512",
+    "actual": "2.127600"
+  },
+  {
+    "id": "R1-07/solo-1/solver/0",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "16.2834",
+    "actual": "1.263500"
+  },
+  {
+    "id": "R1-07/solo-2/solver/0",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "3.55057",
+    "actual": "0.127435"
+  },
+  {
+    "id": "R1-07/solo-3/solver/0",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "5.52744",
+    "actual": "0.507220"
+  },
+  {
+    "id": "R2-01/author",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "112.9996",
+    "actual": "32.981900"
+  },
+  {
+    "id": "R2-02/author",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "21.7525",
+    "actual": "6.073200"
+  },
+  {
+    "id": "R2-03/author",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "32.72314",
+    "actual": "8.415375"
+  },
+  {
+    "id": "R2-04/author",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "32.64628",
+    "actual": "8.680392"
+  },
+  {
+    "id": "R2-05/author",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "56.92784",
+    "actual": "16.612780"
+  },
+  {
+    "id": "R2-06/author",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "56.64849",
+    "actual": "16.278490"
+  },
+  {
+    "id": "R2-03/solo-1/solver/0",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "108.6561",
+    "actual": "29.166900"
+  },
+  {
+    "id": "R2-03/solo-2/solver/0",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "31.26238",
+    "actual": "9.427100"
+  },
+  {
+    "id": "R2-03/solo-3/solver/0",
+    "phase": "act1",
+    "status": "settled",
+    "ceiling": "54.35301",
+    "actual": "14.530490"
+  }
+]

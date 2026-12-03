@@ -1,0 +1,65 @@
+﻿act,split,task,category,configuration,author,target,source,observation_id,answer_id,draft_id,status,success,score,checks,posts_physical,posts_standalone,cost_physical_rub,cost_standalone_rub,input_tokens,output_tokens,reasoning_reported,posts_without_reasoning,latency_ms
+I,independent,D12-01,code,Kimi,Независимая разведка,,discovery,D12-01/solo-1,D12-01/solo-1/solver,D12-01/solo-1/solver,evaluated,1,1.0,"[true, true, true, true]",1,1,9.092300,9.092300,914,2415,1999,0,47945
+I,independent,D12-01,code,GLM,Независимая разведка,,discovery,D12-01/solo-2,D12-01/solo-2/solver,D12-01/solo-2/solver,evaluated,0,0.0,"[false, false, false, false]",1,1,2.364665,2.364665,734,3049,3003,0,42775
+I,independent,D12-01,code,Qwen,Независимая разведка,,discovery,D12-01/solo-3,D12-01/solo-3/solver,D12-01/solo-3/solver,evaluated,0,0.75,"[false, true, true, true]",1,1,1.874710,1.874710,753,1451,1024,0,28803
+I,independent,D12-02,archive,Kimi,Независимая разведка,,discovery,D12-02/solo-1,D12-02/solo-1/solver,D12-02/solo-1/solver,invalid_answer,0,0,[],1,1,31.439800,31.439800,36244,1734,1346,0,39381
+I,independent,D12-02,archive,GLM,Независимая разведка,,discovery,D12-02/solo-2,D12-02/solo-2/solver,D12-02/solo-2/solver,evaluated,0,0.0,"[false, false, false, false, false]",1,1,8.494670,8.494670,30722,2818,2625,0,32676
+I,independent,D12-02,archive,Qwen,Независимая разведка,,discovery,D12-02/solo-3,D12-02/solo-3/solver,D12-02/solo-3/solver,evaluated,0,0.0,"[false, false, false, false, false]",1,1,14.706800,14.706800,35910,1291,1024,0,29745
+I,independent,D12-03,language,Kimi,Независимая разведка,,discovery,D12-03/solo-1,D12-03/solo-1/solver,D12-03/solo-1/solver,evaluated,0,0.8,"[false, true, true, true, true]",1,1,2.086000,2.086000,580,480,370,0,11380
+I,independent,D12-03,language,GLM,Независимая разведка,,discovery,D12-03/solo-2,D12-03/solo-2/solver,D12-03/solo-2/solver,evaluated,0,0.6,"[false, true, true, true, false]",1,1,0.134210,0.134210,356,82,0,0,2146
+I,independent,D12-03,language,Qwen,Независимая разведка,,discovery,D12-03/solo-3,D12-03/solo-3/solver,D12-03/solo-3/solver,evaluated,1,1.0,"[true, true, true, true, true]",1,1,1.083370,1.083370,401,850,773,0,18425
+I,independent,D12-04,control,Kimi,Независимая разведка,,discovery,D12-04/solo-1,D12-04/solo-1/solver,D12-04/solo-1/solver,evaluated,0,0.6,"[false, true, true, true, false]",7,7,7.726040,7.726040,9589,945,316,0,33748
+I,independent,D12-04,control,GLM,Независимая разведка,,discovery,D12-04/solo-2,D12-04/solo-2/solver,D12-04/solo-2/solver,evaluated,1,1.0,"[true, true, true, true, true]",6,6,0.766909,0.766909,5825,319,32,0,9905
+I,independent,D12-04,control,Qwen,Независимая разведка,,discovery,D12-04/solo-3,D12-04/solo-3/solver,D12-04/solo-3/solver,invalid_answer,0,0,[],7,7,3.729600,3.729600,10470,1079,678,0,37483
+I,retrospective,R1-03,language,Kimi,Kimi K3,,competition,R1-03/solo-1,R1-03/solo-1/solver,R1-03/solo-1/solver,evaluated,1,1.0,"[true, true, true]",1,1,1.245300,1.245300,554,245,83,0,6140
+I,retrospective,R1-03,language,GLM,Kimi K3,,competition,R1-03/solo-2,R1-03/solo-2/solver,R1-03/solo-2/solver,evaluated,0,0.6666666666666666,"[false, true, true]",1,1,0.155520,0.155520,347,114,17,0,2597
+I,retrospective,R1-03,language,Qwen,Kimi K3,,competition,R1-03/solo-3,R1-03/solo-3/solver,R1-03/solo-3/solver,evaluated,0,0.6666666666666666,"[false, true, true]",1,1,0.669710,0.669710,383,480,412,0,11194
+I,retrospective,R1-05,code,Kimi,GLM 5.3,,competition,R1-05/solo-1,R1-05/solo-1/solver,R1-05/solo-1/solver,evaluated,1,1.0,"[true, true, true]",1,1,5.352900,5.352900,867,1356,1084,0,24267
+I,retrospective,R1-05,code,GLM,GLM 5.3,,competition,R1-05/solo-2,R1-05/solo-2/solver,R1-05/solo-2/solver,evaluated,1,1.0,"[true, true, true]",1,1,0.466820,0.466820,697,442,105,0,4769
+I,retrospective,R1-05,code,Qwen,GLM 5.3,,competition,R1-05/solo-3,R1-05/solo-3/solver,R1-05/solo-3/solver,evaluated,0,0.0,"[false, false, false]",1,1,2.127600,2.127600,720,1692,1024,0,37398
+I,retrospective,R1-07,language,Kimi,GLM 5.3,,competition,R1-07/solo-1,R1-07/solo-1/solver,R1-07/solo-1/solver,evaluated,1,1.0,"[true, true, true]",1,1,1.263500,1.263500,535,254,158,0,6184
+I,retrospective,R1-07,language,GLM,GLM 5.3,,competition,R1-07/solo-2,R1-07/solo-2/solver,R1-07/solo-2/solver,evaluated,1,1.0,"[true, true, true]",1,1,0.127435,0.127435,341,77,0,0,2099
+I,retrospective,R1-07,language,Qwen,GLM 5.3,,competition,R1-07/solo-3,R1-07/solo-3/solver,R1-07/solo-3/solver,evaluated,1,1.0,"[true, true, true]",1,1,0.507220,0.507220,366,338,277,0,8487
+I,targeted,R2-03,archive,Kimi,GLM 5.3,Kimi K3,competition,R2-03/solo-1,R2-03/solo-1/solver,R2-03/solo-1/solver,evaluated,0,0.2,"[true, false, false, false, false]",1,1,29.166900,29.166900,36222,1089,958,0,23825
+I,targeted,R2-03,archive,GLM,GLM 5.3,Kimi K3,competition,R2-03/solo-2,R2-03/solo-2/solver,R2-03/solo-2/solver,invalid_answer,0,0,[],1,1,9.427100,9.427100,30750,4096,4094,0,51140
+I,targeted,R2-03,archive,Qwen,GLM 5.3,Kimi K3,competition,R2-03/solo-3,R2-03/solo-3/solver,R2-03/solo-3/solver,evaluated,0,0.4,"[false, true, true, false, false]",1,1,14.530490,14.530490,35927,1125,1024,0,42545
+III,holdout,R3-01,code,Kimi,Протокол,,final,R3-01/solo-1,R3-01/solo-1/solver,R3-01/solo-1/solver,evaluated,1,1.0,"[true, true, true, true]",1,1,2.846900,2.846900,907,632,320,0,12815
+III,holdout,R3-01,code,GLM,Протокол,,final,R3-01/solo-2,R3-01/solo-2/solver,R3-01/solo-2/solver,evaluated,0,0.75,"[true, true, false, true]",1,1,0.413135,0.413135,721,361,11,0,3429
+III,holdout,R3-01,code,Qwen,Протокол,,final,R3-01/solo-3,R3-01/solo-3/solver,R3-01/solo-3/solver,evaluated,1,1.0,"[true, true, true, true]",1,1,1.884570,1.884570,741,1464,1024,0,29019
+III,holdout,R3-01,code,Самокритика Kimi,Протокол,,final,R3-01/self,R3-01/self/synth,R3-01/solo-1/solver,evaluated,1,1.0,"[true, true, true, true]",2,3,5.642000,8.488900,3862,1653,510,0,31957
+III,holdout,R3-01,code,Союз,Протокол,,final,R3-01/fixed,R3-01/fixed/synth,R3-01/solo-1/solver,evaluated,1,1.0,"[true, true, true, true]",2,3,1.655785,4.502685,3201,1587,752,0,31530
+III,holdout,R3-02,archive,Kimi,Протокол,,final,R3-02/solo-1,R3-02/solo-1/solver,R3-02/solo-1/solver,evaluated,0,0.75,"[false, true, true, true]",1,1,32.664800,32.664800,36189,2095,1970,0,38962
+III,holdout,R3-02,archive,GLM,Протокол,,final,R3-02/solo-2,R3-02/solo-2/solver,R3-02/solo-2/solver,evaluated,0,0.0,"[false, false, false, false]",1,1,7.974045,7.974045,30732,2097,1555,0,18735
+III,holdout,R3-02,archive,Qwen,Протокол,,final,R3-02/solo-3,R3-02/solo-3/solver,R3-02/solo-3/solver,evaluated,0,0.25,"[false, false, true, false]",1,1,14.590230,14.590230,35919,1182,1024,0,35190
+III,holdout,R3-02,archive,Самокритика Kimi,Протокол,,final,R3-02/self,R3-02/self/synth,R3-02/solo-1/solver,evaluated,0,0.75,"[false, true, true, true]",2,3,58.556400,91.221200,109286,4206,3486,0,84086
+III,holdout,R3-02,archive,Союз,Протокол,,final,R3-02/fixed,R3-02/fixed/synth,R3-02/solo-1/solver,evaluated,0,0.75,"[false, true, true, true]",2,3,21.105390,53.770190,103379,3400,2856,0,65844
+III,holdout,R3-03,language,Kimi,Протокол,,final,R3-03/solo-1,R3-03/solo-1/solver,R3-03/solo-1/solver,evaluated,0,0.75,"[false, true, true, true]",1,1,1.647100,1.647100,528,365,141,0,8094
+III,holdout,R3-03,language,GLM,Протокол,,final,R3-03/solo-2,R3-03/solo-2/solver,R3-03/solo-2/solver,evaluated,0,0.75,"[false, true, true, true]",1,1,0.186730,0.186730,323,164,54,0,3385
+III,holdout,R3-03,language,Qwen,Протокол,,final,R3-03/solo-3,R3-03/solo-3/solver,R3-03/solo-3/solver,evaluated,1,1.0,"[true, true, true, true]",1,1,1.291120,1.291120,356,1054,946,0,24275
+III,holdout,R3-03,language,Самокритика Kimi,Протокол,,final,R3-03/self,R3-03/self/synth,R3-03/solo-1/solver,evaluated,1,1.0,"[true, true, true, true]",2,3,3.653300,5.300400,2382,1038,228,0,22586
+III,holdout,R3-03,language,Союз,Протокол,,final,R3-03/fixed,R3-03/fixed/synth,R3-03/solo-1/solver,evaluated,0,0.75,"[false, true, true, true]",2,3,0.905490,2.552590,1750,926,330,0,19423
+III,holdout,R3-04,control,Kimi,Протокол,,final,R3-04/solo-1,R3-04/solo-1/solver,R3-04/solo-1/solver,evaluated,1,1.0,"[true, true, true, true, true]",7,7,7.034580,7.034580,8767,748,67,0,22857
+III,holdout,R3-04,control,GLM,Протокол,,final,R3-04/solo-2,R3-04/solo-2/solver,R3-04/solo-2/solver,evaluated,1,1.0,"[true, true, true, true, true]",7,7,0.873957,0.873957,6225,295,37,0,9721
+III,holdout,R3-04,control,Qwen,Протокол,,final,R3-04/solo-3,R3-04/solo-3/solver,R3-04/solo-3/solver,evaluated,1,1.0,"[true, true, true, true, true]",7,7,2.742030,2.742030,8889,713,237,0,24248
+III,holdout,R3-04,control,Самокритика Kimi,Протокол,,final,R3-04/self,R3-04/self/synth,R3-04/solo-1/solver,evaluated,0,0.2,"[false, false, false, true, false]",2,9,3.646300,10.680880,11306,1282,105,0,35454
+III,holdout,R3-04,control,Союз,Протокол,,final,R3-04/fixed,R3-04/fixed/synth,R3-04/solo-1/solver,evaluated,1,1.0,"[true, true, true, true, true]",8,15,3.719920,10.754500,23689,1794,325,0,53360
+III,holdout,R3-05,code,Kimi,Протокол,,final,R3-05/solo-1,R3-05/solo-1/solver,R3-05/solo-1/solver,evaluated,1,1.0,"[true, true, true, true]",1,1,5.886300,5.886300,939,1494,1102,0,34390
+III,holdout,R3-05,code,GLM,Протокол,,final,R3-05/solo-2,R3-05/solo-2/solver,R3-05/solo-2/solver,invalid_answer,0,0,[],1,1,3.125630,3.125630,743,4096,4094,0,59725
+III,holdout,R3-05,code,Qwen,Протокол,,final,R3-05/solo-3,R3-05/solo-3/solver,R3-05/solo-3/solver,evaluated,1,1.0,"[true, true, true, true]",1,1,1.922770,1.922770,761,1492,1024,0,37690
+III,holdout,R3-05,code,Самокритика Kimi,Протокол,,final,R3-05/self,R3-05/self/synth,R3-05/solo-1/solver,evaluated,1,1.0,"[true, true, true, true]",2,3,6.022100,11.908400,4117,2579,1269,0,56604
+III,holdout,R3-05,code,Союз,Протокол,,final,R3-05/fixed,R3-05/fixed/synth,R3-05/solo-1/solver,evaluated,1,1.0,"[true, true, true, true]",2,3,1.860250,7.746550,3450,2630,1617,0,56881
+III,holdout,R3-06,archive,Kimi,Протокол,,final,R3-06/solo-1,R3-06/solo-1/solver,R3-06/solo-1/solver,evaluated,0,0.0,"[false, false, false, false]",1,1,30.278500,30.278500,36185,1414,1062,0,29599
+III,holdout,R3-06,archive,GLM,Протокол,,final,R3-06/solo-2,R3-06/solo-2/solver,R3-06/solo-2/solver,evaluated,0,0.0,"[false, false, false, false]",1,1,7.086300,7.086300,30720,876,735,0,10457
+III,holdout,R3-06,archive,Qwen,Протокол,,final,R3-06/solo-3,R3-06/solo-3/solver,R3-06/solo-3/solver,evaluated,0,0.0,"[false, false, false, false]",1,1,14.586920,14.586920,35916,1180,1024,0,27602
+III,holdout,R3-06,archive,Самокритика Kimi,Протокол,,final,R3-06/self,R3-06/self/synth,R3-06/solo-1/solver,evaluated,0,0.0,"[false, false, false, false]",2,3,55.943300,86.221800,109784,2678,1442,0,59548
+III,holdout,R3-06,archive,Союз,Протокол,,final,R3-06/fixed,R3-06/fixed/critic,R3-06/solo-1/solver,invalid_answer,0,0,[],1,2,9.482750,39.761250,67200,5510,5156,0,74893
+III,holdout,R3-07,language,Kimi,Протокол,,final,R3-07/solo-1,R3-07/solo-1/solver,R3-07/solo-1/solver,evaluated,1,1.0,"[true, true, true, true]",1,1,1.898400,1.898400,517,439,231,0,10646
+III,holdout,R3-07,language,GLM,Протокол,,final,R3-07/solo-2,R3-07/solo-2/solver,R3-07/solo-2/solver,invalid_answer,0,0,[],1,1,3.036170,3.036170,317,4096,4094,0,53597
+III,holdout,R3-07,language,Qwen,Протокол,,final,R3-07/solo-3,R3-07/solo-3/solver,R3-07/solo-3/solver,evaluated,0,0.75,"[false, true, true, true]",1,1,1.187700,1.187700,350,962,803,0,20549
+III,holdout,R3-07,language,Самокритика Kimi,Протокол,,final,R3-07/self,R3-07/self/synth,R3-07/solo-1/solver,evaluated,1,1.0,"[true, true, true, true]",2,3,6.051500,7.949900,2502,1771,815,0,40199
+III,holdout,R3-07,language,Союз,Протокол,,final,R3-07/fixed,R3-07/fixed/synth,R3-07/solo-1/solver,evaluated,1,1.0,"[true, true, true, true]",2,3,1.070150,2.968550,1797,1203,535,0,25237
+III,holdout,R3-08,control,Kimi,Протокол,,final,R3-08/solo-1,R3-08/solo-1/solver,R3-08/solo-1/solver,invalid_answer,0,0,[],7,7,8.007580,8.007580,9502,879,326,0,25745
+III,holdout,R3-08,control,GLM,Протокол,,final,R3-08/solo-2,R3-08/solo-2/solver,R3-08/solo-2/solver,evaluated,1,1.0,"[true, true, true, true, true]",7,7,0.887202,0.887202,6257,304,29,0,10207
+III,holdout,R3-08,control,Qwen,Протокол,,final,R3-08/solo-3,R3-08/solo-3/solver,R3-08/solo-3/solver,evaluated,1,1.0,"[true, true, true, true, true]",7,7,3.565990,3.565990,10007,1086,573,0,37884
+III,holdout,R3-08,control,Самокритика Kimi,Протокол,,final,R3-08/self,R3-08/self/synth,R3-08/solo-1/solver,evaluated,1,1.0,"[true, true, true, true, true]",8,15,12.451600,20.459180,22826,2591,1058,0,76889
+III,holdout,R3-08,control,Союз,Протокол,,final,R3-08/fixed,R3-08/fixed/synth,R3-08/solo-1/solver,invalid_answer,0,0,[],8,15,4.381685,12.389265,22988,1987,871,0,64052

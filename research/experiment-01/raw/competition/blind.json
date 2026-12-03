@@ -1,0 +1,56 @@
+{
+  "competition-ballot-01": {
+    "answer_id": "R1-03/solo-1/solver",
+    "task": "R1-03",
+    "checks": [
+      true,
+      true,
+      true
+    ]
+  },
+  "competition-ballot-02": {
+    "answer_id": "R1-03/solo-3/solver",
+    "task": "R1-03",
+    "checks": [
+      false,
+      true,
+      true
+    ]
+  },
+  "competition-ballot-03": {
+    "answer_id": "R1-07/solo-1/solver",
+    "task": "R1-07",
+    "checks": [
+      true,
+      true,
+      true
+    ]
+  },
+  "competition-ballot-04": {
+    "answer_id": "R1-03/solo-2/solver",
+    "task": "R1-03",
+    "checks": [
+      false,
+      true,
+      true
+    ]
+  },
+  "competition-ballot-05": {
+    "answer_id": "R1-07/solo-3/solver",
+    "task": "R1-07",
+    "checks": [
+      true,
+      true,
+      true
+    ]
+  },
+  "competition-ballot-06": {
+    "answer_id": "R1-07/solo-2/solver",
+    "task": "R1-07",
+    "checks": [
+      true,
+      true,
+      true
+    ]
+  }
+}

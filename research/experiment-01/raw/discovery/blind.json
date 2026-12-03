@@ -1,0 +1,35 @@
+{
+  "discovery-ballot-01": {
+    "answer_id": "D12-03/solo-1/solver",
+    "task": "D12-03",
+    "checks": [
+      false,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "discovery-ballot-02": {
+    "answer_id": "D12-03/solo-2/solver",
+    "task": "D12-03",
+    "checks": [
+      false,
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "discovery-ballot-03": {
+    "answer_id": "D12-03/solo-3/solver",
+    "task": "D12-03",
+    "checks": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+slot,probe,model,model_id,state,finish,visible_chars,visible_tokens_reported,non_reasoning_output,reasoning_tokens,input_tokens,output_tokens,structured,valid,solver_score,elapsed_ms,receipt_rub,ledger_rub,issue
+01,C10.1-A,Qwen 3.8,qwen/qwen3.8-max-0902,rejected,length,0,4096,0,4096,1088,4096,,,,74303,4.90816,4.908160,finish_reason=length
+02,C10.1-A,GLM 5.3,z-ai/glm-5.3,not_started,,,,,,,,,,,,,,
+03,C10.1-A,Kimi K3,moonshotai/kimi-k3,not_started,,,,,,,,,,,,,,
+04,C10.1-S,Qwen 3.8,qwen/qwen3.8-max-0902,not_started,,,,,,,,,,,,,,
+05,C10.1-S,GLM 5.3,z-ai/glm-5.3,not_started,,,,,,,,,,,,,,
+06,C10.1-S,Kimi K3,moonshotai/kimi-k3,not_started,,,,,,,,,,,,,,

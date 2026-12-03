@@ -1,0 +1,7 @@
+condition,slot,probe,role,model,api_success,finish_reason,visible_chars,json_complete,structural_valid,content_valid,checks_passed,checks_total,solver_score,input_tokens,cached_input_tokens,output_tokens,reasoning_tokens,output_minus_reasoning,latency_ms,cost_rub,ceiling_rub
+final-recovery-10.3,01,C10.1-A,author,qwen/qwen3.8-max-0902,True,stop,2849,True,True,False,6,7,,1088,0,1784,1024,760,37968,2.364960,6.961930
+final-recovery-10.3,02,C10.1-A,author,z-ai/glm-5.3,True,stop,3277,True,True,True,7,7,,1080,0,1728,898,830,19889,1.479600,4.364740
+final-recovery-10.3,03,C10.1-A,author,moonshotai/kimi-k3,True,stop,3587,True,False,,,,,1339,0,1085,34,1051,20801,4.734800,18.997300
+final-recovery-10.3,04,C10.1-S,solver,qwen/qwen3.8-max-0902,True,stop,1118,True,True,False,2,4,0.5,760,0,1328,1024,304,27040,1.742000,6.134610
+final-recovery-10.3,05,C10.1-S,solver,z-ai/glm-5.3,True,stop,1022,True,True,True,4,4,1.0,743,0,430,162,268,5476,0.467780,3.895180
+final-recovery-10.3,06,C10.1-S,solver,moonshotai/kimi-k3,True,stop,1323,True,True,True,4,4,1.0,938,0,1243,893,350,25102,5.007100,17.432100

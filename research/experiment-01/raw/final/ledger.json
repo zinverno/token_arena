@@ -1,0 +1,765 @@
+[
+  {
+    "id": "R3-01/solo-1/solver/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "17.3418",
+    "actual": "2.846900"
+  },
+  {
+    "id": "R3-01/solo-2/solver/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "3.86809",
+    "actual": "0.413135"
+  },
+  {
+    "id": "R3-01/solo-3/solver/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "6.08688",
+    "actual": "1.884570"
+  },
+  {
+    "id": "R3-01/self/critic/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "18.2903",
+    "actual": "3.302600"
+  },
+  {
+    "id": "R3-01/self/synth/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "19.9703",
+    "actual": "2.339400"
+  },
+  {
+    "id": "R3-01/fixed/critic/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "4.15264",
+    "actual": "0.368245"
+  },
+  {
+    "id": "R3-01/fixed/synth/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "7.12917",
+    "actual": "1.287540"
+  },
+  {
+    "id": "R3-02/solo-1/solver/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "108.4363",
+    "actual": "32.664800"
+  },
+  {
+    "id": "R3-02/solo-2/solver/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "31.19644",
+    "actual": "7.974045"
+  },
+  {
+    "id": "R3-02/solo-3/solver/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "54.23683",
+    "actual": "14.590230"
+  },
+  {
+    "id": "R3-02/self/critic/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "108.8605",
+    "actual": "32.289600"
+  },
+  {
+    "id": "R3-02/self/synth/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "110.2738",
+    "actual": "26.266800"
+  },
+  {
+    "id": "R3-02/fixed/critic/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "31.3237",
+    "actual": "6.970260"
+  },
+  {
+    "id": "R3-02/fixed/synth/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "55.02123",
+    "actual": "14.135130"
+  },
+  {
+    "id": "R3-03/solo-1/solver/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "16.233",
+    "actual": "1.647100"
+  },
+  {
+    "id": "R3-03/solo-2/solver/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "3.53545",
+    "actual": "0.186730"
+  },
+  {
+    "id": "R3-03/solo-3/solver/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "5.5008",
+    "actual": "1.291120"
+  },
+  {
+    "id": "R3-03/self/critic/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "16.9799",
+    "actual": "2.009000"
+  },
+  {
+    "id": "R3-03/self/synth/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "18.1818",
+    "actual": "1.644300"
+  },
+  {
+    "id": "R3-03/fixed/critic/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "3.75952",
+    "actual": "0.269400"
+  },
+  {
+    "id": "R3-03/fixed/synth/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "6.53051",
+    "actual": "0.636090"
+  },
+  {
+    "id": "R3-04/solo-1/solver/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "17.4461",
+    "actual": "0.840000"
+  },
+  {
+    "id": "R3-04/solo-1/solver/1",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "17.7478",
+    "actual": "0.997500"
+  },
+  {
+    "id": "R3-04/solo-1/solver/2",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "18.2406",
+    "actual": "0.998200"
+  },
+  {
+    "id": "R3-04/solo-1/solver/3",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "18.529",
+    "actual": "0.950460"
+  },
+  {
+    "id": "R3-04/solo-1/solver/4",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "19.1275",
+    "actual": "0.781060"
+  },
+  {
+    "id": "R3-04/solo-1/solver/5",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "19.404",
+    "actual": "0.948360"
+  },
+  {
+    "id": "R3-04/solo-1/solver/6",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "18.3092",
+    "actual": "1.519000"
+  },
+  {
+    "id": "R3-04/solo-2/solver/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "3.89938",
+    "actual": "0.178780"
+  },
+  {
+    "id": "R3-04/solo-2/solver/1",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "3.98569",
+    "actual": "0.075871"
+  },
+  {
+    "id": "R3-04/solo-2/solver/2",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "4.14319",
+    "actual": "0.081051"
+  },
+  {
+    "id": "R3-04/solo-2/solver/3",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "4.23454",
+    "actual": "0.121466"
+  },
+  {
+    "id": "R3-04/solo-2/solver/4",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "4.34458",
+    "actual": "0.119816"
+  },
+  {
+    "id": "R3-04/solo-2/solver/5",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "4.4332",
+    "actual": "0.098568"
+  },
+  {
+    "id": "R3-04/solo-2/solver/6",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "4.11211",
+    "actual": "0.198405"
+  },
+  {
+    "id": "R3-04/solo-3/solver/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "6.14201",
+    "actual": "0.417330"
+  },
+  {
+    "id": "R3-04/solo-3/solver/1",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "6.3037",
+    "actual": "0.499000"
+  },
+  {
+    "id": "R3-04/solo-3/solver/2",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "6.60451",
+    "actual": "0.180630"
+  },
+  {
+    "id": "R3-04/solo-3/solver/3",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "6.79025",
+    "actual": "0.294980"
+  },
+  {
+    "id": "R3-04/solo-3/solver/4",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "7.00226",
+    "actual": "0.346820"
+  },
+  {
+    "id": "R3-04/solo-3/solver/5",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "7.24276",
+    "actual": "0.434580"
+  },
+  {
+    "id": "R3-04/solo-3/solver/6",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "6.76731",
+    "actual": "0.568690"
+  },
+  {
+    "id": "R3-04/self/critic/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "17.2214",
+    "actual": "1.881600"
+  },
+  {
+    "id": "R3-04/self/synth/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "19.5615",
+    "actual": "1.764700"
+  },
+  {
+    "id": "R3-04/fixed/critic/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "3.83197",
+    "actual": "0.411870"
+  },
+  {
+    "id": "R3-04/fixed/synth/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "7.4581",
+    "actual": "0.749920"
+  },
+  {
+    "id": "R3-04/fixed/synth/1",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "7.70341",
+    "actual": "0.463360"
+  },
+  {
+    "id": "R3-04/fixed/synth/2",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "7.99682",
+    "actual": "0.472640"
+  },
+  {
+    "id": "R3-04/fixed/synth/3",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "8.16554",
+    "actual": "0.201730"
+  },
+  {
+    "id": "R3-04/fixed/synth/4",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "8.33537",
+    "actual": "0.257060"
+  },
+  {
+    "id": "R3-04/fixed/synth/5",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "8.52185",
+    "actual": "0.272680"
+  },
+  {
+    "id": "R3-04/fixed/synth/6",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "7.97055",
+    "actual": "0.890660"
+  },
+  {
+    "id": "R3-05/solo-1/solver/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "17.4174",
+    "actual": "5.886300"
+  },
+  {
+    "id": "R3-05/solo-2/solver/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "3.89077",
+    "actual": "3.125630"
+  },
+  {
+    "id": "R3-05/solo-3/solver/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "6.12684",
+    "actual": "1.922770"
+  },
+  {
+    "id": "R3-05/self/critic/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "18.5437",
+    "actual": "3.300500"
+  },
+  {
+    "id": "R3-05/self/synth/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "20.1866",
+    "actual": "2.721600"
+  },
+  {
+    "id": "R3-05/fixed/critic/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "4.22866",
+    "actual": "0.502670"
+  },
+  {
+    "id": "R3-05/fixed/synth/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "7.29123",
+    "actual": "1.357580"
+  },
+  {
+    "id": "R3-06/solo-1/solver/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "108.4258",
+    "actual": "30.278500"
+  },
+  {
+    "id": "R3-06/solo-2/solver/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "31.19329",
+    "actual": "7.086300"
+  },
+  {
+    "id": "R3-06/solo-3/solver/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "54.23128",
+    "actual": "14.586920"
+  },
+  {
+    "id": "R3-06/self/critic/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "109.5311",
+    "actual": "28.759500"
+  },
+  {
+    "id": "R3-06/self/synth/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "111.1222",
+    "actual": "27.183800"
+  },
+  {
+    "id": "R3-06/fixed/critic/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "31.52488",
+    "actual": "9.482750"
+  },
+  {
+    "id": "R3-07/solo-1/solver/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "16.1959",
+    "actual": "1.898400"
+  },
+  {
+    "id": "R3-07/solo-2/solver/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "3.52432",
+    "actual": "3.036170"
+  },
+  {
+    "id": "R3-07/solo-3/solver/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "5.48119",
+    "actual": "1.187700"
+  },
+  {
+    "id": "R3-07/self/critic/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "16.8693",
+    "actual": "3.051300"
+  },
+  {
+    "id": "R3-07/self/synth/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "18.6312",
+    "actual": "3.000200"
+  },
+  {
+    "id": "R3-07/fixed/critic/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "3.72634",
+    "actual": "0.425750"
+  },
+  {
+    "id": "R3-07/fixed/synth/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "6.59563",
+    "actual": "0.644400"
+  },
+  {
+    "id": "R3-08/solo-1/solver/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "17.4559",
+    "actual": "0.814100"
+  },
+  {
+    "id": "R3-08/solo-1/solver/1",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "17.7352",
+    "actual": "0.994000"
+  },
+  {
+    "id": "R3-08/solo-1/solver/2",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "18.2266",
+    "actual": "0.994700"
+  },
+  {
+    "id": "R3-08/solo-1/solver/3",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "18.5157",
+    "actual": "1.828960"
+  },
+  {
+    "id": "R3-08/solo-1/solver/4",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "19.9563",
+    "actual": "0.960960"
+  },
+  {
+    "id": "R3-08/solo-1/solver/5",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "20.2335",
+    "actual": "1.126160"
+  },
+  {
+    "id": "R3-08/solo-1/solver/6",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "19.1401",
+    "actual": "1.288700"
+  },
+  {
+    "id": "R3-08/solo-2/solver/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "3.90232",
+    "actual": "0.179620"
+  },
+  {
+    "id": "R3-08/solo-2/solver/1",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "3.98863",
+    "actual": "0.077646"
+  },
+  {
+    "id": "R3-08/solo-2/solver/2",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "4.14571",
+    "actual": "0.083036"
+  },
+  {
+    "id": "R3-08/solo-2/solver/3",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "4.23727",
+    "actual": "0.118071"
+  },
+  {
+    "id": "R3-08/solo-2/solver/4",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "4.34857",
+    "actual": "0.120751"
+  },
+  {
+    "id": "R3-08/solo-2/solver/5",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "4.4374",
+    "actual": "0.100648"
+  },
+  {
+    "id": "R3-08/solo-2/solver/6",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "4.11673",
+    "actual": "0.207430"
+  },
+  {
+    "id": "R3-08/solo-3/solver/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "6.14719",
+    "actual": "0.488480"
+  },
+  {
+    "id": "R3-08/solo-3/solver/1",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "6.42876",
+    "actual": "0.524890"
+  },
+  {
+    "id": "R3-08/solo-3/solver/2",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "6.73512",
+    "actual": "0.222650"
+  },
+  {
+    "id": "R3-08/solo-3/solver/3",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "6.92419",
+    "actual": "0.564020"
+  },
+  {
+    "id": "R3-08/solo-3/solver/4",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "7.61165",
+    "actual": "0.422980"
+  },
+  {
+    "id": "R3-08/solo-3/solver/5",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "7.80109",
+    "actual": "0.608530"
+  },
+  {
+    "id": "R3-08/solo-3/solver/6",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "7.46439",
+    "actual": "0.734440"
+  },
+  {
+    "id": "R3-08/self/critic/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "16.8511",
+    "actual": "3.636500"
+  },
+  {
+    "id": "R3-08/self/synth/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "19.0253",
+    "actual": "1.446200"
+  },
+  {
+    "id": "R3-08/self/synth/1",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "19.5566",
+    "actual": "0.845460"
+  },
+  {
+    "id": "R3-08/self/synth/2",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "20.048",
+    "actual": "0.846160"
+  },
+  {
+    "id": "R3-08/self/synth/3",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "20.3371",
+    "actual": "0.976360"
+  },
+  {
+    "id": "R3-08/self/synth/4",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "20.6017",
+    "actual": "1.129660"
+  },
+  {
+    "id": "R3-08/self/synth/5",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "20.8789",
+    "actual": "1.294860"
+  },
+  {
+    "id": "R3-08/self/synth/6",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "19.7855",
+    "actual": "2.276400"
+  },
+  {
+    "id": "R3-08/fixed/critic/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "3.72088",
+    "actual": "0.258785"
+  },
+  {
+    "id": "R3-08/fixed/synth/0",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "6.9919",
+    "actual": "0.666200"
+  },
+  {
+    "id": "R3-08/fixed/synth/1",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "7.22685",
+    "actual": "0.373070"
+  },
+  {
+    "id": "R3-08/fixed/synth/2",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "7.52359",
+    "actual": "0.413880"
+  },
+  {
+    "id": "R3-08/fixed/synth/3",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "7.71636",
+    "actual": "0.474770"
+  },
+  {
+    "id": "R3-08/fixed/synth/4",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "7.92171",
+    "actual": "0.664720"
+  },
+  {
+    "id": "R3-08/fixed/synth/5",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "8.4312",
+    "actual": "0.599910"
+  },
+  {
+    "id": "R3-08/fixed/synth/6",
+    "phase": "act3",
+    "status": "settled",
+    "ceiling": "7.91727",
+    "actual": "0.930350"
+  }
+]

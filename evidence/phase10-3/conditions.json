@@ -1,0 +1,39 @@
+{
+  "condition": "final-recovery-10.3",
+  "case_set_sha256": "269c018727086d3878e41ea2f3bc4014e99d45f22c0144d23ba8d0c0fd3ed7ca",
+  "oracle_sha256": "390a5bb52496cf155ed16375c6b3968b44df21b955c362629d4d977ba85161fe",
+  "opening_account": {
+    "currency": "RUB",
+    "phase10_and_10_1_cap": "200.000000",
+    "confirmed_total": "138.586663",
+    "attributed_40_requests": "120.639653",
+    "unattributed_expense": "13.038850",
+    "attribution_request_id": null,
+    "basis": "operator_confirmed_total_and_deleted_history",
+    "source": "exports/phase10-live-checkpoint.zip#finance.json",
+    "previous_timed_out_request_actual": null,
+    "attributed_phase10_2": "4.908160"
+  },
+  "remaining_at_checkpoint_rub": "61.413337",
+  "parameters_by_model": {
+    "qwen/qwen3.8-max-0902": {
+      "max_completion_tokens": 4096,
+      "thinking_budget": 1024,
+      "stream": false
+    },
+    "z-ai/glm-5.3": {
+      "max_completion_tokens": 4096,
+      "reasoning_effort": "low",
+      "stream": false
+    },
+    "moonshotai/kimi-k3": {
+      "max_completion_tokens": 4096,
+      "reasoning_effort": "low",
+      "stream": false
+    }
+  },
+  "receipt_gets": 10,
+  "receipt_interval_seconds": 2,
+  "balance_gets": 31,
+  "balance_interval_seconds": 10
+}

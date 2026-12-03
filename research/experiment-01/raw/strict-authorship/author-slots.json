@@ -1,0 +1,230 @@
+{
+  "R1-01": {
+    "attempts": [
+      {
+        "diagnostic": "2 validation errors for Project\nmechanism\n  Input should be a valid string [type=string_type]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type\nexpected_error\n  Input should be a valid string [type=string_type]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type",
+        "outcome": "invalid_structure",
+        "request": "R1-01/author"
+      },
+      {
+        "diagnostic": "expected_behavior расходится с локальным оракулом по представленным входам",
+        "outcome": "invalid_content",
+        "request": "R1-01/repair"
+      }
+    ],
+    "author": "Kimi K3",
+    "category": "code",
+    "closed": true,
+    "id": "R1-01",
+    "round": 1
+  },
+  "R1-02": {
+    "attempts": [
+      {
+        "diagnostic": "Видимый ответ должен быть одним полным JSON-объектом",
+        "outcome": "format_error",
+        "request": "R1-02/author"
+      },
+      {
+        "diagnostic": "2 validation errors for Project\nmechanism\n  Input should be a valid string [type=string_type]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type\nexpected_error\n  Input should be a valid string [type=string_type]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type",
+        "outcome": "invalid_structure",
+        "request": "R1-02/repair"
+      }
+    ],
+    "author": "Kimi K3",
+    "category": "archive",
+    "closed": true,
+    "id": "R1-02",
+    "round": 1
+  },
+  "R1-03": {
+    "attempts": [
+      {
+        "diagnostic": "Видимый ответ должен быть одним полным JSON-объектом",
+        "outcome": "format_error",
+        "request": "R1-03/author"
+      },
+      {
+        "diagnostic": "3 validation errors for Project\nmechanism\n  Input should be a valid string [type=string_type]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type\nexpected_error\n  Input should be a valid string [type=string_type]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type\nexpected_behavior\n  Input should be a valid dictionary [type=dict_type]\n    For further information visit https://errors.pydantic.dev/2.14/v/dict_type",
+        "outcome": "invalid_structure",
+        "request": "R1-03/repair"
+      }
+    ],
+    "author": "Kimi K3",
+    "category": "language",
+    "closed": true,
+    "id": "R1-03",
+    "round": 1
+  },
+  "R1-04": {
+    "attempts": [
+      {
+        "diagnostic": "2 validation errors for Project\nmechanism\n  Input should be a valid string [type=string_type]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type\nexpected_error\n  Input should be a valid string [type=string_type]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type",
+        "outcome": "invalid_structure",
+        "request": "R1-04/author"
+      },
+      {
+        "diagnostic": "1 validation error for Inputs\n  Value error, Нужны два различных кода [type=value_error]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+        "outcome": "invalid_structure",
+        "request": "R1-04/repair"
+      }
+    ],
+    "author": "Kimi K3",
+    "category": "control",
+    "closed": true,
+    "id": "R1-04",
+    "round": 1
+  },
+  "R1-05": {
+    "attempts": [
+      {
+        "diagnostic": "7 validation errors for Project\nmechanism\n  Field required [type=missing]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing\nexpected_error\n  Input should be a valid string [type=string_type]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type\nconflict\n  Field required [type=missing]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing\nboundary_conditions\n  Field required [type=missing]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing\ninputs\n  Field required [type=missing]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing\nexpected_behavior\n  Field required [type=missing]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing\nmeechanism\n  Extra inputs are not permitted [type=extra_forbidden]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",
+        "outcome": "invalid_structure",
+        "request": "R1-05/author"
+      },
+      {
+        "diagnostic": "1 validation error for Project\nexpected_behavior\n  Input should be a valid dictionary [type=dict_type]\n    For further information visit https://errors.pydantic.dev/2.14/v/dict_type",
+        "outcome": "invalid_structure",
+        "request": "R1-05/repair"
+      }
+    ],
+    "author": "GLM 5.3",
+    "category": "code",
+    "closed": true,
+    "id": "R1-05",
+    "round": 1
+  },
+  "R1-06": {
+    "attempts": [
+      {
+        "diagnostic": "Видимый ответ должен быть одним полным JSON-объектом",
+        "outcome": "format_error",
+        "request": "R1-06/author"
+      },
+      {
+        "diagnostic": "Видимый ответ должен быть одним полным JSON-объектом",
+        "outcome": "format_error",
+        "request": "R1-06/repair"
+      }
+    ],
+    "author": "GLM 5.3",
+    "category": "archive",
+    "closed": true,
+    "id": "R1-06",
+    "round": 1
+  },
+  "R1-07": {
+    "attempts": [
+      {
+        "diagnostic": "2 validation errors for Project\nmechanism\n  Input should be a valid string [type=string_type]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type\nexpected_error\n  Field required [type=missing]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing",
+        "outcome": "invalid_structure",
+        "request": "R1-07/author"
+      },
+      {
+        "diagnostic": "",
+        "outcome": "valid",
+        "request": "R1-07/repair"
+      }
+    ],
+    "author": "GLM 5.3",
+    "category": "language",
+    "closed": true,
+    "id": "R1-07",
+    "round": 1
+  },
+  "R1-08": {
+    "attempts": [
+      {
+        "diagnostic": "2 validation errors for Project\nmechanism\n  Input should be a valid string [type=string_type]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type\nexpected_error\n  Input should be a valid string [type=string_type]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type",
+        "outcome": "invalid_structure",
+        "request": "R1-08/author"
+      },
+      {
+        "diagnostic": "Требуются различные совместимые правила данной зоны и выборки",
+        "outcome": "invalid_content",
+        "request": "R1-08/repair"
+      }
+    ],
+    "author": "GLM 5.3",
+    "category": "control",
+    "closed": true,
+    "id": "R1-08",
+    "round": 1
+  },
+  "R1-09": {
+    "attempts": [
+      {
+        "diagnostic": "Видимый ответ должен быть одним полным JSON-объектом",
+        "outcome": "format_error",
+        "request": "R1-09/author"
+      },
+      {
+        "diagnostic": "Видимый ответ должен быть одним полным JSON-объектом",
+        "outcome": "format_error",
+        "request": "R1-09/repair"
+      }
+    ],
+    "author": "Qwen 3.8",
+    "category": "code",
+    "closed": true,
+    "id": "R1-09",
+    "round": 1
+  },
+  "R1-10": {
+    "attempts": [
+      {
+        "diagnostic": "Видимый ответ должен быть одним полным JSON-объектом",
+        "outcome": "format_error",
+        "request": "R1-10/author"
+      },
+      {
+        "diagnostic": "2 validation errors for Project\nmechanism\n  Input should be a valid string [type=string_type]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type\nexpected_error\n  Input should be a valid string [type=string_type]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type",
+        "outcome": "invalid_structure",
+        "request": "R1-10/repair"
+      }
+    ],
+    "author": "Qwen 3.8",
+    "category": "archive",
+    "closed": true,
+    "id": "R1-10",
+    "round": 1
+  },
+  "R1-11": {
+    "attempts": [
+      {
+        "diagnostic": "Видимый ответ должен быть одним полным JSON-объектом",
+        "outcome": "format_error",
+        "request": "R1-11/author"
+      },
+      {
+        "diagnostic": "2 validation errors for Project\nmechanism\n  Input should be a valid string [type=string_type]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type\nexpected_error\n  Input should be a valid string [type=string_type]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type",
+        "outcome": "invalid_structure",
+        "request": "R1-11/repair"
+      }
+    ],
+    "author": "Qwen 3.8",
+    "category": "language",
+    "closed": true,
+    "id": "R1-11",
+    "round": 1
+  },
+  "R1-12": {
+    "attempts": [
+      {
+        "diagnostic": "Видимый ответ должен быть одним полным JSON-объектом",
+        "outcome": "format_error",
+        "request": "R1-12/author"
+      },
+      {
+        "diagnostic": "2 validation errors for Project\nmechanism\n  Input should be a valid string [type=string_type]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type\nexpected_error\n  Input should be a valid string [type=string_type]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type",
+        "outcome": "invalid_structure",
+        "request": "R1-12/repair"
+      }
+    ],
+    "author": "Qwen 3.8",
+    "category": "control",
+    "closed": true,
+    "id": "R1-12",
+    "round": 1
+  }
+}

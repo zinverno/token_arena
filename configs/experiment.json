@@ -1,0 +1,48 @@
+{
+  "seed": 413,
+  "models": [
+    {
+      "name": "Kimi K3",
+      "id": "moonshotai/kimi-k3",
+      "input": "700",
+      "output": "3500",
+      "cache_read": "140",
+      "context_floor": 1000000,
+      "tools": true,
+      "stream": true,
+      "max_parameter": "max_tokens"
+    },
+    {
+      "name": "GLM 5.3",
+      "id": "z-ai/glm-5.3",
+      "input": "210",
+      "output": "725",
+      "cache_read": "52",
+      "context_floor": 1000000,
+      "tools": true,
+      "stream": true,
+      "max_parameter": "max_tokens"
+    },
+    {
+      "name": "Qwen 3.8",
+      "id": "qwen/qwen3.8-max-0902",
+      "input": "370",
+      "output": "1100",
+      "cache_read": "45",
+      "context_floor": 1000000,
+      "tools": true,
+      "stream": true,
+      "max_parameter": "max_tokens"
+    }
+  ],
+  "rates_checked": "2026-11-30",
+  "max_output": 2048,
+  "tool_limit": 3,
+  "archive_records": 720,
+  "final_per_category": 3,
+  "training_blocks": 1,
+  "pilot_limit": "200",
+  "act1_limit": "900",
+  "act3_limit": "1400",
+  "reserve": "500"
+}

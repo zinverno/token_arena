@@ -1,0 +1,25 @@
+[project]
+name = "token-arena"
+version = "0.1.0"
+description = "Локальная лаборатория соревнования и сотрудничества LLM"
+requires-python = ">=3.12"
+dependencies = ["httpx>=0.27,<1", "pydantic>=2.9,<3", "fastapi>=0.115,<1", "uvicorn>=0.30,<1"]
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "playwright>=1.51,<2"]
+
+[project.scripts]
+token-arena = "token_arena.cli:main"
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["token_arena*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools.package-data]
+token_arena = ["ui/*", "protocol.md", "default.json", "phase9.json", "legacy-protocol.md", "main-protocol.md"]

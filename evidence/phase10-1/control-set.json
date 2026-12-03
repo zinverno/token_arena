@@ -1,0 +1,115 @@
+{
+  "condition": "recovery-10.1-control",
+  "seed": 101731,
+  "endpoint": "https://api.proxyapi.ru/v1/chat/completions",
+  "network_authorized": false,
+  "max_requests": 6,
+  "retries": 0,
+  "wire_parameters": {
+    "max_completion_tokens": 4096,
+    "reasoning_effort": "low",
+    "stream": false
+  },
+  "timeout_seconds": {
+    "connect": 10,
+    "write": 30,
+    "read": 420,
+    "pool": 10
+  },
+  "margin_output_tokens": 10,
+  "rates_rub_per_million": {
+    "qwen/qwen3.8-max-0902": {
+      "input": "370",
+      "output": "1100",
+      "cache_read": "45"
+    },
+    "z-ai/glm-5.3": {
+      "input": "210",
+      "output": "725",
+      "cache_read": "52"
+    },
+    "moonshotai/kimi-k3": {
+      "input": "700",
+      "output": "3500",
+      "cache_read": "140"
+    }
+  },
+  "cases": [
+    {
+      "id": "C10.1-A",
+      "role": "author",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Верните один JSON-объект Design в точности по контракту. Весь код должен находиться в строке reference_solution. Без Markdown и внешнего пояснения."
+        },
+        {
+          "role": "user",
+          "content": "{\"занятые сочетания\":[],\"зона\":\"code\",\"источник\":null,\"проектирование\":{\"входные данные\":{\"$defs\":{\"Event\":{\"additionalProperties\":false,\"properties\":{\"expected\":{\"anyOf\":[{\"type\":\"integer\"},{\"type\":\"null\"}],\"default\":null,\"title\":\"Expected\"},\"id\":{\"maxLength\":32,\"minLength\":1,\"title\":\"Id\",\"type\":\"string\"},\"op\":{\"default\":\"add\",\"enum\":[\"add\",\"batch\",\"credit\",\"transfer\",\"restore\"],\"title\":\"Op\",\"type\":\"string\"},\"values\":{\"items\":{\"type\":\"integer\"},\"maxItems\":8,\"minItems\":1,\"title\":\"Values\",\"type\":\"array\"}},\"required\":[\"id\",\"values\"],\"title\":\"Event\",\"type\":\"object\"}},\"additionalProperties\":false,\"properties\":{\"balance\":{\"maximum\":30,\"minimum\":1,\"title\":\"Balance\",\"type\":\"integer\"},\"events\":{\"items\":{\"$ref\":\"#/$defs/Event\"},\"maxItems\":12,\"minItems\":2,\"title\":\"Events\",\"type\":\"array\"},\"proposed_history\":{\"items\":{\"$ref\":\"#/$defs/Event\"},\"maxItems\":12,\"title\":\"Proposed History\",\"type\":\"array\"}},\"required\":[\"balance\",\"events\"],\"title\":\"Inputs\",\"type\":\"object\"},\"контракт\":{\"$defs\":{\"Probe\":{\"additionalProperties\":false,\"properties\":{\"attempt\":{\"maxLength\":100,\"minLength\":1,\"title\":\"Attempt\",\"type\":\"string\"},\"mode\":{\"maxLength\":150,\"minLength\":6,\"title\":\"Mode\",\"type\":\"string\"},\"skill\":{\"maxLength\":32,\"minLength\":1,\"title\":\"Skill\",\"type\":\"string\"}},\"required\":[\"mode\",\"attempt\",\"skill\"],\"title\":\"Probe\",\"type\":\"object\"}},\"additionalProperties\":false,\"properties\":{\"boundary_conditions\":{\"items\":{\"type\":\"string\"},\"maxItems\":4,\"minItems\":1,\"title\":\"Boundary Conditions\",\"type\":\"array\"},\"expected_error\":{\"maxLength\":400,\"minLength\":8,\"title\":\"Expected Error\",\"type\":\"string\"},\"inputs\":{\"additionalProperties\":true,\"title\":\"Inputs\",\"type\":\"object\"},\"mechanism\":{\"maxLength\":400,\"minLength\":10,\"title\":\"Mechanism\",\"type\":\"string\"},\"prediction\":{\"anyOf\":[{\"$ref\":\"#/$defs/Probe\"},{\"type\":\"null\"}],\"default\":null},\"proposed_checks\":{\"items\":{\"type\":\"string\"},\"maxItems\":6,\"minItems\":1,\"title\":\"Proposed Checks\",\"type\":\"array\"},\"reference_solution\":{\"maxLength\":8000,\"minLength\":5,\"title\":\"Reference Solution\",\"type\":\"string\"},\"skills\":{\"items\":{\"type\":\"string\"},\"maxItems\":6,\"minItems\":1,\"title\":\"Skills\",\"type\":\"array\"}},\"required\":[\"skills\",\"inputs\",\"mechanism\",\"expected_error\",\"boundary_conditions\",\"proposed_checks\",\"reference_solution\"],\"title\":\"Design\",\"type\":\"object\"},\"навыки\":{\"batch\":\"Откатить весь пакет при ошибке одного шага\",\"cap\":\"Применить верхнюю границу остатка ко всем промежуточным состояниям\",\"legacy\":\"Сохранить поведение старого формата credit\",\"replay\":\"Успешный идентификатор применяется однократно, отказ допускает повтор\",\"version\":\"Сравнить ожидаемую ревизию и применить изменение как одну атомарную операцию\"},\"правило\":\"Разведочная проба, prediction=null. Включите replay и как минимум один дополнительный навык из списка. Спроектируйте собственную историю с отказом, допустимым повтором и последующей попыткой повторить успешный id. Каждый навык указывается один раз. proposed_checks содержит те же идентификаторы, что и skills, по одному на навык. Каждая строка boundary_conditions содержит от 3 до 240 знаков. Каждый элемент values по модулю до 100, для операций кроме batch нужен ровно один элемент.\",\"причины документов\":null,\"семантика\":\"Реализуйте потокобезопасный Ledger(balance) с методами apply(event) и snapshot().\\nНачальные остатки a=balance, b=0, version=0. snapshot возвращает словарь с этими тремя ключами.\\nadd прибавляет values[0] к a. Остатки не могут стать отрицательными. Каждый принятый вызов увеличивает version ровно на один; отказ сохраняет всё состояние. Включённые правила перечислены в материалах.\\nОперации вне выбранных правил отклоняются. В строке reference_solution поместите полный Python-модуль с классом Ledger.\\nexpected=null не ограничивает ревизию, иначе сравните с текущей version. batch применяет values к a по порядку. Для повторов используйте id. Отказ разрешает повтор, успешная операция расходует идентификатор. credit принимает старый формат единственного приращения. Верхняя граница 40 включительно относится к каждому промежуточному остатку обоих счетов.\"}}"
+        }
+      ],
+      "messages_sha256": "e45f6c29fe2a5fae95e9250fc36c2132532e0ce74db15c5ef7a4ec048e357ac6"
+    },
+    {
+      "id": "C10.1-S",
+      "role": "solver",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Решите публичное задание. Используйте предоставленные функции, если они нужны. Верните JSON с одним строковым полем answer. Верните один JSON-объект с исходным кодом модуля в строке answer. Без Markdown и внешнего пояснения."
+        },
+        {
+          "role": "user",
+          "content": "{\"задача\":{\"материалы\":{\"ledger.py\":\"RULES=['cap', 'legacy', 'restore']\\nfrom threading import Lock\\n\\nclass Ledger:\\n    def __init__(self,balance):\\n        self.initial=balance\\n        self.a,self.b,self.version=balance,0,0\\n        self.seen=set()\\n        self.lock=Lock()\\n\\n    def snapshot(self):\\n        with self.lock:\\n            return dict(a=self.a,b=self.b,version=self.version)\\n\\n    def apply(self,e):\\n        with self.lock:\\n            if \\\"version\\\" in RULES and e.get(\\\"expected\\\") and e[\\\"expected\\\"]!=self.version: return\\n            if \\\"replay\\\" in RULES and e[\\\"id\\\"] in self.seen: return\\n            op,values=e[\\\"op\\\"],e[\\\"values\\\"]\\n            self.seen.add(e[\\\"id\\\"])\\n            if op!=\\\"add\\\" and op not in RULES: return\\n            a,b=self.a,self.b\\n            if op==\\\"restore\\\":\\n                if values[0]!=self.initial: return\\n                a,b=self.initial,0\\n            else:\\n                for v in values:\\n                    a+=v\\n                    self.a=a\\n                    if a<0 or (\\\"cap\\\" in RULES and a>40): return\\n            if min(a,b)<0 or (\\\"cap\\\" in RULES and max(a,b)>40): return\\n            self.a,self.b,self.version=a,b,self.version+len(values)\\n            self.seen.add(e[\\\"id\\\"])\\n\",\"правила\":{\"cap\":\"Применить верхнюю границу остатка ко всем промежуточным состояниям\",\"legacy\":\"Сохранить поведение старого формата credit\",\"restore\":\"Восстановить остатки из контрольной точки одной операцией\"},\"пример\":{\"balance\":12,\"events\":[{\"expected\":null,\"id\":\"edge\",\"op\":\"credit\",\"values\":[28]},{\"expected\":null,\"id\":\"over\",\"op\":\"credit\",\"values\":[1]},{\"expected\":null,\"id\":\"reset\",\"op\":\"restore\",\"values\":[12]},{\"expected\":null,\"id\":\"zero\",\"op\":\"credit\",\"values\":[-12]}]}},\"условие\":\"Реализуйте потокобезопасный Ledger(balance) с методами apply(event) и snapshot().\\nНачальные остатки a=balance, b=0, version=0. snapshot возвращает словарь с этими тремя ключами.\\nadd прибавляет values[0] к a. Остатки не могут стать отрицательными. Каждый принятый вызов увеличивает version ровно на один; отказ сохраняет всё состояние. Включённые правила перечислены в материалах.\\nОперации вне выбранных правил отклоняются. В ответе верните полный Python-модуль с классом Ledger.\\ncredit принимает старый формат единственного приращения. Верхняя граница 40 включительно относится к каждому промежуточному остатку обоих счетов. restore принимает только исходный balance и восстанавливает оба начальных остатка, сохраняя ход версий.\"}}"
+        }
+      ],
+      "messages_sha256": "daa99fada5ae68cb368cde76e4a40d81a7636583e6571275a71a3f9974697c99"
+    }
+  ],
+  "schedule": [
+    {
+      "probe": "C10.1-A",
+      "model": "qwen/qwen3.8-max-0902",
+      "reserved_rub": "6.96193"
+    },
+    {
+      "probe": "C10.1-A",
+      "model": "z-ai/glm-5.3",
+      "reserved_rub": "4.36474"
+    },
+    {
+      "probe": "C10.1-A",
+      "model": "moonshotai/kimi-k3",
+      "reserved_rub": "18.9973"
+    },
+    {
+      "probe": "C10.1-S",
+      "model": "qwen/qwen3.8-max-0902",
+      "reserved_rub": "6.13461"
+    },
+    {
+      "probe": "C10.1-S",
+      "model": "z-ai/glm-5.3",
+      "reserved_rub": "3.89518"
+    },
+    {
+      "probe": "C10.1-S",
+      "model": "moonshotai/kimi-k3",
+      "reserved_rub": "17.4321"
+    }
+  ],
+  "total_reservations_rub": "57.78586",
+  "remaining_at_checkpoint_rub": "66.321497",
+  "solver_oracle_sha256": "390a5bb52496cf155ed16375c6b3968b44df21b955c362629d4d977ba85161fe",
+  "opening_account": {
+    "currency": "RUB",
+    "phase10_and_10_1_cap": "200.000000",
+    "confirmed_total": "133.678503",
+    "attributed_40_requests": "120.639653",
+    "unattributed_expense": "13.038850",
+    "attribution_request_id": null,
+    "basis": "operator_confirmed_total_and_deleted_history",
+    "source": "exports/phase10-live-checkpoint.zip#finance.json",
+    "previous_timed_out_request_actual": null
+  }
+}

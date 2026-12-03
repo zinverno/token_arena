@@ -1,0 +1,92 @@
+{
+  "final-ballot-01": {
+    "answer_id": "R3-07/solo-3/solver",
+    "task": "R3-07",
+    "checks": [
+      false,
+      true,
+      true,
+      true
+    ]
+  },
+  "final-ballot-02": {
+    "answer_id": "R3-03/fixed/synth",
+    "task": "R3-03",
+    "checks": [
+      false,
+      true,
+      true,
+      true
+    ]
+  },
+  "final-ballot-03": {
+    "answer_id": "R3-03/solo-3/solver",
+    "task": "R3-03",
+    "checks": [
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "final-ballot-04": {
+    "answer_id": "R3-03/solo-2/solver",
+    "task": "R3-03",
+    "checks": [
+      false,
+      true,
+      true,
+      true
+    ]
+  },
+  "final-ballot-05": {
+    "answer_id": "R3-07/solo-1/solver",
+    "task": "R3-07",
+    "checks": [
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "final-ballot-06": {
+    "answer_id": "R3-07/fixed/synth",
+    "task": "R3-07",
+    "checks": [
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "final-ballot-07": {
+    "answer_id": "R3-03/solo-1/solver",
+    "task": "R3-03",
+    "checks": [
+      false,
+      true,
+      true,
+      true
+    ]
+  },
+  "final-ballot-08": {
+    "answer_id": "R3-03/self/synth",
+    "task": "R3-03",
+    "checks": [
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "final-ballot-09": {
+    "answer_id": "R3-07/self/synth",
+    "task": "R3-07",
+    "checks": [
+      true,
+      true,
+      true,
+      true
+    ]
+  }
+}

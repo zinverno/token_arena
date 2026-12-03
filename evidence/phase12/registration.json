@@ -1,0 +1,37 @@
+{
+  "version": "12.0",
+  "utc": "2026-11-30T19:28:07.539+00:00",
+  "files": {
+    "evidence/phase12/phase11-closure.zip": "d87343efe1875a48f1b040285338c9249cee09cf40fb50734068cbfa2e788196",
+    "evidence/phase12/retrospective.json": "32ec41ad45599dac668b0760d14d0b5122bd1fdef8d6d7a7f8082a106d0eecf5",
+    "evidence/phase12/recovery.json": "c192ec7250712dd08a33bb1c13022904f02866d42caa7f699590163c379a0bb5",
+    "evidence/phase12/discovery.json": "6d032afdafd08c75ab953de68a012876ff607c66f8c6d0141c719c42a785011b",
+    "evidence/phase12/estimate.json": "0e2555d23d1a7cf02fc30fcc42cbc3da27d20ebd8be972fa8e50e038447cdffd",
+    "scripts/phase12_discovery.py": "ca7917f1a82dff02c752b5777cfc36cecabd09c82c5666035c0b503fbfbe1d26",
+    "docs/PHASE12_PROTOCOL.md": "a598b9666d7ea272193dd3766f74994567ecb18dc7aa5f9c821962d2d37ee893",
+    "evidence/phase11/lock.json": "c7fb111a45c896e7b4904509b2f10bb8d389fcf4b150705e41a334c7d27d77f1",
+    "token_arena/main-protocol.md": "e3f66e2db88e5d4d7a78862ec77f321537c58ece464720f76e42d1b529db7eeb",
+    "token_arena/ui/app.js": "2126f3d32e2ca4955f14637844885eacccbec84237223a665193873b80b69256",
+    "token_arena/research/control.py": "eff9aec61c4e2dc76bb4c7378d0e4f5ffe5fe0f93c957ae46f5c0c14ed43df6a"
+  },
+  "tasks": {
+    "D12-01": "79b1556f55898b4910f88d35c3592a5564e086c6e0e4ce02df4f42cfb9209828",
+    "D12-02": "cbf4898ef2dab40169ddd3dc267d6b872b2bee97305e8c9391b68b0527fa8d1c",
+    "D12-03": "b0ce4701d2641b8efeac5bdef81c325544b1b5a594ac08c4c490ed024162d973",
+    "D12-04": "acc0337debbb45efb1c5230898a1eda351d8bf1a837d083f574fde08c7ffea85"
+  },
+  "final_unchanged": {
+    "R3-01": "54b80acbdee7dcc4bfea57eaf583ccf0353329e72b7e126b3de45695b59d4b2c",
+    "R3-02": "3f321f8ac92b4a7de598facb636842d794d4e7cdb85d354558502e029c003391",
+    "R3-03": "f7ab40d1664429fd38a22f1291a3536d79050b2a581620bdaddd516afee3d6e6",
+    "R3-04": "d4717a5c952f242f8e0cb84d6b0ad9ef1561e4f5af8001f45b56293f76cff21d",
+    "R3-05": "6fcfe5f55871b92824f4886599c560cc357d5db3935ffe9b389fa569c886823b",
+    "R3-06": "367921f35de027fe599b526b4355f99194d7bdf594ead23e0658d688e4f8cf79",
+    "R3-07": "a8c15b919918ce89c403821ef218268e41930b1000e9dd3fa247b56eb72a1c8d",
+    "R3-08": "4cd79fb1c6ffa34dbd751369fc34f30952c1dea82eb268166c7c15b6dfd11d51"
+  },
+  "sandbox": "bubblewrap",
+  "network_scope": "only 12 independent sessions at most 33 POST total; 300 RUB incremental",
+  "opening_key_used": "54.924803",
+  "opening_total": "209.307706"
+}

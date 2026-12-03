@@ -1,0 +1,17 @@
+{
+  "checked": "2026-12-01",
+  "rates_rub_per_million_input_output_cached": {
+    "moonshotai/kimi-k3": [700,3500,140],
+    "z-ai/glm-5.3": [210,725,52],
+    "qwen/qwen3.8-max-0902": [370,1100,45]
+  },
+  "evidence": [
+    "https://proxyapi.ru/models/moonshotai/kimi-k3",
+    "https://proxyapi.ru/models/z-ai/glm-5.3",
+    "https://proxyapi.ru/models/qwen/qwen3.8-max-0902",
+    "https://proxyapi.ru/docs/native-api",
+    "https://help.aliyun.com/en/model-studio/qwen-api-via-openai-chat-completions",
+    "https://www.kimi.ai/help/kimi-api/api-troubleshooting"
+  ],
+  "basis": "Идентификаторы сверены GET /v1/models, тарифы и нативный Chat Completions — по документации. Прежние полные ответы подтверждают исполнение с зарегистрированными параметрами. GET каталога не гарантирует, что следующая генерация пройдёт. История измеряет работу маршрута, внутри модели расход reasoning может отличаться."
+}

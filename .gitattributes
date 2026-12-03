@@ -1,0 +1,5 @@
+# Preserve the registered bytes of research artifacts on every checkout.
+* text=auto eol=lf
+research/experiment-01/** -text
+research/experiment-02/** -text
+*.png binary

@@ -1,0 +1,12 @@
+[
+  {
+    "model": "GLM 5.3",
+    "request": "pilot-author/1",
+    "valid": false
+  },
+  {
+    "model": "Kimi K3",
+    "request": "pilot-author/0",
+    "valid": false
+  }
+]

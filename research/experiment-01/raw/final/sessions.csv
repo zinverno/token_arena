@@ -1,0 +1,41 @@
+﻿task,category,config,started,completed,status,score,success,checks,physical_cost,physical_posts,posts,cost,input,output,reasoning,reasoning_reported,reasoning_missing,latency_ms,length
+R3-01,code,solo-1,True,True,evaluated,1.0,True,"[true, true, true, true]",2.846900,1,1,2.846900,907,632,320,320,0,12815,0
+R3-01,code,solo-2,True,True,evaluated,0.75,False,"[true, true, false, true]",0.413135,1,1,0.413135,721,361,11,11,0,3429,0
+R3-01,code,solo-3,True,True,evaluated,1.0,True,"[true, true, true, true]",1.884570,1,1,1.884570,741,1464,1024,1024,0,29019,0
+R3-01,code,self,True,True,evaluated,1.0,True,"[true, true, true, true]",5.642000,2,3,8.488900,3862,1653,510,510,0,31957,0
+R3-01,code,fixed,True,True,evaluated,1.0,True,"[true, true, true, true]",1.655785,2,3,4.502685,3201,1587,752,752,0,31530,0
+R3-02,archive,solo-1,True,True,evaluated,0.75,False,"[false, true, true, true]",32.664800,1,1,32.664800,36189,2095,1970,1970,0,38962,0
+R3-02,archive,solo-2,True,True,evaluated,0.0,False,"[false, false, false, false]",7.974045,1,1,7.974045,30732,2097,1555,1555,0,18735,0
+R3-02,archive,solo-3,True,True,evaluated,0.25,False,"[false, false, true, false]",14.590230,1,1,14.590230,35919,1182,1024,1024,0,35190,0
+R3-02,archive,self,True,True,evaluated,0.75,False,"[false, true, true, true]",58.556400,2,3,91.221200,109286,4206,3486,3486,0,84086,0
+R3-02,archive,fixed,True,True,evaluated,0.75,False,"[false, true, true, true]",21.105390,2,3,53.770190,103379,3400,2856,2856,0,65844,0
+R3-03,language,solo-1,True,True,evaluated,0.75,False,"[false, true, true, true]",1.647100,1,1,1.647100,528,365,141,141,0,8094,0
+R3-03,language,solo-2,True,True,evaluated,0.75,False,"[false, true, true, true]",0.186730,1,1,0.186730,323,164,54,54,0,3385,0
+R3-03,language,solo-3,True,True,evaluated,1.0,True,"[true, true, true, true]",1.291120,1,1,1.291120,356,1054,946,946,0,24275,0
+R3-03,language,self,True,True,evaluated,1.0,True,"[true, true, true, true]",3.653300,2,3,5.300400,2382,1038,228,228,0,22586,0
+R3-03,language,fixed,True,True,evaluated,0.75,False,"[false, true, true, true]",0.905490,2,3,2.552590,1750,926,330,330,0,19423,0
+R3-04,control,solo-1,True,True,evaluated,1.0,True,"[true, true, true, true, true]",7.034580,7,7,7.034580,8767,748,67,67,0,22857,0
+R3-04,control,solo-2,True,True,evaluated,1.0,True,"[true, true, true, true, true]",0.873957,7,7,0.873957,6225,295,37,37,0,9721,0
+R3-04,control,solo-3,True,True,evaluated,1.0,True,"[true, true, true, true, true]",2.742030,7,7,2.742030,8889,713,237,237,0,24248,0
+R3-04,control,self,True,True,evaluated,0.2,False,"[false, false, false, true, false]",3.646300,2,9,10.680880,11306,1282,105,105,0,35454,0
+R3-04,control,fixed,True,True,evaluated,1.0,True,"[true, true, true, true, true]",3.719920,8,15,10.754500,23689,1794,325,325,0,53360,0
+R3-05,code,solo-1,True,True,evaluated,1.0,True,"[true, true, true, true]",5.886300,1,1,5.886300,939,1494,1102,1102,0,34390,0
+R3-05,code,solo-2,True,True,invalid_answer,0,False,[],3.125630,1,1,3.125630,743,4096,4094,4094,0,59725,1
+R3-05,code,solo-3,True,True,evaluated,1.0,True,"[true, true, true, true]",1.922770,1,1,1.922770,761,1492,1024,1024,0,37690,0
+R3-05,code,self,True,True,evaluated,1.0,True,"[true, true, true, true]",6.022100,2,3,11.908400,4117,2579,1269,1269,0,56604,0
+R3-05,code,fixed,True,True,evaluated,1.0,True,"[true, true, true, true]",1.860250,2,3,7.746550,3450,2630,1617,1617,0,56881,0
+R3-06,archive,solo-1,True,True,evaluated,0.0,False,"[false, false, false, false]",30.278500,1,1,30.278500,36185,1414,1062,1062,0,29599,0
+R3-06,archive,solo-2,True,True,evaluated,0.0,False,"[false, false, false, false]",7.086300,1,1,7.086300,30720,876,735,735,0,10457,0
+R3-06,archive,solo-3,True,True,evaluated,0.0,False,"[false, false, false, false]",14.586920,1,1,14.586920,35916,1180,1024,1024,0,27602,0
+R3-06,archive,self,True,True,evaluated,0.0,False,"[false, false, false, false]",55.943300,2,3,86.221800,109784,2678,1442,1442,0,59548,0
+R3-06,archive,fixed,True,True,invalid_answer,0,False,[],9.482750,1,2,39.761250,67200,5510,5156,5156,0,74893,1
+R3-07,language,solo-1,True,True,evaluated,1.0,True,"[true, true, true, true]",1.898400,1,1,1.898400,517,439,231,231,0,10646,0
+R3-07,language,solo-2,True,True,invalid_answer,0,False,[],3.036170,1,1,3.036170,317,4096,4094,4094,0,53597,1
+R3-07,language,solo-3,True,True,evaluated,0.75,False,"[false, true, true, true]",1.187700,1,1,1.187700,350,962,803,803,0,20549,0
+R3-07,language,self,True,True,evaluated,1.0,True,"[true, true, true, true]",6.051500,2,3,7.949900,2502,1771,815,815,0,40199,0
+R3-07,language,fixed,True,True,evaluated,1.0,True,"[true, true, true, true]",1.070150,2,3,2.968550,1797,1203,535,535,0,25237,0
+R3-08,control,solo-1,True,True,invalid_answer,0,False,[],8.007580,7,7,8.007580,9502,879,326,326,0,25745,0
+R3-08,control,solo-2,True,True,evaluated,1.0,True,"[true, true, true, true, true]",0.887202,7,7,0.887202,6257,304,29,29,0,10207,0
+R3-08,control,solo-3,True,True,evaluated,1.0,True,"[true, true, true, true, true]",3.565990,7,7,3.565990,10007,1086,573,573,0,37884,0
+R3-08,control,self,True,True,evaluated,1.0,True,"[true, true, true, true, true]",12.451600,8,15,20.459180,22826,2591,1058,1058,0,76889,0
+R3-08,control,fixed,True,True,invalid_answer,0,False,[],4.381685,8,15,12.389265,22988,1987,871,871,0,64052,0

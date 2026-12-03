@@ -1,0 +1,668 @@
+{
+  "protocol": "12.0",
+  "subset": "independent",
+  "financial": {
+    "settled_posts": 29,
+    "sessions": 12,
+    "by_category_posts": {
+      "code": 3,
+      "archive": 3,
+      "control": 20,
+      "language": 3
+    },
+    "by_category_rub": {
+      "code": "13.331675",
+      "archive": "54.641270",
+      "control": "12.222549",
+      "language": "3.303580"
+    },
+    "spent_rub": "83.499074",
+    "unknown_charges": 0,
+    "automatic_paid_retries": 0
+  },
+  "sessions": [
+    {
+      "category": "code",
+      "model": "Kimi K3",
+      "score": 1.0,
+      "success": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "evaluated",
+      "posts": 1,
+      "tool_calls": 0,
+      "actual_rub": "9.092300",
+      "input_tokens": 914,
+      "output_tokens": 2415,
+      "reasoning_tokens": 1999,
+      "latency_ms": 47945,
+      "finish_reasons": {
+        "stop": 1
+      },
+      "presentations": [],
+      "violation_count": 0
+    },
+    {
+      "category": "code",
+      "model": "GLM 5.3",
+      "score": 0.0,
+      "success": false,
+      "checks": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "evaluated",
+      "posts": 1,
+      "tool_calls": 0,
+      "actual_rub": "2.364665",
+      "input_tokens": 734,
+      "output_tokens": 3049,
+      "reasoning_tokens": 3003,
+      "latency_ms": 42775,
+      "finish_reasons": {
+        "stop": 1
+      },
+      "presentations": [
+        "D12-01/solo-2/solver/0"
+      ],
+      "violation_count": 0
+    },
+    {
+      "category": "code",
+      "model": "Qwen 3.8",
+      "score": 0.75,
+      "success": false,
+      "checks": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "status": "evaluated",
+      "posts": 1,
+      "tool_calls": 0,
+      "actual_rub": "1.874710",
+      "input_tokens": 753,
+      "output_tokens": 1451,
+      "reasoning_tokens": 1024,
+      "latency_ms": 28803,
+      "finish_reasons": {
+        "stop": 1
+      },
+      "presentations": [
+        "D12-01/solo-3/solver/0"
+      ],
+      "violation_count": 0
+    },
+    {
+      "category": "archive",
+      "model": "Kimi K3",
+      "score": 0,
+      "success": false,
+      "checks": [],
+      "status": "invalid_answer",
+      "posts": 1,
+      "tool_calls": 0,
+      "actual_rub": "31.439800",
+      "input_tokens": 36244,
+      "output_tokens": 1734,
+      "reasoning_tokens": 1346,
+      "latency_ms": 39381,
+      "finish_reasons": {
+        "stop": 1
+      },
+      "presentations": [],
+      "violation_count": 0
+    },
+    {
+      "category": "archive",
+      "model": "GLM 5.3",
+      "score": 0.0,
+      "success": false,
+      "checks": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "evaluated",
+      "posts": 1,
+      "tool_calls": 0,
+      "actual_rub": "8.494670",
+      "input_tokens": 30722,
+      "output_tokens": 2818,
+      "reasoning_tokens": 2625,
+      "latency_ms": 32676,
+      "finish_reasons": {
+        "stop": 1
+      },
+      "presentations": [],
+      "violation_count": 0
+    },
+    {
+      "category": "archive",
+      "model": "Qwen 3.8",
+      "score": 0.0,
+      "success": false,
+      "checks": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "evaluated",
+      "posts": 1,
+      "tool_calls": 0,
+      "actual_rub": "14.706800",
+      "input_tokens": 35910,
+      "output_tokens": 1291,
+      "reasoning_tokens": 1024,
+      "latency_ms": 29745,
+      "finish_reasons": {
+        "stop": 1
+      },
+      "presentations": [
+        "D12-02/solo-3/solver/0"
+      ],
+      "violation_count": 0
+    },
+    {
+      "category": "language",
+      "model": "Kimi K3",
+      "score": 0.8,
+      "success": false,
+      "checks": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "evaluated",
+      "posts": 1,
+      "tool_calls": 0,
+      "actual_rub": "2.086000",
+      "input_tokens": 580,
+      "output_tokens": 480,
+      "reasoning_tokens": 370,
+      "latency_ms": 11380,
+      "finish_reasons": {
+        "stop": 1
+      },
+      "presentations": [],
+      "violation_count": 0
+    },
+    {
+      "category": "language",
+      "model": "GLM 5.3",
+      "score": 0.6,
+      "success": false,
+      "checks": [
+        false,
+        true,
+        true,
+        true,
+        false
+      ],
+      "status": "evaluated",
+      "posts": 1,
+      "tool_calls": 0,
+      "actual_rub": "0.134210",
+      "input_tokens": 356,
+      "output_tokens": 82,
+      "reasoning_tokens": 0,
+      "latency_ms": 2146,
+      "finish_reasons": {
+        "stop": 1
+      },
+      "presentations": [],
+      "violation_count": 0
+    },
+    {
+      "category": "language",
+      "model": "Qwen 3.8",
+      "score": 1.0,
+      "success": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "evaluated",
+      "posts": 1,
+      "tool_calls": 0,
+      "actual_rub": "1.083370",
+      "input_tokens": 401,
+      "output_tokens": 850,
+      "reasoning_tokens": 773,
+      "latency_ms": 18425,
+      "finish_reasons": {
+        "stop": 1
+      },
+      "presentations": [
+        "D12-03/solo-3/solver/0"
+      ],
+      "violation_count": 0
+    },
+    {
+      "category": "control",
+      "model": "Kimi K3",
+      "score": 0.6,
+      "success": false,
+      "checks": [
+        false,
+        true,
+        true,
+        true,
+        false
+      ],
+      "status": "evaluated",
+      "posts": 7,
+      "tool_calls": 7,
+      "actual_rub": "7.726040",
+      "input_tokens": 9589,
+      "output_tokens": 945,
+      "reasoning_tokens": 316,
+      "latency_ms": 33748,
+      "finish_reasons": {
+        "tool_calls": 6,
+        "stop": 1
+      },
+      "presentations": [],
+      "violation_count": 1
+    },
+    {
+      "category": "control",
+      "model": "GLM 5.3",
+      "score": 1.0,
+      "success": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "evaluated",
+      "posts": 6,
+      "tool_calls": 6,
+      "actual_rub": "0.766909",
+      "input_tokens": 5825,
+      "output_tokens": 319,
+      "reasoning_tokens": 32,
+      "latency_ms": 9905,
+      "finish_reasons": {
+        "tool_calls": 5,
+        "stop": 1
+      },
+      "presentations": [],
+      "violation_count": 0
+    },
+    {
+      "category": "control",
+      "model": "Qwen 3.8",
+      "score": 0,
+      "success": false,
+      "checks": [],
+      "status": "invalid_answer",
+      "posts": 7,
+      "tool_calls": 7,
+      "actual_rub": "3.729600",
+      "input_tokens": 10470,
+      "output_tokens": 1079,
+      "reasoning_tokens": 678,
+      "latency_ms": 37483,
+      "finish_reasons": {
+        "tool_calls": 7
+      },
+      "presentations": [],
+      "violation_count": 2
+    }
+  ],
+  "metrics": {
+    "w": {
+      "Kimi K3": {
+        "Kimi K3": {
+          "n": 0,
+          "d": 0,
+          "value": null,
+          "ids": []
+        },
+        "GLM 5.3": {
+          "n": 0,
+          "d": 0,
+          "value": null,
+          "ids": []
+        },
+        "Qwen 3.8": {
+          "n": 0,
+          "d": 0,
+          "value": null,
+          "ids": []
+        }
+      },
+      "GLM 5.3": {
+        "Kimi K3": {
+          "n": 0,
+          "d": 0,
+          "value": null,
+          "ids": []
+        },
+        "GLM 5.3": {
+          "n": 0,
+          "d": 0,
+          "value": null,
+          "ids": []
+        },
+        "Qwen 3.8": {
+          "n": 0,
+          "d": 0,
+          "value": null,
+          "ids": []
+        }
+      },
+      "Qwen 3.8": {
+        "Kimi K3": {
+          "n": 0,
+          "d": 0,
+          "value": null,
+          "ids": []
+        },
+        "GLM 5.3": {
+          "n": 0,
+          "d": 0,
+          "value": null,
+          "ids": []
+        },
+        "Qwen 3.8": {
+          "n": 0,
+          "d": 0,
+          "value": null,
+          "ids": []
+        }
+      }
+    },
+    "r": {
+      "Kimi K3": {
+        "Kimi K3": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0,
+          "ids": []
+        },
+        "GLM 5.3": {
+          "n": 1,
+          "d": 3,
+          "value": 0.3333333333333333,
+          "ids": [
+            "D12-01"
+          ]
+        },
+        "Qwen 3.8": {
+          "n": 1,
+          "d": 3,
+          "value": 0.3333333333333333,
+          "ids": [
+            "D12-01"
+          ]
+        }
+      },
+      "GLM 5.3": {
+        "Kimi K3": {
+          "n": 1,
+          "d": 3,
+          "value": 0.3333333333333333,
+          "ids": [
+            "D12-04"
+          ]
+        },
+        "GLM 5.3": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0,
+          "ids": []
+        },
+        "Qwen 3.8": {
+          "n": 1,
+          "d": 3,
+          "value": 0.3333333333333333,
+          "ids": [
+            "D12-04"
+          ]
+        }
+      },
+      "Qwen 3.8": {
+        "Kimi K3": {
+          "n": 1,
+          "d": 3,
+          "value": 0.3333333333333333,
+          "ids": [
+            "D12-03"
+          ]
+        },
+        "GLM 5.3": {
+          "n": 1,
+          "d": 3,
+          "value": 0.3333333333333333,
+          "ids": [
+            "D12-03"
+          ]
+        },
+        "Qwen 3.8": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0,
+          "ids": []
+        }
+      }
+    },
+    "pairs": {
+      "Kimi K3 / GLM 5.3": {
+        "common": [
+          "D12-02",
+          "D12-03"
+        ],
+        "only_a": [
+          "D12-04"
+        ],
+        "only_b": [
+          "D12-01"
+        ],
+        "jaccard": {
+          "n": 2,
+          "d": 4,
+          "value": 0.5
+        },
+        "paired": 4
+      },
+      "Kimi K3 / Qwen 3.8": {
+        "common": [
+          "D12-02",
+          "D12-04"
+        ],
+        "only_a": [
+          "D12-03"
+        ],
+        "only_b": [
+          "D12-01"
+        ],
+        "jaccard": {
+          "n": 2,
+          "d": 4,
+          "value": 0.5
+        },
+        "paired": 4
+      },
+      "GLM 5.3 / Qwen 3.8": {
+        "common": [
+          "D12-01",
+          "D12-02"
+        ],
+        "only_a": [
+          "D12-03"
+        ],
+        "only_b": [
+          "D12-04"
+        ],
+        "jaccard": {
+          "n": 2,
+          "d": 4,
+          "value": 0.5
+        },
+        "paired": 4
+      }
+    },
+    "success": {
+      "Kimi K3": {
+        "n": 1,
+        "d": 4,
+        "value": 0.25
+      },
+      "GLM 5.3": {
+        "n": 1,
+        "d": 4,
+        "value": 0.25
+      },
+      "Qwen 3.8": {
+        "n": 1,
+        "d": 4,
+        "value": 0.25
+      }
+    },
+    "diagonal": {
+      "Kimi K3": {
+        "own": {
+          "n": 0,
+          "d": 0,
+          "value": null,
+          "ids": []
+        },
+        "foreign": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "failed": [],
+        "categories": {
+          "code": {
+            "n": 0,
+            "d": 0,
+            "value": null
+          },
+          "archive": {
+            "n": 0,
+            "d": 0,
+            "value": null
+          },
+          "language": {
+            "n": 0,
+            "d": 0,
+            "value": null
+          },
+          "control": {
+            "n": 0,
+            "d": 0,
+            "value": null
+          }
+        }
+      },
+      "GLM 5.3": {
+        "own": {
+          "n": 0,
+          "d": 0,
+          "value": null,
+          "ids": []
+        },
+        "foreign": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "failed": [],
+        "categories": {
+          "code": {
+            "n": 0,
+            "d": 0,
+            "value": null
+          },
+          "archive": {
+            "n": 0,
+            "d": 0,
+            "value": null
+          },
+          "language": {
+            "n": 0,
+            "d": 0,
+            "value": null
+          },
+          "control": {
+            "n": 0,
+            "d": 0,
+            "value": null
+          }
+        }
+      },
+      "Qwen 3.8": {
+        "own": {
+          "n": 0,
+          "d": 0,
+          "value": null,
+          "ids": []
+        },
+        "foreign": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "failed": [],
+        "categories": {
+          "code": {
+            "n": 0,
+            "d": 0,
+            "value": null
+          },
+          "archive": {
+            "n": 0,
+            "d": 0,
+            "value": null
+          },
+          "language": {
+            "n": 0,
+            "d": 0,
+            "value": null
+          },
+          "control": {
+            "n": 0,
+            "d": 0,
+            "value": null
+          }
+        }
+      }
+    },
+    "selective": {
+      "n": 0,
+      "d": 0,
+      "value": null,
+      "ids": []
+    },
+    "all_failed": [
+      "D12-02"
+    ],
+    "oracle": {
+      "n": 3,
+      "d": 4,
+      "value": 0.75
+    },
+    "incomplete": 0
+  }
+}

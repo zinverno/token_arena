@@ -1,0 +1,19 @@
+{
+  "settled_posts": 29,
+  "sessions": 12,
+  "by_category_posts": {
+    "code": 3,
+    "archive": 3,
+    "control": 20,
+    "language": 3
+  },
+  "by_category_rub": {
+    "code": "13.331675",
+    "archive": "54.641270",
+    "control": "12.222549",
+    "language": "3.303580"
+  },
+  "spent_rub": "83.499074",
+  "unknown_charges": 0,
+  "automatic_paid_retries": 0
+}

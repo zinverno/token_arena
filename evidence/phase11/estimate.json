@@ -1,0 +1,58 @@
+{
+  "act1": "1002.513890",
+  "act3": "850.131265",
+  "pilot": "154.382903",
+  "reserve": "500",
+  "central": {
+    "costs": {
+      "authors": "97.21024",
+      "repairs": "57.056960",
+      "analysts": "79.8416",
+      "solvers": "768.405090",
+      "final_solos": "269.091605",
+      "final_fixed_followup": "147.41778",
+      "final_paired_followup": "433.62188"
+    },
+    "r2_design": "96.333600",
+    "first_wave": "186.001115",
+    "posts": {
+      "authors": 24,
+      "repairs": 12.0,
+      "analysts": 3,
+      "solvers": 180,
+      "final_solos": 63,
+      "final_fixed_followup": 29,
+      "final_paired_followup": 58
+    },
+    "act1": "1002.513890",
+    "act3": "850.131265"
+  },
+  "stress": {
+    "costs": {
+      "authors": "215.60424",
+      "repairs": "260.20968",
+      "analysts": "93.18605",
+      "solvers": "2780.29530",
+      "final_solos": "930.36190",
+      "final_fixed_followup": "352.28325",
+      "final_paired_followup": "1255.82995"
+    },
+    "r2_design": "263.50696",
+    "first_wave": "675.68951",
+    "posts": {
+      "authors": 24,
+      "repairs": 24,
+      "analysts": 3,
+      "solvers": 198,
+      "final_solos": 66,
+      "final_fixed_followup": 30,
+      "final_paired_followup": 60
+    },
+    "act1": "3349.29527",
+    "act3": "2538.47510"
+  },
+  "act1_all_repairs": "1059.570850",
+  "feasible": false,
+  "logical_stages": 144,
+  "method": "phase11_serialized_context_and_role_specific_scenarios"
+}

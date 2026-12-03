@@ -1,0 +1,123 @@
+{
+  "opening_spent": "209.307706",
+  "act1_remaining": "945.075197",
+  "batch_cap": "300",
+  "scout_central": "129.426875",
+  "per_category_triple": {
+    "code": "7.58865",
+    "archive": "70.35136",
+    "language": "13.05200",
+    "control": "38.434865"
+  },
+  "details": [
+    {
+      "category": "code",
+      "model": "moonshotai/kimi-k3",
+      "planned_posts": 1,
+      "input": 1145,
+      "paid_output": 1243,
+      "rub": "5.152"
+    },
+    {
+      "category": "code",
+      "model": "z-ai/glm-5.3",
+      "planned_posts": 1,
+      "input": 1145,
+      "paid_output": 430,
+      "rub": "0.5522"
+    },
+    {
+      "category": "code",
+      "model": "qwen/qwen3.8-max-0902",
+      "planned_posts": 1,
+      "input": 1145,
+      "paid_output": 1328,
+      "rub": "1.88445"
+    },
+    {
+      "category": "archive",
+      "model": "moonshotai/kimi-k3",
+      "planned_posts": 1,
+      "input": 44312,
+      "paid_output": 2560,
+      "rub": "39.9784"
+    },
+    {
+      "category": "archive",
+      "model": "z-ai/glm-5.3",
+      "planned_posts": 1,
+      "input": 44312,
+      "paid_output": 2560,
+      "rub": "11.16152"
+    },
+    {
+      "category": "archive",
+      "model": "qwen/qwen3.8-max-0902",
+      "planned_posts": 1,
+      "input": 44312,
+      "paid_output": 2560,
+      "rub": "19.21144"
+    },
+    {
+      "category": "language",
+      "model": "moonshotai/kimi-k3",
+      "planned_posts": 1,
+      "input": 745,
+      "paid_output": 2272,
+      "rub": "8.4735"
+    },
+    {
+      "category": "language",
+      "model": "z-ai/glm-5.3",
+      "planned_posts": 1,
+      "input": 745,
+      "paid_output": 2272,
+      "rub": "1.80365"
+    },
+    {
+      "category": "language",
+      "model": "qwen/qwen3.8-max-0902",
+      "planned_posts": 1,
+      "input": 745,
+      "paid_output": 2272,
+      "rub": "2.77485"
+    },
+    {
+      "category": "control",
+      "model": "moonshotai/kimi-k3",
+      "planned_posts": 7,
+      "input": 15113,
+      "paid_output": 1043,
+      "rub": "14.2296"
+    },
+    {
+      "category": "control",
+      "model": "z-ai/glm-5.3",
+      "planned_posts": 7,
+      "input": 15113,
+      "paid_output": 1043,
+      "rub": "3.929905"
+    },
+    {
+      "category": "control",
+      "model": "qwen/qwen3.8-max-0902",
+      "planned_posts": 7,
+      "input": 33488,
+      "paid_output": 7168,
+      "rub": "20.27536"
+    }
+  ],
+  "retrospective_three": "33.69265",
+  "target_authors_six": "28.99",
+  "target_solvers_balanced": "194.1403125",
+  "target_solver_range": [
+    "45.53190",
+    "422.10816"
+  ],
+  "future_act1_after_scout": "256.8229625",
+  "act1_including_phase11": "441.1746405",
+  "final_eight_central": "850.131265",
+  "final_long_output": "2538.47510",
+  "total_with_pilots": "1445.6888085",
+  "assumptions": "3 bytes/token; archive at least 33524 per POST from measured 480 to 720 rows; 7 tool POST, accumulated context and paid reasoning; targeted authors 5500 input / 1400 output each including evidence, local analysis and transcription, no paid author fixes; six targets averaged uniformly across four categories, range all cheapest/all most expensive; no cache savings; Phase11 final estimate includes physical shared drafts once, criticism and synthesis."
+}

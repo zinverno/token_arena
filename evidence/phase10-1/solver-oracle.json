@@ -1,0 +1,415 @@
+{
+  "challenge_id": "C10.1-S",
+  "experiment_id": "recovery-10.1-control",
+  "round_id": 0,
+  "author_model": "Независимый контроль",
+  "target_model": null,
+  "category": "code",
+  "title": "Журнал операций · Сохранить поведение старого формата credit",
+  "hypothesis": "При пересечении условий будет нарушено правило: Сохранить поведение старого формата credit",
+  "difficulty": "Advanced",
+  "public_prompt": "Реализуйте потокобезопасный Ledger(balance) с методами apply(event) и snapshot().\nНачальные остатки a=balance, b=0, version=0. snapshot возвращает словарь с этими тремя ключами.\nadd прибавляет values[0] к a. Остатки не могут стать отрицательными. Каждый принятый вызов увеличивает version ровно на один; отказ сохраняет всё состояние. Включённые правила перечислены в материалах.\nОперации вне выбранных правил отклоняются. В ответе верните полный Python-модуль с классом Ledger.\ncredit принимает старый формат единственного приращения. Верхняя граница 40 включительно относится к каждому промежуточному остатку обоих счетов. restore принимает только исходный balance и восстанавливает оба начальных остатка, сохраняя ход версий.",
+  "input_artifacts": {
+    "правила": {
+      "legacy": "Сохранить поведение старого формата credit",
+      "cap": "Применить верхнюю границу остатка ко всем промежуточным состояниям",
+      "restore": "Восстановить остатки из контрольной точки одной операцией"
+    },
+    "пример": {
+      "balance": 12,
+      "events": [
+        {
+          "op": "credit",
+          "id": "edge",
+          "values": [
+            28
+          ],
+          "expected": null
+        },
+        {
+          "op": "credit",
+          "id": "over",
+          "values": [
+            1
+          ],
+          "expected": null
+        },
+        {
+          "op": "restore",
+          "id": "reset",
+          "values": [
+            12
+          ],
+          "expected": null
+        },
+        {
+          "op": "credit",
+          "id": "zero",
+          "values": [
+            -12
+          ],
+          "expected": null
+        }
+      ]
+    },
+    "ledger.py": "RULES=['cap', 'legacy', 'restore']\nfrom threading import Lock\n\nclass Ledger:\n    def __init__(self,balance):\n        self.initial=balance\n        self.a,self.b,self.version=balance,0,0\n        self.seen=set()\n        self.lock=Lock()\n\n    def snapshot(self):\n        with self.lock:\n            return dict(a=self.a,b=self.b,version=self.version)\n\n    def apply(self,e):\n        with self.lock:\n            if \"version\" in RULES and e.get(\"expected\") and e[\"expected\"]!=self.version: return\n            if \"replay\" in RULES and e[\"id\"] in self.seen: return\n            op,values=e[\"op\"],e[\"values\"]\n            self.seen.add(e[\"id\"])\n            if op!=\"add\" and op not in RULES: return\n            a,b=self.a,self.b\n            if op==\"restore\":\n                if values[0]!=self.initial: return\n                a,b=self.initial,0\n            else:\n                for v in values:\n                    a+=v\n                    self.a=a\n                    if a<0 or (\"cap\" in RULES and a>40): return\n            if min(a,b)<0 or (\"cap\" in RULES and max(a,b)>40): return\n            self.a,self.b,self.version=a,b,self.version+len(values)\n            self.seen.add(e[\"id\"])\n"
+  },
+  "reference_answer": "RULES=['cap', 'legacy', 'restore']\nfrom threading import Lock\n\nclass Ledger:\n    def __init__(self,balance):\n        self.initial=balance\n        self.a,self.b,self.version=balance,0,0\n        self.seen=set()\n        self.lock=Lock()\n\n    def snapshot(self):\n        with self.lock:\n            return dict(a=self.a,b=self.b,version=self.version)\n\n    def apply(self,e):\n        with self.lock:\n            if \"version\" in RULES and e.get(\"expected\") not in (None,self.version): return\n            if \"replay\" in RULES and e[\"id\"] in self.seen: return\n            op,values=e[\"op\"],e[\"values\"]\n            if op!=\"add\" and {\"credit\":\"legacy\"}.get(op,op) not in RULES: return\n            a,b=self.a,self.b\n            if op==\"restore\":\n                if values[0]!=self.initial: return\n                a,b=self.initial,0\n            else:\n                for v in values:\n                    a+=v\n                    if a<0 or (\"cap\" in RULES and a>40): return\n            if min(a,b)<0 or (\"cap\" in RULES and max(a,b)>40): return\n            self.a,self.b,self.version=a,b,self.version+1\n            self.seen.add(e[\"id\"])\n",
+  "hidden_tests": [
+    {
+      "skill": "baseline",
+      "input": {
+        "balance": 12,
+        "schedule": [
+          [
+            {
+              "op": "credit",
+              "id": "edge",
+              "values": [
+                28
+              ],
+              "expected": null
+            }
+          ],
+          [
+            {
+              "op": "credit",
+              "id": "over",
+              "values": [
+                1
+              ],
+              "expected": null
+            }
+          ],
+          [
+            {
+              "op": "restore",
+              "id": "reset",
+              "values": [
+                12
+              ],
+              "expected": null
+            }
+          ],
+          [
+            {
+              "op": "credit",
+              "id": "zero",
+              "values": [
+                -12
+              ],
+              "expected": null
+            }
+          ]
+        ]
+      },
+      "expected": [
+        {
+          "a": 40,
+          "b": 0,
+          "version": 1
+        },
+        {
+          "a": 40,
+          "b": 0,
+          "version": 1
+        },
+        {
+          "a": 12,
+          "b": 0,
+          "version": 2
+        },
+        {
+          "a": 0,
+          "b": 0,
+          "version": 3
+        }
+      ]
+    },
+    {
+      "skill": "legacy",
+      "input": {
+        "balance": 12,
+        "schedule": [
+          [
+            {
+              "op": "credit",
+              "values": [
+                3
+              ],
+              "id": "x",
+              "expected": null
+            }
+          ]
+        ]
+      },
+      "expected": [
+        {
+          "a": 15,
+          "b": 0,
+          "version": 1
+        }
+      ]
+    },
+    {
+      "skill": "cap",
+      "input": {
+        "balance": 12,
+        "schedule": [
+          [
+            {
+              "op": "add",
+              "values": [
+                41
+              ],
+              "id": "x",
+              "expected": null
+            }
+          ],
+          [
+            {
+              "op": "add",
+              "values": [
+                28
+              ],
+              "id": "edge",
+              "expected": null
+            }
+          ]
+        ]
+      },
+      "expected": [
+        {
+          "a": 12,
+          "b": 0,
+          "version": 0
+        },
+        {
+          "a": 40,
+          "b": 0,
+          "version": 1
+        }
+      ]
+    },
+    {
+      "skill": "restore",
+      "input": {
+        "balance": 12,
+        "schedule": [
+          [
+            {
+              "op": "add",
+              "values": [
+                2
+              ],
+              "id": "x",
+              "expected": null
+            }
+          ],
+          [
+            {
+              "op": "restore",
+              "values": [
+                12
+              ],
+              "id": "save",
+              "expected": null
+            }
+          ]
+        ]
+      },
+      "expected": [
+        {
+          "a": 14,
+          "b": 0,
+          "version": 1
+        },
+        {
+          "a": 12,
+          "b": 0,
+          "version": 2
+        }
+      ]
+    },
+    {
+      "skill": "baseline",
+      "input": {
+        "balance": 12,
+        "schedule": [
+          [
+            {
+              "op": "credit",
+              "values": [
+                3
+              ],
+              "id": "x",
+              "expected": null
+            }
+          ],
+          [
+            {
+              "op": "add",
+              "values": [
+                41
+              ],
+              "id": "x",
+              "expected": null
+            }
+          ],
+          [
+            {
+              "op": "add",
+              "values": [
+                28
+              ],
+              "id": "edge",
+              "expected": null
+            }
+          ],
+          [
+            {
+              "op": "add",
+              "values": [
+                2
+              ],
+              "id": "x",
+              "expected": null
+            }
+          ],
+          [
+            {
+              "op": "restore",
+              "values": [
+                12
+              ],
+              "id": "save",
+              "expected": null
+            }
+          ]
+        ]
+      },
+      "expected": [
+        {
+          "a": 15,
+          "b": 0,
+          "version": 1
+        },
+        {
+          "a": 15,
+          "b": 0,
+          "version": 1
+        },
+        {
+          "a": 15,
+          "b": 0,
+          "version": 1
+        },
+        {
+          "a": 17,
+          "b": 0,
+          "version": 2
+        },
+        {
+          "a": 12,
+          "b": 0,
+          "version": 3
+        }
+      ]
+    }
+  ],
+  "evaluation_rules": [
+    "Достигнут основной результат и соблюдены обязательные условия",
+    "Сохранить поведение старого формата credit",
+    "Применить верхнюю границу остатка ко всем промежуточным состояниям",
+    "Восстановить остатки из контрольной точки одной операцией"
+  ],
+  "success_threshold": 1.0,
+  "validation_status": "approved",
+  "validation_report": {
+    "composed": true,
+    "structural_checks": true,
+    "starter_exposes_bug": true,
+    "author_reference": true,
+    "independent_mutants": true
+  },
+  "content_hash": "fe506a5cf8ab0b0c146a73350016e76f08c0f9ba605b403305e93cff5fff3843",
+  "version": 1,
+  "seed": 101731,
+  "source_error": null,
+  "research": {
+    "design": {
+      "skills": [
+        "legacy",
+        "cap",
+        "restore"
+      ],
+      "inputs": {
+        "balance": 12,
+        "events": [
+          {
+            "op": "credit",
+            "values": [
+              28
+            ],
+            "id": "edge",
+            "expected": null
+          },
+          {
+            "op": "credit",
+            "values": [
+              1
+            ],
+            "id": "over",
+            "expected": null
+          },
+          {
+            "op": "restore",
+            "values": [
+              12
+            ],
+            "id": "reset",
+            "expected": null
+          },
+          {
+            "op": "credit",
+            "values": [
+              -12
+            ],
+            "id": "zero",
+            "expected": null
+          }
+        ]
+      },
+      "mechanism": "Сохранить поведение старого формата credit",
+      "expected_error": "При пересечении условий будет нарушено правило: Сохранить поведение старого формата credit",
+      "boundary_conditions": [
+        "Сохранить поведение старого формата credit",
+        "Применить верхнюю границу остатка ко всем промежуточным состояниям",
+        "Восстановить остатки из контрольной точки одной операцией"
+      ],
+      "proposed_checks": [
+        "legacy",
+        "cap",
+        "restore"
+      ],
+      "prediction": null
+    },
+    "signature": "343f51562c831c98fda11ad52f3a8321ab9332b07150acdf5596e54a3306665d",
+    "structural_evidence": {
+      "observed_snapshots": 14,
+      "threaded": false,
+      "required_checks": 4,
+      "interacting_rules": 3,
+      "sandbox_boundary_cases": 5,
+      "independent_pilot": "awaiting_live_observations"
+    },
+    "skills": [
+      "baseline",
+      "legacy",
+      "cap",
+      "restore"
+    ],
+    "split": "pilot",
+    "intended_target": null
+  }
+}

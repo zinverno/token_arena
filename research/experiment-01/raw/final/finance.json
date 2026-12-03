@@ -1,0 +1,452 @@
+{
+  "before_final": {
+    "Пилотные этапы": "154.382903",
+    "Phase 11 · авторство": "54.924803",
+    "Независимая разведка": "83.499074",
+    "Восстановленные испытания, целевое авторство и решения": "154.082632",
+    "Акт II · локальный анализ": "0"
+  },
+  "historical_unattributed_included_in_pilot": "13.038850",
+  "act3_confirmed": "351.766579",
+  "global_confirmed": "798.655991",
+  "unknown": [],
+  "confirmed_posts": 109,
+  "rows": [
+    {
+      "key": "R3-01/solo-1/solver/0",
+      "actual": "2.846900"
+    },
+    {
+      "key": "R3-01/solo-2/solver/0",
+      "actual": "0.413135"
+    },
+    {
+      "key": "R3-01/solo-3/solver/0",
+      "actual": "1.884570"
+    },
+    {
+      "key": "R3-01/self/critic/0",
+      "actual": "3.302600"
+    },
+    {
+      "key": "R3-01/self/synth/0",
+      "actual": "2.339400"
+    },
+    {
+      "key": "R3-01/fixed/critic/0",
+      "actual": "0.368245"
+    },
+    {
+      "key": "R3-01/fixed/synth/0",
+      "actual": "1.287540"
+    },
+    {
+      "key": "R3-02/solo-1/solver/0",
+      "actual": "32.664800"
+    },
+    {
+      "key": "R3-02/solo-2/solver/0",
+      "actual": "7.974045"
+    },
+    {
+      "key": "R3-02/solo-3/solver/0",
+      "actual": "14.590230"
+    },
+    {
+      "key": "R3-02/self/critic/0",
+      "actual": "32.289600"
+    },
+    {
+      "key": "R3-02/self/synth/0",
+      "actual": "26.266800"
+    },
+    {
+      "key": "R3-02/fixed/critic/0",
+      "actual": "6.970260"
+    },
+    {
+      "key": "R3-02/fixed/synth/0",
+      "actual": "14.135130"
+    },
+    {
+      "key": "R3-03/solo-1/solver/0",
+      "actual": "1.647100"
+    },
+    {
+      "key": "R3-03/solo-2/solver/0",
+      "actual": "0.186730"
+    },
+    {
+      "key": "R3-03/solo-3/solver/0",
+      "actual": "1.291120"
+    },
+    {
+      "key": "R3-03/self/critic/0",
+      "actual": "2.009000"
+    },
+    {
+      "key": "R3-03/self/synth/0",
+      "actual": "1.644300"
+    },
+    {
+      "key": "R3-03/fixed/critic/0",
+      "actual": "0.269400"
+    },
+    {
+      "key": "R3-03/fixed/synth/0",
+      "actual": "0.636090"
+    },
+    {
+      "key": "R3-04/solo-1/solver/0",
+      "actual": "0.840000"
+    },
+    {
+      "key": "R3-04/solo-1/solver/1",
+      "actual": "0.997500"
+    },
+    {
+      "key": "R3-04/solo-1/solver/2",
+      "actual": "0.998200"
+    },
+    {
+      "key": "R3-04/solo-1/solver/3",
+      "actual": "0.950460"
+    },
+    {
+      "key": "R3-04/solo-1/solver/4",
+      "actual": "0.781060"
+    },
+    {
+      "key": "R3-04/solo-1/solver/5",
+      "actual": "0.948360"
+    },
+    {
+      "key": "R3-04/solo-1/solver/6",
+      "actual": "1.519000"
+    },
+    {
+      "key": "R3-04/solo-2/solver/0",
+      "actual": "0.178780"
+    },
+    {
+      "key": "R3-04/solo-2/solver/1",
+      "actual": "0.075871"
+    },
+    {
+      "key": "R3-04/solo-2/solver/2",
+      "actual": "0.081051"
+    },
+    {
+      "key": "R3-04/solo-2/solver/3",
+      "actual": "0.121466"
+    },
+    {
+      "key": "R3-04/solo-2/solver/4",
+      "actual": "0.119816"
+    },
+    {
+      "key": "R3-04/solo-2/solver/5",
+      "actual": "0.098568"
+    },
+    {
+      "key": "R3-04/solo-2/solver/6",
+      "actual": "0.198405"
+    },
+    {
+      "key": "R3-04/solo-3/solver/0",
+      "actual": "0.417330"
+    },
+    {
+      "key": "R3-04/solo-3/solver/1",
+      "actual": "0.499000"
+    },
+    {
+      "key": "R3-04/solo-3/solver/2",
+      "actual": "0.180630"
+    },
+    {
+      "key": "R3-04/solo-3/solver/3",
+      "actual": "0.294980"
+    },
+    {
+      "key": "R3-04/solo-3/solver/4",
+      "actual": "0.346820"
+    },
+    {
+      "key": "R3-04/solo-3/solver/5",
+      "actual": "0.434580"
+    },
+    {
+      "key": "R3-04/solo-3/solver/6",
+      "actual": "0.568690"
+    },
+    {
+      "key": "R3-04/self/critic/0",
+      "actual": "1.881600"
+    },
+    {
+      "key": "R3-04/self/synth/0",
+      "actual": "1.764700"
+    },
+    {
+      "key": "R3-04/fixed/critic/0",
+      "actual": "0.411870"
+    },
+    {
+      "key": "R3-04/fixed/synth/0",
+      "actual": "0.749920"
+    },
+    {
+      "key": "R3-04/fixed/synth/1",
+      "actual": "0.463360"
+    },
+    {
+      "key": "R3-04/fixed/synth/2",
+      "actual": "0.472640"
+    },
+    {
+      "key": "R3-04/fixed/synth/3",
+      "actual": "0.201730"
+    },
+    {
+      "key": "R3-04/fixed/synth/4",
+      "actual": "0.257060"
+    },
+    {
+      "key": "R3-04/fixed/synth/5",
+      "actual": "0.272680"
+    },
+    {
+      "key": "R3-04/fixed/synth/6",
+      "actual": "0.890660"
+    },
+    {
+      "key": "R3-05/solo-1/solver/0",
+      "actual": "5.886300"
+    },
+    {
+      "key": "R3-05/solo-2/solver/0",
+      "actual": "3.125630"
+    },
+    {
+      "key": "R3-05/solo-3/solver/0",
+      "actual": "1.922770"
+    },
+    {
+      "key": "R3-05/self/critic/0",
+      "actual": "3.300500"
+    },
+    {
+      "key": "R3-05/self/synth/0",
+      "actual": "2.721600"
+    },
+    {
+      "key": "R3-05/fixed/critic/0",
+      "actual": "0.502670"
+    },
+    {
+      "key": "R3-05/fixed/synth/0",
+      "actual": "1.357580"
+    },
+    {
+      "key": "R3-06/solo-1/solver/0",
+      "actual": "30.278500"
+    },
+    {
+      "key": "R3-06/solo-2/solver/0",
+      "actual": "7.086300"
+    },
+    {
+      "key": "R3-06/solo-3/solver/0",
+      "actual": "14.586920"
+    },
+    {
+      "key": "R3-06/self/critic/0",
+      "actual": "28.759500"
+    },
+    {
+      "key": "R3-06/self/synth/0",
+      "actual": "27.183800"
+    },
+    {
+      "key": "R3-06/fixed/critic/0",
+      "actual": "9.482750"
+    },
+    {
+      "key": "R3-07/solo-1/solver/0",
+      "actual": "1.898400"
+    },
+    {
+      "key": "R3-07/solo-2/solver/0",
+      "actual": "3.036170"
+    },
+    {
+      "key": "R3-07/solo-3/solver/0",
+      "actual": "1.187700"
+    },
+    {
+      "key": "R3-07/self/critic/0",
+      "actual": "3.051300"
+    },
+    {
+      "key": "R3-07/self/synth/0",
+      "actual": "3.000200"
+    },
+    {
+      "key": "R3-07/fixed/critic/0",
+      "actual": "0.425750"
+    },
+    {
+      "key": "R3-07/fixed/synth/0",
+      "actual": "0.644400"
+    },
+    {
+      "key": "R3-08/solo-1/solver/0",
+      "actual": "0.814100"
+    },
+    {
+      "key": "R3-08/solo-1/solver/1",
+      "actual": "0.994000"
+    },
+    {
+      "key": "R3-08/solo-1/solver/2",
+      "actual": "0.994700"
+    },
+    {
+      "key": "R3-08/solo-1/solver/3",
+      "actual": "1.828960"
+    },
+    {
+      "key": "R3-08/solo-1/solver/4",
+      "actual": "0.960960"
+    },
+    {
+      "key": "R3-08/solo-1/solver/5",
+      "actual": "1.126160"
+    },
+    {
+      "key": "R3-08/solo-1/solver/6",
+      "actual": "1.288700"
+    },
+    {
+      "key": "R3-08/solo-2/solver/0",
+      "actual": "0.179620"
+    },
+    {
+      "key": "R3-08/solo-2/solver/1",
+      "actual": "0.077646"
+    },
+    {
+      "key": "R3-08/solo-2/solver/2",
+      "actual": "0.083036"
+    },
+    {
+      "key": "R3-08/solo-2/solver/3",
+      "actual": "0.118071"
+    },
+    {
+      "key": "R3-08/solo-2/solver/4",
+      "actual": "0.120751"
+    },
+    {
+      "key": "R3-08/solo-2/solver/5",
+      "actual": "0.100648"
+    },
+    {
+      "key": "R3-08/solo-2/solver/6",
+      "actual": "0.207430"
+    },
+    {
+      "key": "R3-08/solo-3/solver/0",
+      "actual": "0.488480"
+    },
+    {
+      "key": "R3-08/solo-3/solver/1",
+      "actual": "0.524890"
+    },
+    {
+      "key": "R3-08/solo-3/solver/2",
+      "actual": "0.222650"
+    },
+    {
+      "key": "R3-08/solo-3/solver/3",
+      "actual": "0.564020"
+    },
+    {
+      "key": "R3-08/solo-3/solver/4",
+      "actual": "0.422980"
+    },
+    {
+      "key": "R3-08/solo-3/solver/5",
+      "actual": "0.608530"
+    },
+    {
+      "key": "R3-08/solo-3/solver/6",
+      "actual": "0.734440"
+    },
+    {
+      "key": "R3-08/self/critic/0",
+      "actual": "3.636500"
+    },
+    {
+      "key": "R3-08/self/synth/0",
+      "actual": "1.446200"
+    },
+    {
+      "key": "R3-08/self/synth/1",
+      "actual": "0.845460"
+    },
+    {
+      "key": "R3-08/self/synth/2",
+      "actual": "0.846160"
+    },
+    {
+      "key": "R3-08/self/synth/3",
+      "actual": "0.976360"
+    },
+    {
+      "key": "R3-08/self/synth/4",
+      "actual": "1.129660"
+    },
+    {
+      "key": "R3-08/self/synth/5",
+      "actual": "1.294860"
+    },
+    {
+      "key": "R3-08/self/synth/6",
+      "actual": "2.276400"
+    },
+    {
+      "key": "R3-08/fixed/critic/0",
+      "actual": "0.258785"
+    },
+    {
+      "key": "R3-08/fixed/synth/0",
+      "actual": "0.666200"
+    },
+    {
+      "key": "R3-08/fixed/synth/1",
+      "actual": "0.373070"
+    },
+    {
+      "key": "R3-08/fixed/synth/2",
+      "actual": "0.413880"
+    },
+    {
+      "key": "R3-08/fixed/synth/3",
+      "actual": "0.474770"
+    },
+    {
+      "key": "R3-08/fixed/synth/4",
+      "actual": "0.664720"
+    },
+    {
+      "key": "R3-08/fixed/synth/5",
+      "actual": "0.599910"
+    },
+    {
+      "key": "R3-08/fixed/synth/6",
+      "actual": "0.930350"
+    }
+  ]
+}

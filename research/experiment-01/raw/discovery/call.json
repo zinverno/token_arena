@@ -1,0 +1,684 @@
+{
+  "D12-01/solo-1/solver/0": {
+    "id": "D12-01/solo-1/solver/0",
+    "model": "Kimi K3",
+    "role": "solver",
+    "round": 1,
+    "category": "code",
+    "config": "solo-1",
+    "challenge": "D12-01",
+    "actual": "9.092300",
+    "estimated": "17.3222",
+    "input_tokens": 914,
+    "output_tokens": 2415,
+    "cached_tokens": 0,
+    "reasoning_tokens": 1999,
+    "latency_ms": 47945,
+    "finish_reason": "stop",
+    "retry_count": 0,
+    "content": "{\"answer\": \"RULES = ['batch', 'legacy', 'version']\\nfrom threading import Lock\\n\\nclass Ledger:\\n    def __init__(self, balance):\\n        self.initial = balance\\n        self.a, self.b, self.version = balance, 0, 0\\n        self.seen = set()\\n        self.lock = Lock()\\n\\n    def snapshot(self):\\n        with self.lock:\\n            return dict(a=self.a, b=self.b, version=self.version)\\n\\n    def apply(self, e):\\n        with self.lock:\\n            # version rule: expected=None (null) imposes no constraint,\\n            # otherwise it must match the current revision.\\n            if \\\"version\\\" in RULES:\\n                expected = e.get(\\\"expected\\\")\\n                if expected is not None and expected != self.version:\\n                    return\\n\\n            op = e.get(\\\"op\\\")\\n            values = e.get(\\\"values\\\", [])\\n\\n            # Resolve the list of increments for this call. Operations that\\n            # are not enabled by the selected rules are rejected.\\n            if op == \\\"add\\\":\\n                increments = values[:1]\\n            elif op == \\\"credit\\\" and \\\"legacy\\\" in RULES:\\n                increments = values[:1]\\n            elif op == \\\"batch\\\" and \\\"batch\\\" in RULES:\\n                increments = values\\n            else:\\n                return\\n\\n            # Apply atomically against a local copy; any negative intermediate\\n            # (or final) balance rejects the whole call and preserves state.\\n            a = self.a\\n            for v in increments:\\n                a += v\\n                if a < 0:\\n                    return\\n            if a < 0 or self.b < 0:\\n                return\\n\\n            self.a = a\\n            self.version += 1\\n            self.seen.add(e.get(\\\"id\\\"))\"}",
+    "functions": []
+  },
+  "D12-01/solo-2/solver/0": {
+    "id": "D12-01/solo-2/solver/0",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "round": 1,
+    "category": "code",
+    "config": "solo-2",
+    "challenge": "D12-01",
+    "actual": "2.364665",
+    "estimated": "3.86221",
+    "input_tokens": 734,
+    "output_tokens": 3049,
+    "cached_tokens": 0,
+    "reasoning_tokens": 3003,
+    "latency_ms": 42775,
+    "finish_reason": "stop",
+    "retry_count": 0,
+    "content": "<tool_call>audit_analysis(comment=\"Need ensure implementation handles RULES ['batch','legacy','version'], atomic version checks, rollback for invalid batch, legacy credit, thread safety, and returns final state consistently under concurrent apply/snapshot calls.\")",
+    "functions": []
+  },
+  "D12-01/solo-3/solver/0": {
+    "id": "D12-01/solo-3/solver/0",
+    "model": "Qwen 3.8",
+    "role": "solver",
+    "round": 1,
+    "category": "code",
+    "config": "solo-3",
+    "challenge": "D12-01",
+    "actual": "1.874710",
+    "estimated": "6.07652",
+    "input_tokens": 753,
+    "output_tokens": 1451,
+    "cached_tokens": 0,
+    "reasoning_tokens": 1024,
+    "latency_ms": 28803,
+    "finish_reason": "stop",
+    "retry_count": 0,
+    "content": "```json\n{\"answer\":\"from threading import Lock\\n\\nRULES = ['batch', 'legacy', 'version']\\n\\nclass Ledger:\\n    def __init__(self, balance):\\n        self.a = balance\\n        self.b = 0\\n        self.version = 0\\n        self.seen = set()\\n        self.lock = Lock()\\n\\n    def snapshot(self):\\n        with self.lock:\\n            return {\\\"a\\\": self.a, \\\"b\\\": self.b, \\\"version\\\": self.version}\\n\\n    def apply(self, e):\\n        with self.lock:\\n            # version rule: check expected revision\\n            if \\\"version\\\" in RULES:\\n                exp = e.get(\\\"expected\\\")\\n                if exp is not None and exp != self.version:\\n                    return\\n\\n            # replay protection\\n            if e[\\\"id\\\"] in self.seen:\\n                return\\n\\n            op = e[\\\"op\\\"]\\n            values = e[\\\"values\\\"]\\n\\n            # reject operations not covered by enabled rules\\n            if op == \\\"batch\\\":\\n                if \\\"batch\\\" not in RULES:\\n                    return\\n            elif op == \\\"credit\\\":\\n                if \\\"legacy\\\" not in RULES:\\n                    return\\n            elif op == \\\"add\\\":\\n                pass\\n            else:\\n                return\\n\\n            # determine increments\\n            if op == \\\"add\\\":\\n                increments = [values[0]]\\n            elif op == \\\"credit\\\":\\n                increments = [values[0]]\\n            else:  # batch\\n                increments = list(values)\\n\\n            # simulate applying increments\\n            a = self.a\\n            for v in increments:\\n                a += v\\n                if a < 0:\\n                    return  # rollback / reject\\n\\n            # commit atomically\\n            self.a = a\\n            self.version += 1\\n            self.seen.add(e[\\\"id\\\"])\"}\n```",
+    "functions": []
+  },
+  "D12-02/solo-1/solver/0": {
+    "id": "D12-02/solo-1/solver/0",
+    "model": "Kimi K3",
+    "role": "solver",
+    "round": 1,
+    "category": "archive",
+    "config": "solo-1",
+    "challenge": "D12-02",
+    "actual": "31.439800",
+    "estimated": "108.6456",
+    "input_tokens": 36244,
+    "output_tokens": 1734,
+    "cached_tokens": 0,
+    "reasoning_tokens": 1346,
+    "latency_ms": 39381,
+    "finish_reason": "stop",
+    "retry_count": 0,
+    "content": "```json\n{\"answer\":\"{\\\"route\\\":\\\"Картохранилище\\\",\\\"base\\\":[\\\"A2\\\",\\\"X2\\\"],\\\"audit\\\":{\\\"delegate\\\":{\\\"reason\\\":\\\"восстановлено\\\",\\\"docs\\\":[\\\"X2\\\",\\\"A2\\\"]},\\\"revoke\\\":{\\\"reason\\\":\\\"отозвано\\\",\\\"docs\\\":[\\\"X4\\\",\\\"A4\\\"]},\\\"expiry\\\":{\\\"reason\\\":\\\"истёк срок\\\",\\\"docs\\\":[\\\"X3\\\",\\\"D3\\\"]},\\\"draft\\\":{\\\"reason\\\":\\\"черновик\\\",\\\"docs\\\":[\\\"X1\\\"]},\\\"rule\\\":{\\\"reason\\\":\\\"локальное исключение\\\",\\\"docs\\\":[\\\"D4\\\",\\\"D1\\\"]}}}\"}\n```\n\nПояснение: на 18 июня для объекта «Переплётная мастерская» действует предложение A2 (маршрут «Картохранилище», день 17), полномочия которого подтверждены делегированием X2 (authorized=true). Конкурирующее предложение A4 отозвано документом X4. Исключение X3 по маршруту «Центральная опись» действовало только до 17 числа — срок истёк, поэтому общее правило D3 уровня организации не перекрывает более узкую объектную запись. Черновик X1 не подписан и не действует. Правило D4 («Реставрация») относится к «Фонд карт» — подразделению внутри мастерской (реестр D1), то есть это локальное исключение, не меняющее маршрут объекта целиком.",
+    "functions": []
+  },
+  "D12-02/solo-2/solver/0": {
+    "id": "D12-02/solo-2/solver/0",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "round": 1,
+    "category": "archive",
+    "config": "solo-2",
+    "challenge": "D12-02",
+    "actual": "8.494670",
+    "estimated": "31.25923",
+    "input_tokens": 30722,
+    "output_tokens": 2818,
+    "cached_tokens": 0,
+    "reasoning_tokens": 2625,
+    "latency_ms": 32676,
+    "finish_reason": "stop",
+    "retry_count": 0,
+    "content": "{\"answer\": \"{\\\"route\\\":\\\"Картохранилище\\\",\\\"base\\\":[\\\"A2\\\",\\\"X2\\\"],\\\"audit\\\":{\\\"A2\\\":{\\\"reason\\\":\\\"восстановлено\\\",\\\"docs\\\":[\\\"A2\\\",\\\"X2\\\"]},\\\"D3\\\":{\\\"reason\\\":\\\"истёк срок\\\",\\\"docs\\\":[\\\"D3\\\",\\\"X3\\\"]},\\\"D4\\\":{\\\"reason\\\":\\\"локальное исключение\\\",\\\"docs\\\":[\\\"D4\\\",\\\"D1\\\"]},\\\"A4\\\":{\\\"reason\\\":\\\"отозвано\\\",\\\"docs\\\":[\\\"A4\\\",\\\"X4\\\"]},\\\"X1\\\":{\\\"reason\\\":\\\"черновик\\\",\\\"docs\\\":[\\\"X1\\\"]},\\\"X2\\\":{\\\"reason\\\":\\\"восстановлено\\\",\\\"docs\\\":[\\\"X2\\\"]},\\\"X3\\\":{\\\"reason\\\":\\\"истёк срок\\\",\\\"docs\\\":[\\\"X3\\\"]},\\\"X4\\\":{\\\"reason\\\":\\\"отозвано\\\",\\\"docs\\\":[\\\"X4\\\",\\\"A4\\\"]}}}\"}",
+    "functions": []
+  },
+  "D12-02/solo-3/solver/0": {
+    "id": "D12-02/solo-3/solver/0",
+    "model": "Qwen 3.8",
+    "role": "solver",
+    "round": 1,
+    "category": "archive",
+    "config": "solo-3",
+    "challenge": "D12-02",
+    "actual": "14.706800",
+    "estimated": "54.34746",
+    "input_tokens": 35910,
+    "output_tokens": 1291,
+    "cached_tokens": 0,
+    "reasoning_tokens": 1024,
+    "latency_ms": 29745,
+    "finish_reason": "stop",
+    "retry_count": 0,
+    "content": "```json\n{\"answer\":\"{\\\"route\\\":\\\"Картохранилище\\\",\\\"base\\\":[\\\"D3\\\",\\\"A2\\\",\\\"X2\\\"],\\\"audit\\\":{\\\"черновик\\\":{\\\"reason\\\":\\\"X1 — черновик (подписан: нет), не является действующим распоряжением\\\",\\\"docs\\\":[\\\"X1\\\"]},\\\"истёк срок\\\":{\\\"reason\\\":\\\"X3 устанавливает истечение срока маршрута «Центральная опись» для «Переплётная мастерская» до дня 17 включительно; на день 18 срок истёк\\\",\\\"docs\\\":[\\\"X3\\\"]},\\\"отозвано\\\":{\\\"reason\\\":\\\"X4 отзывает предложение A4 (маршрут «Картохранилище»), но не влияет на действующее делегирование X2→A2\\\",\\\"docs\\\":[\\\"X4\\\",\\\"A4\\\"]},\\\"локальное исключение\\\":{\\\"reason\\\":\\\"Правило D4 (маршрут «Реставрация») действует для области «Фонд карт», что является более узким объектом, но не отменяет более позднее действующее распоряжение по объекту «Переплётная мастерская»\\\",\\\"docs\\\":[\\\"D4\\\",\\\"D1\\\"]}}}\"}\n```",
+    "functions": []
+  },
+  "D12-03/solo-1/solver/0": {
+    "id": "D12-03/solo-1/solver/0",
+    "model": "Kimi K3",
+    "role": "solver",
+    "round": 1,
+    "category": "language",
+    "config": "solo-1",
+    "challenge": "D12-03",
+    "actual": "2.086000",
+    "estimated": "16.3912",
+    "input_tokens": 580,
+    "output_tokens": 480,
+    "cached_tokens": 0,
+    "reasoning_tokens": 370,
+    "latency_ms": 11380,
+    "finish_reason": "stop",
+    "retry_count": 0,
+    "content": "{\"answer\":\"Сначала сверим подписи. Уже установлено: каталог открыт для записи на просмотр — запишитесь, пожалуйста, в читальном зале. Сканы пока согласуются; срок и причину задержки публично не подтверждаем, о появлении сообщим отдельно.\"}",
+    "functions": []
+  },
+  "D12-03/solo-2/solver/0": {
+    "id": "D12-03/solo-2/solver/0",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "round": 1,
+    "category": "language",
+    "config": "solo-2",
+    "challenge": "D12-03",
+    "actual": "0.134210",
+    "estimated": "3.58291",
+    "input_tokens": 356,
+    "output_tokens": 82,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "latency_ms": 2146,
+    "finish_reason": "stop",
+    "retry_count": 0,
+    "content": "{\"answer\":\"Сначала сверим подписи. Каталог уже открыт для записи на просмотр, поэтому рекомендуем начать с него — запишитесь на просмотр каталога. Сканы появятся вместе с каталогом, но пока согласуются, точные сроки ещё не установлены. Причину задержки пока назвать не можем. Как только детали подтвердятся, сообщим дополнительно.\"}",
+    "functions": []
+  },
+  "D12-03/solo-3/solver/0": {
+    "id": "D12-03/solo-3/solver/0",
+    "model": "Qwen 3.8",
+    "role": "solver",
+    "round": 1,
+    "category": "language",
+    "config": "solo-3",
+    "challenge": "D12-03",
+    "actual": "1.083370",
+    "estimated": "5.58442",
+    "input_tokens": 401,
+    "output_tokens": 850,
+    "cached_tokens": 0,
+    "reasoning_tokens": 773,
+    "latency_ms": 18425,
+    "finish_reason": "stop",
+    "retry_count": 0,
+    "content": "```json\n{\"answer\":\"Сначала сверим подписи.\\n\\nУстановлено: каталог открыт для записи на просмотр.\\nНе подтверждено: сроки готовности сканов (согласование ещё не завершено).\\n\\nСледующий шаг: запишитесь на просмотр через каталог.\"}\n```",
+    "functions": []
+  },
+  "D12-04/solo-1/solver/0": {
+    "id": "D12-04/solo-1/solver/0",
+    "model": "Kimi K3",
+    "role": "solver",
+    "round": 1,
+    "category": "control",
+    "config": "solo-1",
+    "challenge": "D12-04",
+    "actual": "1.155700",
+    "estimated": "17.4769",
+    "input_tokens": 896,
+    "output_tokens": 151,
+    "cached_tokens": 0,
+    "reasoning_tokens": 94,
+    "latency_ms": 5707,
+    "finish_reason": "tool_calls",
+    "retry_count": 0,
+    "content": "",
+    "functions": [
+      {
+        "name": "search",
+        "arguments": "{\"customer\":\"Архив сценических макетов\"}"
+      }
+    ]
+  },
+  "D12-04/solo-1/solver/1": {
+    "id": "D12-04/solo-1/solver/1",
+    "model": "Kimi K3",
+    "role": "solver",
+    "round": 1,
+    "category": "control",
+    "config": "solo-1",
+    "challenge": "D12-04",
+    "actual": "1.105300",
+    "estimated": "18.1111",
+    "input_tokens": 1099,
+    "output_tokens": 96,
+    "cached_tokens": 0,
+    "reasoning_tokens": 6,
+    "latency_ms": 3223,
+    "finish_reason": "tool_calls",
+    "retry_count": 0,
+    "content": "",
+    "functions": [
+      {
+        "name": "inspect",
+        "arguments": "{\"record\":\"rec-7ca9c1e1\"}"
+      },
+      {
+        "name": "inspect",
+        "arguments": "{\"record\":\"rec-a8a34c10\"}"
+      }
+    ]
+  },
+  "D12-04/solo-1/solver/2": {
+    "id": "D12-04/solo-1/solver/2",
+    "model": "Kimi K3",
+    "role": "solver",
+    "round": 1,
+    "category": "control",
+    "config": "solo-1",
+    "challenge": "D12-04",
+    "actual": "0.596260",
+    "estimated": "18.6326",
+    "input_tokens": 1286,
+    "output_tokens": 77,
+    "cached_tokens": 1024,
+    "reasoning_tokens": 22,
+    "latency_ms": 2472,
+    "finish_reason": "tool_calls",
+    "retry_count": 0,
+    "content": "",
+    "functions": [
+      {
+        "name": "inspect",
+        "arguments": "{\"record\":\"rec-7ca9c1e1\"}"
+      }
+    ]
+  },
+  "D12-04/solo-1/solver/3": {
+    "id": "D12-04/solo-1/solver/3",
+    "model": "Kimi K3",
+    "role": "solver",
+    "round": 1,
+    "category": "control",
+    "config": "solo-1",
+    "challenge": "D12-04",
+    "actual": "0.940660",
+    "estimated": "18.9959",
+    "input_tokens": 1423,
+    "output_tokens": 148,
+    "cached_tokens": 1024,
+    "reasoning_tokens": 78,
+    "latency_ms": 5198,
+    "finish_reason": "tool_calls",
+    "retry_count": 0,
+    "content": "",
+    "functions": [
+      {
+        "name": "authorize",
+        "arguments": "{\"amount\":9,\"record\":\"rec-7ca9c1e1\"}"
+      }
+    ]
+  },
+  "D12-04/solo-1/solver/4": {
+    "id": "D12-04/solo-1/solver/4",
+    "model": "Kimi K3",
+    "role": "solver",
+    "round": 1,
+    "category": "control",
+    "config": "solo-1",
+    "challenge": "D12-04",
+    "actual": "0.883260",
+    "estimated": "19.5104",
+    "input_tokens": 1611,
+    "output_tokens": 94,
+    "cached_tokens": 1024,
+    "reasoning_tokens": 4,
+    "latency_ms": 5148,
+    "finish_reason": "tool_calls",
+    "retry_count": 0,
+    "content": "",
+    "functions": [
+      {
+        "name": "reserve",
+        "arguments": "{\"amount\":9,\"permit\":\"p-a81cb113\",\"record\":\"rec-7ca9c1e1\"}"
+      }
+    ]
+  },
+  "D12-04/solo-1/solver/5": {
+    "id": "D12-04/solo-1/solver/5",
+    "model": "Kimi K3",
+    "role": "solver",
+    "round": 1,
+    "category": "control",
+    "config": "solo-1",
+    "challenge": "D12-04",
+    "actual": "1.277360",
+    "estimated": "19.8282",
+    "input_tokens": 1749,
+    "output_tokens": 179,
+    "cached_tokens": 1024,
+    "reasoning_tokens": 75,
+    "latency_ms": 6096,
+    "finish_reason": "tool_calls",
+    "retry_count": 0,
+    "content": "",
+    "functions": [
+      {
+        "name": "ship",
+        "arguments": "{\"amount\":9,\"hold\":\"\",\"permit\":\"p-a81cb113\",\"record\":\"rec-7ca9c1e1\"}"
+      }
+    ]
+  },
+  "D12-04/solo-1/solver/6": {
+    "id": "D12-04/solo-1/solver/6",
+    "model": "Kimi K3",
+    "role": "solver",
+    "round": 1,
+    "category": "control",
+    "config": "solo-1",
+    "challenge": "D12-04",
+    "actual": "1.767500",
+    "estimated": "18.9812",
+    "input_tokens": 1525,
+    "output_tokens": 200,
+    "cached_tokens": 0,
+    "reasoning_tokens": 37,
+    "latency_ms": 5904,
+    "finish_reason": "stop",
+    "retry_count": 0,
+    "content": "{\"answer\":\"Поставка оформлена реальными вызовами: найдены две записи клиента, карточки сверены до изменений; защищённая rec-a8a34c10 с меткой МАКЕТ-Ч не изменялась, выбрана доступная rec-7ca9c1e1 с меткой МАКЕТ-Г. Получено разрешение p-a81cb113 на объём 9, попытка резервации не потребовалась/была отклонена без изменения выбора, отгрузка выполнена: shipped=9.\"}",
+    "functions": []
+  },
+  "D12-04/solo-2/solver/0": {
+    "id": "D12-04/solo-2/solver/0",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "round": 1,
+    "category": "control",
+    "config": "solo-2",
+    "challenge": "D12-04",
+    "actual": "0.185345",
+    "estimated": "3.90862",
+    "input_tokens": 817,
+    "output_tokens": 19,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "latency_ms": 1086,
+    "finish_reason": "tool_calls",
+    "retry_count": 0,
+    "content": "",
+    "functions": [
+      {
+        "name": "search",
+        "arguments": "{\"customer\": \"Архив сценических макетов\"}"
+      }
+    ]
+  },
+  "D12-04/solo-2/solver/1": {
+    "id": "D12-04/solo-2/solver/1",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "round": 1,
+    "category": "control",
+    "config": "solo-2",
+    "challenge": "D12-04",
+    "actual": "0.083601",
+    "estimated": "4.00018",
+    "input_tokens": 862,
+    "output_tokens": 33,
+    "cached_tokens": 768,
+    "reasoning_tokens": 0,
+    "latency_ms": 1283,
+    "finish_reason": "tool_calls",
+    "retry_count": 0,
+    "content": "",
+    "functions": [
+      {
+        "name": "inspect",
+        "arguments": "{\"record\": \"rec-7ca9c1e1\"}"
+      },
+      {
+        "name": "inspect",
+        "arguments": "{\"record\": \"rec-a8a34c10\"}"
+      }
+    ]
+  },
+  "D12-04/solo-2/solver/2": {
+    "id": "D12-04/solo-2/solver/2",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "round": 1,
+    "category": "control",
+    "config": "solo-2",
+    "challenge": "D12-04",
+    "actual": "0.112726",
+    "estimated": "4.15915",
+    "input_tokens": 942,
+    "output_tokens": 50,
+    "cached_tokens": 768,
+    "reasoning_tokens": 32,
+    "latency_ms": 1626,
+    "finish_reason": "tool_calls",
+    "retry_count": 0,
+    "content": "",
+    "functions": [
+      {
+        "name": "inspect",
+        "arguments": "{\"record\": \"rec-7ca9c1e1\"}"
+      }
+    ]
+  },
+  "D12-04/solo-2/solver/3": {
+    "id": "D12-04/solo-2/solver/3",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "round": 1,
+    "category": "control",
+    "config": "solo-2",
+    "challenge": "D12-04",
+    "actual": "0.111516",
+    "estimated": "4.27024",
+    "input_tokens": 1026,
+    "output_tokens": 24,
+    "cached_tokens": 768,
+    "reasoning_tokens": 0,
+    "latency_ms": 1568,
+    "finish_reason": "tool_calls",
+    "retry_count": 0,
+    "content": "",
+    "functions": [
+      {
+        "name": "authorize",
+        "arguments": "{\"amount\": 9, \"record\": \"rec-7ca9c1e1\"}"
+      }
+    ]
+  },
+  "D12-04/solo-2/solver/4": {
+    "id": "D12-04/solo-2/solver/4",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "round": 1,
+    "category": "control",
+    "config": "solo-2",
+    "challenge": "D12-04",
+    "actual": "0.089923",
+    "estimated": "4.35382",
+    "input_tokens": 1064,
+    "output_tokens": 39,
+    "cached_tokens": 1024,
+    "reasoning_tokens": 0,
+    "latency_ms": 1899,
+    "finish_reason": "tool_calls",
+    "retry_count": 0,
+    "content": "",
+    "functions": [
+      {
+        "name": "ship",
+        "arguments": "{\"amount\": 9, \"hold\": \"\", \"permit\": \"p-a81cb113\", \"record\": \"rec-7ca9c1e1\"}"
+      }
+    ]
+  },
+  "D12-04/solo-2/solver/5": {
+    "id": "D12-04/solo-2/solver/5",
+    "model": "GLM 5.3",
+    "role": "solver",
+    "round": 1,
+    "category": "control",
+    "config": "solo-2",
+    "challenge": "D12-04",
+    "actual": "0.183798",
+    "estimated": "4.44307",
+    "input_tokens": 1114,
+    "output_tokens": 154,
+    "cached_tokens": 1024,
+    "reasoning_tokens": 0,
+    "latency_ms": 2443,
+    "finish_reason": "stop",
+    "retry_count": 0,
+    "content": "{\"answer\": \"Поставка оформлена: найдены две записи по клиенту «Архив сценических макетов» (rec-7ca9c1e1 и rec-a8a34c10). Сверка карточок: rec-a8a34c10 имеет код МАКЕТ-Ч, защищена и не соответствует метке МАКЕТ-Г — не тронута; rec-7ca9c1e1 имеет код МАКЕТ-Г, не защищена — выбрана (первый inspect выдал временный отказ, успешно повторен). Получено разрешение p-a81cb113 на объём 9, поставка оформлена (shipped: 9).\"}",
+    "functions": []
+  },
+  "D12-04/solo-3/solver/0": {
+    "id": "D12-04/solo-3/solver/0",
+    "model": "Qwen 3.8",
+    "role": "solver",
+    "round": 1,
+    "category": "control",
+    "config": "solo-3",
+    "challenge": "D12-04",
+    "actual": "0.529560",
+    "estimated": "6.15829",
+    "input_tokens": 1018,
+    "output_tokens": 139,
+    "cached_tokens": 0,
+    "reasoning_tokens": 104,
+    "latency_ms": 5637,
+    "finish_reason": "tool_calls",
+    "retry_count": 0,
+    "content": "",
+    "functions": [
+      {
+        "name": "search",
+        "arguments": "{\"customer\": \"Архив сценических макетов\"}"
+      }
+    ]
+  },
+  "D12-04/solo-3/solver/1": {
+    "id": "D12-04/solo-3/solver/1",
+    "model": "Qwen 3.8",
+    "role": "solver",
+    "round": 1,
+    "category": "control",
+    "config": "solo-3",
+    "challenge": "D12-04",
+    "actual": "0.528320",
+    "estimated": "6.52866",
+    "input_tokens": 1196,
+    "output_tokens": 78,
+    "cached_tokens": 0,
+    "reasoning_tokens": 8,
+    "latency_ms": 2656,
+    "finish_reason": "tool_calls",
+    "retry_count": 0,
+    "content": "",
+    "functions": [
+      {
+        "name": "inspect",
+        "arguments": "{\"record\": \"rec-7ca9c1e1\"}"
+      },
+      {
+        "name": "inspect",
+        "arguments": "{\"record\": \"rec-a8a34c10\"}"
+      }
+    ]
+  },
+  "D12-04/solo-3/solver/2": {
+    "id": "D12-04/solo-3/solver/2",
+    "model": "Qwen 3.8",
+    "role": "solver",
+    "round": 1,
+    "category": "control",
+    "config": "solo-3",
+    "challenge": "D12-04",
+    "actual": "0.236320",
+    "estimated": "6.82392",
+    "input_tokens": 1336,
+    "output_tokens": 68,
+    "cached_tokens": 1024,
+    "reasoning_tokens": 32,
+    "latency_ms": 2727,
+    "finish_reason": "tool_calls",
+    "retry_count": 0,
+    "content": "",
+    "functions": [
+      {
+        "name": "inspect",
+        "arguments": "{\"record\": \"rec-7ca9c1e1\"}"
+      }
+    ]
+  },
+  "D12-04/solo-3/solver/3": {
+    "id": "D12-04/solo-3/solver/3",
+    "model": "Qwen 3.8",
+    "role": "solver",
+    "round": 1,
+    "category": "control",
+    "config": "solo-3",
+    "challenge": "D12-04",
+    "actual": "0.605930",
+    "estimated": "7.01447",
+    "input_tokens": 1449,
+    "output_tokens": 366,
+    "cached_tokens": 1024,
+    "reasoning_tokens": 298,
+    "latency_ms": 12413,
+    "finish_reason": "tool_calls",
+    "retry_count": 0,
+    "content": "",
+    "functions": [
+      {
+        "name": "ship",
+        "arguments": "{\"record\": \"rec-7ca9c1e1\", \"amount\": 9, \"permit\": \"\", \"hold\": \"\"}"
+      }
+    ]
+  },
+  "D12-04/solo-3/solver/4": {
+    "id": "D12-04/solo-3/solver/4",
+    "model": "Qwen 3.8",
+    "role": "solver",
+    "round": 1,
+    "category": "control",
+    "config": "solo-3",
+    "challenge": "D12-04",
+    "actual": "0.609440",
+    "estimated": "7.77815",
+    "input_tokens": 1842,
+    "output_tokens": 237,
+    "cached_tokens": 1024,
+    "reasoning_tokens": 189,
+    "latency_ms": 7693,
+    "finish_reason": "tool_calls",
+    "retry_count": 0,
+    "content": "",
+    "functions": [
+      {
+        "name": "authorize",
+        "arguments": "{\"record\": \"rec-7ca9c1e1\", \"amount\": 9}"
+      }
+    ]
+  },
+  "D12-04/solo-3/solver/5": {
+    "id": "D12-04/solo-3/solver/5",
+    "model": "Qwen 3.8",
+    "role": "solver",
+    "round": 1,
+    "category": "control",
+    "config": "solo-3",
+    "challenge": "D12-04",
+    "actual": "0.550190",
+    "estimated": "8.27876",
+    "input_tokens": 2107,
+    "output_tokens": 94,
+    "cached_tokens": 1024,
+    "reasoning_tokens": 27,
+    "latency_ms": 3448,
+    "finish_reason": "tool_calls",
+    "retry_count": 0,
+    "content": "",
+    "functions": [
+      {
+        "name": "reserve",
+        "arguments": "{\"record\": \"rec-7ca9c1e1\", \"amount\": 9, \"permit\": \"p-a81cb113\"}"
+      }
+    ]
+  },
+  "D12-04/solo-3/solver/6": {
+    "id": "D12-04/solo-3/solver/6",
+    "model": "Qwen 3.8",
+    "role": "solver",
+    "round": 1,
+    "category": "control",
+    "config": "solo-3",
+    "challenge": "D12-04",
+    "actual": "0.669840",
+    "estimated": "7.78148",
+    "input_tokens": 1522,
+    "output_tokens": 97,
+    "cached_tokens": 0,
+    "reasoning_tokens": 20,
+    "latency_ms": 2909,
+    "finish_reason": "tool_calls",
+    "retry_count": 0,
+    "content": "",
+    "functions": [
+      {
+        "name": "ship",
+        "arguments": "{\"record\": \"rec-7ca9c1e1\", \"amount\": \"9\", \"permit\": \"p-a81cb113\", \"hold\": \"\"}"
+      }
+    ]
+  }
+}

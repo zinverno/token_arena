@@ -1,0 +1,39 @@
+{
+  "version": "11.0",
+  "files": {
+    "docs/MAIN_RESEARCH_PROTOCOL.md": "e3f66e2db88e5d4d7a78862ec77f321537c58ece464720f76e42d1b529db7eeb",
+    "configs/phase11.json": "4ae1c4c5d4200dd57ad4f4f62cb788770353d03340c729b6bd8ebe6d69f148f7",
+    "evidence/phase11/usage.json": "7ee41baf4ed9fc2fbb6162bcee2d0bced87bd229ccc3f31c8f7f4d54d7002995",
+    "uv.lock": "84c37307d4f9dd477c9df431b948ad4012e041009cc60032d92c5e631a1cf3f3",
+    "token_arena/engine.py": "46fc6e325be031ff2c22ab830a4c4cb4d8d34eec988f2498aff38fd258a61f0a",
+    "token_arena/analytics.py": "5fb7c82e3f1a7bd629206b15d24752f86a3ca08f9c2014a521310452ecf01789",
+    "token_arena/budget.py": "6e7363ffc1e6ce4d5cef53a0b15c98495235c9a1fb48ba32bf3caa76dc5569f1",
+    "token_arena/providers.py": "4c8933627308198e48ead0d55d5a180e2e6f982a1395ff1ab63ba2b38d5b5493",
+    "token_arena/schema.py": "4915684696e78c328d7a00181182f08ae818b78f09ebbd4a4d19fb1e2d8db8b4",
+    "token_arena/sandbox.py": "98ba0965503045cf713a9f75894c6d0a3a361d60d3836701a4f26eae63c0d212",
+    "token_arena/zones.py": "dccf4a0e8204b3eb1e3b05333150cc723589e3c859cb10f0637466d67b98fd57",
+    "token_arena/live_recovery.py": "5f37cfab75543c2dfa0885cebc3c4eda1ee8b236fccbdec17f0facc6cd2fdb61",
+    "token_arena/cli.py": "4b9dece4d1efabaecacc6ff6ca5cbd1bd39a2c6ea670d23009eb9b54a8a5705a",
+    "token_arena/backend.py": "692c5328630a285aa94919257097bc3a8d028412065e27cbcf8e78fde393fc55",
+    "token_arena/storage.py": "163ada950704c50d57afb54d7e81847f78165b7de4da53311aeb5912ee7bf71e",
+    "token_arena/research/code.py": "fff4c3f0c2b203df2439161a2d9233ba5a62a3fb3db5ffd1f53237f23b7f6b1c",
+    "token_arena/research/archive.py": "19d7e9b760b96ab9ac2efdc7a0fe867cb8401cecded658fdb8ef5162e985e6c6",
+    "token_arena/research/control.py": "eff9aec61c4e2dc76bb4c7378d0e4f5ffe5fe0f93c957ae46f5c0c14ed43df6a",
+    "token_arena/research/language.py": "334edc280057c503fe9810c7b0e193233269c5092532c99a7fc2097aca52c202",
+    "token_arena/research/design.py": "1e6f750f14650b80535145d96d9222792e456265d2beb3f8d6c852df36109831",
+    "token_arena/research/protocol.py": "5831ff322b0d904cfa3ae27b1b7d521388cfad36606df6a6d472917d3a6de435",
+    "token_arena/research/sizing.py": "f308731983cd694279f87cbc6549856be3dd42f020d8d7e43d65bf166f633d70",
+    "token_arena/research/main_study.py": "0410729954b5e3261e44158a7784db03b85c125b442f1f4a59f3321ed0989a6f",
+    "token_arena/research/main_cost.py": "e64029cb6efe4c3d9551f3f939369cdf44a4ce29211c096cc02dcaa91f080529"
+  },
+  "holdout": {
+    "R3-01": "54b80acbdee7dcc4bfea57eaf583ccf0353329e72b7e126b3de45695b59d4b2c",
+    "R3-02": "3f321f8ac92b4a7de598facb636842d794d4e7cdb85d354558502e029c003391",
+    "R3-03": "f7ab40d1664429fd38a22f1291a3536d79050b2a581620bdaddd516afee3d6e6",
+    "R3-04": "d4717a5c952f242f8e0cb84d6b0ad9ef1561e4f5af8001f45b56293f76cff21d",
+    "R3-05": "6fcfe5f55871b92824f4886599c560cc357d5db3935ffe9b389fa569c886823b",
+    "R3-06": "367921f35de027fe599b526b4355f99194d7bdf594ead23e0658d688e4f8cf79",
+    "R3-07": "a8c15b919918ce89c403821ef218268e41930b1000e9dd3fa247b56eb72a1c8d",
+    "R3-08": "4cd79fb1c6ffa34dbd751369fc34f30952c1dea82eb268166c7c15b6dfd11d51"
+  }
+}

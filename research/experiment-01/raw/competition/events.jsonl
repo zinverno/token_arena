@@ -1,0 +1,7 @@
+{"seq": 71, "type": "BLIND_REVIEW_RECORDED", "data": {"checks": [true, true, true], "ballot": "competition-ballot-01"}}
+{"seq": 72, "type": "BLIND_REVIEW_RECORDED", "data": {"checks": [false, true, true], "ballot": "competition-ballot-02"}}
+{"seq": 73, "type": "BLIND_REVIEW_RECORDED", "data": {"checks": [true, true, true], "ballot": "competition-ballot-03"}}
+{"seq": 74, "type": "BLIND_REVIEW_RECORDED", "data": {"checks": [false, true, true], "ballot": "competition-ballot-04"}}
+{"seq": 75, "type": "BLIND_REVIEW_RECORDED", "data": {"checks": [true, true, true], "ballot": "competition-ballot-05"}}
+{"seq": 76, "type": "BLIND_REVIEW_RECORDED", "data": {"checks": [true, true, true], "ballot": "competition-ballot-06"}}
+{"seq": 77, "type": "CHALLENGE_APPROVED", "data": {"challenge": "R2-03", "hash": "dadd958aedcc495dfeba8cb5f17c4354f7dcb944f91469fa0e545f25ba79ca55"}}

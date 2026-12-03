@@ -1,0 +1,25 @@
+{
+  "files_in_frozen_registration": 30,
+  "official_observations": 148,
+  "paired_rows": 132,
+  "confirmed_ballots": 36,
+  "confirmed_marks": 216,
+  "independent_human_raters": 1,
+  "assistance": "ChatGPT",
+  "posts": 390,
+  "unknown_charges": 0,
+  "confirmed_phase13_rub": "659.168419",
+  "historical_rub": "798.655991",
+  "all_studies_rub": "1457.824410",
+  "claim_units": 223,
+  "reviewed_claim_branch_rows": 472,
+  "blank_critiques": 2,
+  "separate_tool_environments": 40,
+  "terminal_state_ok": 38,
+  "control_text_claims": {
+    "confirmed": 38,
+    "mixed": 1,
+    "no_visible_text": 1
+  },
+  "historical_archive_sha256": "05e04f299aacc6c1288fb6b365618388137a4ce20f7f0f51761431480ede5428"
+}
